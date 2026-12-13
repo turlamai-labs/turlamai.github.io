@@ -183,12 +183,12 @@
                     </div>
                 </div>
 
-                <div class="work-group">
+                <div class="work-group" id="books">
                     <h3 class="work-group-title" data-i18n="grp_books">书籍</h3>
                     <div class="product-grid product-grid--2">
                         <a href="https://racket.jrtx.site" class="product-card product-card--wide" target="_blank" rel="noopener">
                             <div class="product-wide-head">
-                                <h3 class="product-name">Racket 程序设计</h3>
+                                <h3 class="product-name">Racket 编程入门</h3>
                                 <p class="product-tagline" data-i18n="rk_tag">从语法到语言设计的在线技术书</p>
                             </div>
                             <p class="product-desc" data-i18n="rk_desc">覆盖 Racket 核心语法、宏系统、并发与契约编程，以及用 #lang 创造新语言。</p>
@@ -201,6 +201,38 @@
                             </div>
                             <p class="product-desc" data-i18n="fd_desc">写给用 AI 造东西的非程序员：机器、网络、云与 AI 的常识，加上把 AI 产物真正拿在手里的判断力。</p>
                             <span class="product-cta" data-i18n="cta_read">在线阅读 →</span>
+                        </a>
+                        <a href="https://github.com/turlamai/schematics" class="product-card product-card--wide" target="_blank" rel="noopener">
+                            <div class="product-wide-head">
+                                <h3 class="product-name">从电路到原理图</h3>
+                                <p class="product-tagline" data-i18n="sc_tag">硬件设计入门 · 初稿</p>
+                            </div>
+                            <p class="product-desc" data-i18n="sc_desc">从电压、电流与元件讲起，用 KiCad 完成 CAN 温度采集节点的原理图。</p>
+                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
+                        </a>
+                        <a href="https://github.com/turlamai/mechanicals" class="product-card product-card--wide" target="_blank" rel="noopener">
+                            <div class="product-wide-head">
+                                <h3 class="product-name">从受力到结构件</h3>
+                                <p class="product-tagline" data-i18n="mc_tag">电子产品结构设计 · 编写中</p>
+                            </div>
+                            <p class="product-desc" data-i18n="mc_desc">从力学、材料与公差讲起，用 FreeCAD 为电子产品设计可装配的外壳。</p>
+                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
+                        </a>
+                        <a href="https://github.com/turlamai/ui-fundamentals" class="product-card product-card--wide" target="_blank" rel="noopener">
+                            <div class="product-wide-head">
+                                <h3 class="product-name">界面设计的基本功</h3>
+                                <p class="product-tagline" data-i18n="ui_tag">从像素到体验 · 编写中</p>
+                            </div>
+                            <p class="product-desc" data-i18n="ui_desc">面向工程师，理解视觉层级、交互、信息架构与设计系统，建立界面设计判断力。</p>
+                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
+                        </a>
+                        <a href="https://github.com/turlamai/motors" class="product-card product-card--wide" target="_blank" rel="noopener">
+                            <div class="product-wide-head">
+                                <h3 class="product-name">从电流到转矩</h3>
+                                <p class="product-tagline" data-i18n="mt_tag">电机控制入门 · 编写中</p>
+                            </div>
+                            <p class="product-desc" data-i18n="mt_desc">从电磁原理与三相驱动讲起，理解 PID、FOC 与实时控制，最终实现无刷电机恒速转镜。</p>
+                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
                         </a>
                     </div>
                 </div>
@@ -419,7 +451,7 @@
                     <h4 data-i18n="footer_writing">写作</h4>
                     <ul>
                         <li><a href="#wechat" data-i18n="nav_wechat">公众号</a></li>
-                        <li><a href="https://racket.jrtx.site">Racket 程序设计</a></li>
+                        <li><a href="#books" data-i18n="grp_books">书籍</a></li>
                     </ul>
                 </div>
                 <div>
@@ -523,7 +555,16 @@
     "grp_publishing": "写作与出版",
     "grp_internal": "内部工具",
     "fb_tag": "文件加密韧性研究工作台",
-    "fb_desc": "内部工具：盘点加密状态、验证离线恢复并对抗性检验 Windows 透明文件加密。仅限所有者使用，不对外分发；更新走 rivet 签名通道。"
+    "fb_desc": "内部工具：盘点加密状态、验证离线恢复并对抗性检验 Windows 透明文件加密。仅限所有者使用，不对外分发；更新走 rivet 签名通道。",
+    "sc_tag": "硬件设计入门 · 初稿",
+    "sc_desc": "从电压、电流与元件讲起，用 KiCad 完成 CAN 温度采集节点的原理图。",
+    "mc_tag": "电子产品结构设计 · 编写中",
+    "mc_desc": "从力学、材料与公差讲起，用 FreeCAD 为电子产品设计可装配的外壳。",
+    "ui_tag": "从像素到体验 · 编写中",
+    "ui_desc": "面向工程师，理解视觉层级、交互、信息架构与设计系统，建立界面设计判断力。",
+    "mt_tag": "电机控制入门 · 编写中",
+    "mt_desc": "从电磁原理与三相驱动讲起，理解 PID、FOC 与实时控制，最终实现无刷电机恒速转镜。",
+    "cta_book_source": "查看书籍与目录 →"
   },
   "en": {
     "cta_writing": "Read the writing",
@@ -605,7 +646,16 @@
     "grp_publishing": "Writing & publishing",
     "grp_internal": "Internal tools",
     "fb_tag": "File-encryption resilience workbench",
-    "fb_desc": "Internal tooling: inventory encryption state, verify offline recovery and adversarially test Windows transparent file encryption. Owner-use only; updates ride the rivet-signed channel."
+    "fb_desc": "Internal tooling: inventory encryption state, verify offline recovery and adversarially test Windows transparent file encryption. Owner-use only; updates ride the rivet-signed channel.",
+    "sc_tag": "Hardware design · First draft",
+    "sc_desc": "From voltage, current and components to a CAN temperature node schematic in KiCad.",
+    "mc_tag": "Mechanical design · In progress",
+    "mc_desc": "From mechanics, materials and tolerances to an assemblable electronics enclosure in FreeCAD.",
+    "ui_tag": "From pixels to experience · In progress",
+    "ui_desc": "Build design judgment as an engineer through visual hierarchy, interaction, information architecture and design systems.",
+    "mt_tag": "Motor control · In progress",
+    "mt_desc": "From electromagnetism and three-phase drives to PID, FOC and real-time control for a constant-speed brushless scanning mirror.",
+    "cta_book_source": "View book and contents →"
   },
   "__meta__": {
     "zh": {
