@@ -54,7 +54,7 @@ def check():
                 "docs/PUBLIC-PRESENTATION.zh-CN.md"):
         if not (ROOT / rel).is_file():
             problems.append(f"required entry point missing: {rel}")
-    for rel in ("index.html", "books/index.html", "software/index.html"):
+    for rel in ("index.html", "books/index.html", "software/index.html", "articles/index.html"):
         if not (ROOT / rel).is_file():
             problems.append(f"missing page: {rel}")
             continue
@@ -67,7 +67,7 @@ def check():
         for p in problems:
             print("ERROR:", p, file=sys.stderr)
         return 1
-    print("OK: homepage, books and software catalogs checked")
+    print("OK: homepage, books, software and article fallback checked")
     print("NOTE: external links, rendered layout and deployed bytes still need manual review")
     return 0
 
