@@ -79,6 +79,9 @@ def check_page(rel):
     page.feed(html)
     page.close()
     problems.extend(page.errors)
+    nav = re.search(r'<nav class="kit-nav-links"[^>]*>(.*?)</nav>', html, re.S)
+    if not nav or any(f'href="{route}"' not in nav.group(1) for route in ("/software/", "/books/", "/articles/", "/#wechat")):
+        problems.append("missing primary navigation routes")
     if "<html" not in html or not page.ids:
         problems.append("main page is missing expected semantic structure")
     for fragment in page.fragments:
