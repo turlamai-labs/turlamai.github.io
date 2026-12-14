@@ -109,6 +109,16 @@ def check_page(rel):
     if rel == "index.html":
         if '/books/' not in page.assets:
             problems.append("homepage does not link to books catalog")
+        for asset in ("assets/img/wechat-qr.jpg", "assets/img/wechat-channels-qr.webp"):
+            if asset not in page.assets or not (ROOT / asset).is_file():
+                problems.append(f"missing WeChat scan asset: {asset}")
+        channels_qr = ROOT / "assets/img/wechat-channels-qr.webp"
+        if channels_qr.is_file():
+            header = channels_qr.read_bytes()[:12]
+            if header[:4] != b"RIFF" or header[8:] != b"WEBP":
+                problems.append("WeChat Channels image is not a WebP file")
+        if "wechat" not in page.ids:
+            problems.append("missing stable follow section anchor")
     elif rel == "books/index.html":
         if "/" not in page.assets:
             problems.append("books catalog has no homepage link")
