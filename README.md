@@ -1,6 +1,8 @@
 # TurLamAI
 
-The front door of **TurLamAI** — live at **[jrtx.site](https://jrtx.site)**. It helps people find independent desktop tools, writing and reusable libraries, around one idea: make complex technology intuitive.
+**TurLamAI · 图兰智** — [jrtx.site](https://jrtx.site) is the author's independent software, technical books and writing hub. Build useful software; explain complex technology clearly.
+
+[Software and libraries](https://jrtx.site/software/) · [Books](https://jrtx.site/books/) · [Articles](https://jrtx.site/articles/) · [Follow](https://jrtx.site/#wechat)
 
 **English** · [中文](README.zh-CN.md)
 

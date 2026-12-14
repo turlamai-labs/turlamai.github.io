@@ -1,6 +1,8 @@
 # TurLamAI
 
-**TurLamAI** 的门面主页 — 上线于 **[jrtx.site](https://jrtx.site)**。帮助用户找到独立开发的桌面工具、技术写作与可复用基础库，围绕同一个理念：把复杂技术做直观。
+**TurLamAI · 图兰智** — [jrtx.site](https://jrtx.site) 是作者的独立软件、技术书籍与技术创作主页。做实用的软件，把复杂的技术讲明白。
+
+[软件与基础库](https://jrtx.site/software/) · [书籍](https://jrtx.site/books/) · [文章](https://jrtx.site/articles/) · [关注](https://jrtx.site/#wechat)
 
 [English](README.md) · **中文**
 
