@@ -5,6 +5,9 @@ self-hosted-font architecture. Implement separately from active product work.
 
 ## jrtx.site information architecture
 
+Owner direction, 2026-12-14: the homepage is the author’s long-term creative hub, with equal entry points for independent software, technical books and writing. Keep full software/library and book catalogs at `/software/` and `/books/`; articles remain at `/articles/`. Present the author as an employed engineer creating outside work, not as an already full-time independent developer. Link the confirmed X, Bilibili, YouTube and GitHub accounts and existing WeChat QR code; WeChat Channels has no verified destination yet. Keep the existing public account name until its rename is confirmed. This supersedes the homepage hierarchy in the original brief below; product landing-page requirements remain in force.
+
+
 The current page leads with the author and then presents a long technical
 catalog. Keep the writing/community identity, but give a visitor a faster route
 to a useful product. First screen: a concrete independent-software promise,

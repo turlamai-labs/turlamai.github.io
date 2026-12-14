@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-kit-id="portal" data-kit-theme-key="tl-theme" data-kit-lang-key="tl-lang-override-v2">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>软件 · TurLamAI</title>
+    <meta name="description" content="为日常工作和工程实践构建实用的软件。各产品主页提供实际可用范围、支持平台和获取方式。">
+    <meta name="google-adsense-account" content="ca-pub-3215512126020129">
+    <link rel="canonical" href="https://jrtx.site/software/">
+    <meta property="og:site_name" content="TurLamAI">
+    <meta property="og:title" content="软件 · TurLamAI">
+    <meta property="og:description" content="为日常工作和工程实践构建实用的软件。各产品主页提供实际可用范围、支持平台和获取方式。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jrtx.site/software/">
+    <meta property="og:image" content="https://jrtx.site/assets/img/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="TurLamAI — 把复杂技术做直观">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="软件 · TurLamAI">
+    <meta name="twitter:description" content="为日常工作和工程实践构建实用的软件。各产品主页提供实际可用范围、支持平台和获取方式。">
+    <meta name="twitter:image" content="https://jrtx.site/assets/img/og.png">
+    <meta name="theme-color" content="#D97757">
+
+    <!-- Theme + language pre-paint: no flash before the stylesheet paints.
+         Historical keys (tl-theme / tl-lang-override-v2) are carried forward. -->
+    <script>
+        (function () {
+            var t;
+            try { t = localStorage.getItem('tl-theme'); } catch (e) { }
+            if (t !== 'dark' && t !== 'light') {
+                t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            }
+            document.documentElement.dataset.theme = t;
+            var l;
+            try { l = localStorage.getItem('tl-lang-override-v2'); } catch (e) { }
+            if (l !== 'zh' && l !== 'en') {
+                l = (navigator.languages && navigator.languages[0] || navigator.language || 'zh').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
+            }
+            document.documentElement.lang = l === 'zh' ? 'zh-CN' : 'en';
+        })();
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23D97757'/%3E%3Ctext x='50' y='72' font-size='64' font-weight='700' text-anchor='middle' fill='%23FFFFFF' font-family='Georgia,serif'%3E%CE%BB%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../family.css">
+    <link rel="stylesheet" href="../site.css">
+    <link rel="preload" href="../fonts/newsreader-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+    <script src="../family.js" defer></script>
+    <script>
+        var _hmt = _hmt || [];
+        (function () {
+            var hm = document.createElement("script");
+            hm.src = "https://hm.baidu.com/hm.js?8e2445912635226bcba0c400bfb6079d";
+            var s = document.getElementsByTagName("script")[0];
+            s.parentNode.insertBefore(hm, s);
+        })();
+    </script>
+</head>
+
+<body>
+    <header class="kit-nav">
+        <div class="kit-container kit-nav-inner">
+            <a class="kit-brand" href="/">
+                <svg class="kit-brand-mark" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#D97757"/><text x="50" y="72" font-size="64" font-weight="700" text-anchor="middle" fill="#FFFFFF" font-family="Georgia,serif">λ</text></svg>
+                <span>TurLamAI</span>
+            </a>
+            <nav class="kit-nav-links">
+                <a href="/software/" data-i18n="nav_works" aria-current="page">软件</a>
+                <a href="/books/" data-i18n="books_nav">书籍</a>
+                <a href="/articles/" data-i18n="nav_articles">文章</a>
+                <a href="/#wechat" data-i18n="nav_media">关注</a>
+                <a href="/software/#oss" data-i18n="nav_oss">开发者</a>
+                <a href="https://github.com/turlamai" target="_blank" rel="noopener">GitHub</a>
+            </nav>
+            <div class="kit-nav-actions">
+                <div class="kit-lang">
+                    <button class="kit-lang-btn" type="button" aria-haspopup="true" aria-expanded="false">
+                        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M1.8 8h12.4M8 1.8c-4.6 4-4.6 8.4 0 12.4 4.6-4 4.6-8.4 0-12.4z"/></svg>
+                        <span class="kit-lang-current">简体中文</span>
+                    </button>
+                    <ul class="kit-lang-menu">
+                        <li><button type="button" data-kit-lang="zh">简体中文</button></li>
+                        <li><button type="button" data-kit-lang="en">English</button></li>
+                    </ul>
+                </div>
+                <button class="kit-icon-btn kit-theme-toggle" type="button" aria-pressed="false" aria-label="Theme">
+                    <svg class="kit-icon-sun" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="4"/><path d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6L16 16M16 4l-1.4 1.4M5.4 14.6L4 16"/></svg>
+                    <svg class="kit-icon-moon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7z"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main"><header class="kit-hero"><div class="kit-container"><h1 data-i18n="software_title">独立软件</h1><p class="kit-lead" data-i18n="software_lead">为日常工作和工程实践构建实用的软件。各产品主页提供实际可用范围、支持平台和获取方式。</p><div class="kit-btn-row"><a href="#works" class="kit-btn kit-btn--primary" data-i18n="software_catalog">软件目录</a><a href="#oss" class="kit-btn kit-btn--secondary" data-i18n="nav_oss">开发者</a><a href="/" class="kit-btn kit-btn--secondary" data-i18n="software_home">返回主页</a></div></div></header>
+<section class="portal-section" id="works">
+            <div class="kit-container">
+                <div class="section-header">
+                    <h2 class="kit-h2" data-i18n="software_catalog">软件目录</h2>
+                    <p class="kit-lead" data-i18n="works_desc">按用途找到工具。每个产品主页介绍当前可用功能、支持平台和获取方式。</p>
+                </div>
+
+                <div class="work-group">
+                    <h3 class="work-group-title" data-i18n="grp_daily">日常效率</h3>
+                    <div class="product-grid product-grid--2">
+                        <a href="https://taskly.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Taskly</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="tk_tag">把杂乱的待办变成清晰的一天</p>
+                            <p class="product-desc" data-i18n="tk_desc">用清单、提醒和每日任务规划工作，数据保存在本地。支持 macOS、Windows 和 Linux。</p>
+                            <span class="product-cta" data-i18n="cta_download">查看产品与下载 →</span>
+                        </a>
+                        <a href="https://fulcrum.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Fulcrum</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="fc_tag">少找一点，多做一点</p>
+                            <p class="product-desc" data-i18n="fc_desc">用快捷键打开应用、找回剪贴板内容、计算或运行常用命令。面向 macOS、Windows 和 Linux。</p>
+                            <span class="product-cta" data-i18n="cta_online">了解产品 →</span>
+                        </a>
+                        <a href="https://movebit.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">MoveBit</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="mv_tag">忙碌时，也记得照顾自己</p>
+                            <p class="product-desc" data-i18n="mv_desc">沐比在桌面陪伴你，提醒喝水、活动和休息眼睛，不强制锁屏。macOS 与 Windows 可下载。</p>
+                            <span class="product-cta" data-i18n="cta_download">查看产品与下载 →</span>
+                        </a>
+                        
+                                                <a href="https://termpilot.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">TermPilot</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="tp_tag">AI 原生的 SSH 客户端</p>
+                            <p class="product-desc" data-i18n="tp_desc">管理 SSH 主机、终端会话与常用命令，使用自己的模型密钥辅助解释输出和生成命令。早期开发中。</p>
+                            <span class="product-cta" data-i18n="cta_online">了解产品 →</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="work-group">
+                    <h3 class="work-group-title" data-i18n="grp_reading">阅读与学习</h3>
+                    <div class="product-grid product-grid--2">
+                        <a href="https://booklight.jrtx.site" class="product-card product-card--wide" target="_blank" rel="noopener">
+                            <div class="product-wide-head">
+                                <div class="product-name-row">
+                                    <h3 class="product-name">Booklight</h3>
+                                </div>
+                                <p class="product-tagline" data-i18n="pg_tag">专注阅读，文件留在原处</p>
+                            </div>
+                            <p class="product-desc" data-i18n="pg_desc">打开 PDF 和 EPUB，续读、批注，按需用自己的模型密钥翻译或总结。支持 macOS、Windows 和 Linux。</p>
+                            <span class="product-cta" data-i18n="cta_download">查看产品与下载 →</span>
+                        </a>
+                        <a href="https://podlens.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">PodLens</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="pl_tag">让英文播客不再听不懂</p>
+                            <p class="product-desc" data-i18n="pl_desc">用自己的模型密钥转写、逐句翻译和总结，结果缓存在本机。支持 macOS、Windows 和 Linux。</p>
+                            <span class="product-cta" data-i18n="cta_download">查看产品与下载 →</span>
+                        </a>
+                        <a href="https://hackdigest.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">HackDigest</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="hd_tag">把 Hacker News 读成中文</p>
+                            <p class="product-desc" data-i18n="hd_desc">阅读 Hacker News，按需翻译文章、提炼评论与晨报。使用自己的模型密钥。</p>
+                            <span class="product-cta" data-i18n="cta_download">查看产品与下载 →</span>
+                        </a>
+                    </div>
+                </div>
+
+                
+                <div class="work-group">
+                    <h3 class="work-group-title" data-i18n="grp_auto">汽车工程</h3>
+                    <div class="product-grid product-grid--2">
+                        <a href="https://autarx.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Autarx</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="ax_tag">AUTOSAR 集成工作台</p>
+                            <p class="product-desc" data-i18n="ax_desc">语义索引 OEM 交付的 ARXML：引用图追溯、两版交付语义 diff、ECU 影响分析、通信链路投影；受控编辑全程语义 diff 门禁，AI agent 走 MCP 接口，提供开发预览。</p>
+                            <span class="product-cta" data-i18n="cta_online">了解产品 →</span>
+                        </a>
+                        <a href="https://flashpilot.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">FlashPilot</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="fp_tag">Agent 原生的 ECU 刷写引擎</p>
+                            <p class="product-desc" data-i18n="fp_desc">把 ECU 刷写交给 agent：UDS 诊断与刷写走 CAN（ISO-TP）/DoIP/LIN，声明式刷写计划可版本化、可评审，agent-first CLI 带稳定退出码与失败证据。</p>
+                            <span class="product-cta" data-i18n="cta_online">了解产品 →</span>
+                        </a>
+                        <a href="https://gptp-studio.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">gPTP Studio</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="gs_tag">Linux 原生的 gPTP 调试工作台</p>
+                            <p class="product-desc" data-i18n="gs_desc">gPTP / IEEE 802.1AS 调试利器：GrandMaster / Slave / Listener 一键切换、实时同步曲线、报文全字段解码，Doctor 环境体检，内置模拟器。</p>
+                            <span class="product-cta" data-i18n="cta_download">查看产品与下载 →</span>
+                        </a>
+                        <a href="https://bitsmith.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Bitsmith</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="ib_tag">看懂并编辑固件镜像</p>
+                            <p class="product-desc" data-i18n="ib_desc">HEX、S19 与 BIN 的本地镜像工作台：从记录解析到校验重算。仍在原型开发阶段，暂无正式安装包。</p>
+                            <span class="product-cta" data-i18n="cta_progress">查看开发进展 →</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="work-group">
+                    <h3 class="work-group-title" data-i18n="grp_community">社区与免费工具</h3>
+                    <div class="product-grid product-grid--2">
+                        <a href="https://postly.jrtx.site/" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row"><h3 class="product-name">Postly</h3></div>
+                            <p class="product-tagline" data-i18n="postly_tag">Markdown 博客发布工具</p>
+                            <p class="product-desc" data-i18n="postly_desc">从 Obsidian 或纯 Markdown 构建自己的静态博客，免费开源，当前处于开发预览阶段。</p>
+                            <span class="product-cta" data-i18n="cta_progress">查看开发进展 →</span>
+                        </a>
+                        <a href="https://threadly.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Threadly</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="th_tag">Racket 社区论坛的原生客户端</p>
+                            <p class="product-desc" data-i18n="th_desc">在桌面阅读、搜索和参与 Racket 社区讨论，按需使用自己的模型密钥做摘要与翻译。免费社区工具。</p>
+                            <span class="product-cta" data-i18n="cta_download">查看产品与下载 →</span>
+                        </a>
+                        <a href="https://syncpilot.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">SyncPilot</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="sp_tag">Resilio Sync 的 Linux 原生桌面</p>
+                            <p class="product-desc" data-i18n="sp_desc">在 Linux 桌面管理官方 Resilio Sync 守护进程、自动启动和文件同步。</p>
+                            <span class="product-cta" data-i18n="cta_online">了解产品 →</span>
+                        </a>
+                        
+                    </div>
+                </div>
+                <div class="work-group">
+                    <h3 class="work-group-title" data-i18n="grp_publishing">写作与出版</h3>
+                    <div class="product-grid product-grid--2">
+                        <a href="https://publy.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Publy</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="py_tag">写好文章，把排版与发布交给工具</p>
+                            <p class="product-desc" data-i18n="py_desc">从 Obsidian 出发，完成 Markdown 排版与小绿书卡片渲染，使用官方 API 投递草稿。托管服务与开通条件以产品主页为准。</p>
+                            <span class="product-cta" data-i18n="cta_progress">查看开发进展 →</span>
+                        </a>
+                        <a href="https://pitboard.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Pitboard</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="pb_tag">为汽车工程师而写的行业周刊</p>
+                            <p class="product-desc" data-i18n="pb_desc">从每日资讯筛选转向付费周刊，聚焦值得深入阅读的行业动态。订阅开放状态以产品站为准。</p>
+                            <span class="product-cta" data-i18n="cta_online">了解产品 →</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="work-group">
+                    <h3 class="work-group-title" data-i18n="grp_internal">内部工具</h3>
+                    <div class="product-grid product-grid--2">
+                        <a href="https://fileboundary.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row"><h3 class="product-name">FileBoundary</h3><span class="kit-chip">Rivet</span></div>
+                            <p class="product-tagline" data-i18n="fb_tag">文件加密韧性研究工作台</p>
+                            <p class="product-desc" data-i18n="fb_desc">内部工具：盘点加密状态、验证离线恢复并对抗性检验 Windows 透明文件加密。仅限所有者使用，不对外分发；更新走 rivet 签名通道。</p>
+                            <span class="product-cta" data-i18n="cta_online">在线了解 →</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+<section class="portal-section" id="oss">
+            <div class="kit-container">
+                <div class="section-header">
+                    <h2 class="kit-h2" data-i18n="oss_title">为开发者构建的基础库</h2>
+                </div>
+                <div class="oss-grid">
+                    <a href="https://glaze.jrtx.site" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">glaze</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_glaze">Racket 写逻辑、Web 做 UI 的桌面应用框架：原生窗口内嵌系统 WebView，纯 FFI 免原生工具链，页面经 GLZ1 直调 Racket。</p>
+                    </a>
+                    <a href="https://rivet.jrtx.site" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">rivet</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_rivet">Racket 写逻辑，交付一等原生应用：WinUI 3 / SwiftUI / GTK4 宿主内嵌 Racket 运行时，构建期生成 Swift / C++ / Kotlin 类型化客户端。</p>
+                    </a>
+                    <a href="https://github.com/turlamai/loom" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">loom</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_loom">Racket 全栈 Web 框架：路由、HTML 组件、数据库、认证、OpenAPI 与实时交互统一在一套开发体验中。MIT 开源，当前为开发预览。</p>
+                    </a>
+                    <a href="https://github.com/turlamai/keel" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">keel</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_keel">Rivet 与 Glaze 共享的传输无关应用契约：一个值模型、一套规范字节编码、一个结构化错误形状，两端永远说同一种字节。</p>
+                    </a>
+                    <a href="https://permit.jrtx.site" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">permit</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_permit">签名产品权益的开放协议：应用内置公钥，离线验证买断、试用与订阅凭据；需要及时撤销时显式选择在线租约。</p>
+                    </a>
+                    <a href="https://github.com/turlamai/commerce" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">commerce</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_commerce">独立软件的中立商业编排层：支付事件持久入库、重复投递无害，商业结果签成 Permit 权利——产品不碰渠道密钥，换支付渠道不改产品。</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+</main>
+
+    <footer class="kit-footer">
+        <div class="kit-container">
+            <div class="kit-footer-grid">
+                <div>
+                    <a class="kit-brand" href="/">
+                        <svg class="kit-brand-mark" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#D97757"/><text x="50" y="72" font-size="64" font-weight="700" text-anchor="middle" fill="#FFFFFF" font-family="Georgia,serif">λ</text></svg>
+                        <span>TurLamAI</span>
+                    </a>
+                    <p class="kit-footer-tagline" data-i18n="tagline">做实用的软件，把复杂的技术讲明白。</p>
+                </div>
+                <div>
+                    <h4 data-i18n="footer_tools">软件</h4>
+                    <ul>
+                        <li><a href="/software/" data-i18n="nav_works" aria-current="page">软件</a></li>
+                        <li><a href="/software/#oss" data-i18n="nav_oss">开发者</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 data-i18n="footer_writing">创作</h4>
+                    <ul>
+                        <li><a href="/#wechat" data-i18n="nav_media">关注</a></li>
+                        <li><a href="/books/" data-i18n="grp_books">书籍</a></li>
+                        <li><a href="/articles/" data-i18n="nav_articles">文章</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 data-i18n="footer_about_h">关于</h4>
+                    <ul>
+                        <li><a href="https://github.com/turlamai/turlamai.github.io/blob/master/docs/ABOUT.md" data-i18n="footer_about" data-en-href="https://github.com/turlamai/turlamai.github.io/blob/master/docs/ABOUT.md" data-zh-href="https://github.com/turlamai/turlamai.github.io/blob/master/docs/ABOUT.zh-CN.md">About &amp; privacy</a></li>
+                        <li><a href="https://github.com/turlamai" target="_blank" rel="noopener">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="kit-footer-bottom">
+                <span>© 2026 TurLamAI</span>
+                <span>
+                    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">苏ICP备2026093284号-1</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="https://beian.mps.gov.cn/#/query/webSearch?code=32132202001612" target="_blank" rel="noopener">苏公网安备32132202001612号</a>
+                </span>
+                <span class="kit-mono">site-kit v1.1.1</span>
+            </div>
+        </div>
+    </footer>
+
+    <script type="application/json" id="kit-i18n">{
+  "zh": {
+    "nav_works": "软件",
+    "books_nav": "书籍",
+    "nav_articles": "文章",
+    "nav_media": "关注",
+    "nav_oss": "开发者",
+    "software_title": "独立软件",
+    "software_lead": "为日常工作和工程实践构建实用的软件。各产品主页提供实际可用范围、支持平台和获取方式。",
+    "software_catalog": "软件目录",
+    "software_home": "返回主页",
+    "works_desc": "按用途找到工具。每个产品主页介绍当前可用功能、支持平台和获取方式。",
+    "grp_daily": "日常效率",
+    "tk_tag": "把杂乱的待办变成清晰的一天",
+    "tk_desc": "用清单、提醒和每日任务规划工作，数据保存在本地。支持 macOS、Windows 和 Linux。",
+    "cta_download": "查看产品与下载 →",
+    "fc_tag": "少找一点，多做一点",
+    "fc_desc": "用快捷键打开应用、找回剪贴板内容、计算或运行常用命令。面向 macOS、Windows 和 Linux。",
+    "cta_online": "了解产品 →",
+    "mv_tag": "忙碌时，也记得照顾自己",
+    "mv_desc": "沐比在桌面陪伴你，提醒喝水、活动和休息眼睛，不强制锁屏。macOS 与 Windows 可下载。",
+    "tp_tag": "AI 原生的 SSH 客户端",
+    "tp_desc": "管理 SSH 主机、终端会话与常用命令，使用自己的模型密钥辅助解释输出和生成命令。早期开发中。",
+    "grp_reading": "阅读与学习",
+    "pg_tag": "专注阅读，文件留在原处",
+    "pg_desc": "打开 PDF 和 EPUB，续读、批注，按需用自己的模型密钥翻译或总结。支持 macOS、Windows 和 Linux。",
+    "pl_tag": "让英文播客不再听不懂",
+    "pl_desc": "用自己的模型密钥转写、逐句翻译和总结，结果缓存在本机。支持 macOS、Windows 和 Linux。",
+    "hd_tag": "把 Hacker News 读成中文",
+    "hd_desc": "阅读 Hacker News，按需翻译文章、提炼评论与晨报。使用自己的模型密钥。",
+    "grp_auto": "汽车电子",
+    "ax_tag": "AUTOSAR 集成工作台",
+    "ax_desc": "语义索引 OEM 交付的 ARXML：引用图追溯、两版交付语义 diff、ECU 影响分析、通信链路投影；受控编辑全程语义 diff 门禁，AI agent 走 MCP 接口，提供开发预览。",
+    "fp_tag": "Agent 原生的 ECU 刷写引擎",
+    "fp_desc": "把 ECU 刷写交给 agent：UDS 诊断与刷写走 CAN（ISO-TP）/DoIP/LIN，声明式刷写计划可版本化、可评审，agent-first CLI 带稳定退出码与失败证据。",
+    "gs_tag": "Linux 原生的 gPTP 调试工作台",
+    "gs_desc": "gPTP / IEEE 802.1AS 调试利器：GrandMaster / Slave / Listener 一键切换、实时同步曲线、报文全字段解码，Doctor 环境体检，内置模拟器。",
+    "ib_tag": "看懂并编辑固件镜像",
+    "ib_desc": "HEX、S19 与 BIN 的本地镜像工作台：从记录解析到校验重算。仍在原型开发阶段，暂无正式安装包。",
+    "cta_progress": "查看开发进展 →",
+    "grp_community": "社区与免费工具",
+    "postly_tag": "Markdown 博客发布工具",
+    "postly_desc": "从 Obsidian 或纯 Markdown 构建自己的静态博客，免费开源，当前处于开发预览阶段。",
+    "th_tag": "Racket 社区论坛的原生客户端",
+    "th_desc": "在桌面阅读、搜索和参与 Racket 社区讨论，按需使用自己的模型密钥做摘要与翻译。免费社区工具。",
+    "sp_tag": "Resilio Sync 的 Linux 原生桌面",
+    "sp_desc": "在 Linux 桌面管理官方 Resilio Sync 守护进程、自动启动和文件同步。",
+    "grp_publishing": "写作与出版",
+    "py_tag": "写好文章，把排版与发布交给工具",
+    "py_desc": "从 Obsidian 出发，完成 Markdown 排版与小绿书卡片渲染，使用官方 API 投递草稿。托管服务与开通条件以产品主页为准。",
+    "pb_tag": "为汽车工程师而写的行业周刊",
+    "pb_desc": "从每日资讯筛选转向付费周刊，聚焦值得深入阅读的行业动态。订阅开放状态以产品站为准。",
+    "grp_internal": "内部工具",
+    "fb_tag": "文件加密韧性研究工作台",
+    "fb_desc": "内部工具：盘点加密状态、验证离线恢复并对抗性检验 Windows 透明文件加密。仅限所有者使用，不对外分发；更新走 rivet 签名通道。",
+    "oss_title": "为开发者构建的基础库",
+    "oss_glaze": "Racket 写逻辑、Web 做 UI 的桌面应用框架：原生窗口内嵌系统 WebView，纯 FFI 免原生工具链，页面经 GLZ1 直调 Racket。",
+    "oss_rivet": "Racket 写逻辑，交付一等原生应用：WinUI 3 / SwiftUI / GTK4 宿主内嵌 Racket 运行时，构建期生成 Swift / C++ / Kotlin 类型化客户端。",
+    "oss_loom": "Racket 全栈 Web 框架：路由、HTML 组件、数据库、认证、OpenAPI 与实时交互统一在一套开发体验中。MIT 开源，当前为开发预览。",
+    "oss_keel": "Rivet 与 Glaze 共享的传输无关应用契约：一个值模型、一套规范字节编码、一个结构化错误形状，两端永远说同一种字节。",
+    "oss_permit": "签名产品权益的开放协议：应用内置公钥，离线验证买断、试用与订阅凭据；需要及时撤销时显式选择在线租约。",
+    "oss_commerce": "独立软件的中立商业编排层：支付事件持久入库、重复投递无害，商业结果签成 Permit 权利——产品不碰渠道密钥，换支付渠道不改产品。",
+    "tagline": "做实用的软件，把复杂的技术讲明白。",
+    "footer_tools": "软件",
+    "footer_writing": "创作",
+    "grp_books": "书籍",
+    "footer_about_h": "关于",
+    "footer_about": "关于与隐私"
+  },
+  "en": {
+    "nav_works": "Software",
+    "books_nav": "Books",
+    "nav_articles": "Articles",
+    "nav_media": "Follow",
+    "nav_oss": "For builders",
+    "software_title": "Independent software",
+    "software_lead": "Useful software for everyday work and engineering practice. Each product page describes actual availability, supported platforms and how to get started.",
+    "software_catalog": "Software catalog",
+    "software_home": "Back to homepage",
+    "works_desc": "Find tools by what you want to do. Each product page explains what is available today, supported platforms and how to get started.",
+    "grp_daily": "Everyday productivity",
+    "tk_tag": "Turn scattered tasks into a clear day",
+    "tk_desc": "Plan your work with lists, reminders and daily tasks. Your data stays local. Available for macOS, Windows and Linux.",
+    "cta_download": "Product & downloads →",
+    "fc_tag": "Find what you need. Get back to work.",
+    "fc_desc": "Use a shortcut to launch apps, retrieve clipboard items, calculate or run familiar commands. Built for macOS, Windows and Linux.",
+    "cta_online": "Explore product →",
+    "mv_tag": "A little companion for healthier workdays",
+    "mv_desc": "Mubi keeps you company and reminds you to drink water, move and rest your eyes without locking your screen. Available for macOS and Windows.",
+    "tp_tag": "The AI-native SSH client",
+    "tp_desc": "Manage SSH hosts, terminal sessions and reusable commands. Use your own model key to help explain output and draft commands. In early development.",
+    "grp_reading": "Reading & learning",
+    "pg_tag": "Read deeply. Keep your files where they are.",
+    "pg_desc": "Open PDFs and EPUBs, resume reading, annotate, and use your own model key for translation or summaries. Available for macOS, Windows and Linux.",
+    "pl_tag": "Make English podcasts easier to follow",
+    "pl_desc": "Use your own model key to transcribe, translate sentence by sentence and summarize. Results are cached locally. Available for macOS, Windows and Linux.",
+    "hd_tag": "Hacker News, in your language",
+    "hd_desc": "Read Hacker News with on-demand translation, thread summaries and daily briefings using your own model key.",
+    "grp_auto": "Automotive",
+    "ax_tag": "The AUTOSAR integration workbench",
+    "ax_desc": "Semantic index for OEM AUTOSAR deliveries — reference tracing, semantic diff between deliveries, ECU impact analysis, communication projection. Reviewed editing gated by semantic diffs, MCP interface for AI agents. Development preview available.",
+    "fp_tag": "Agent-native ECU flashing engine",
+    "fp_desc": "ECU flashing for agents: UDS diagnostics and flashing over CAN (ISO-TP), DoIP and LIN; declarative, versionable flash plans; an agent-first CLI with stable exit codes and failure evidence.",
+    "gs_tag": "The Linux-native gPTP debugging workstation",
+    "gs_desc": "Linux-native gPTP / IEEE 802.1AS debugging: GrandMaster / Slave / Listener in one click, live sync curves, full packet decode, a Doctor readiness check, and a built-in simulator.",
+    "ib_tag": "Inspect and edit firmware images",
+    "ib_desc": "A local HEX, S19 and BIN image workbench: record-level inspection and checksum regeneration. Prototype stage; no production installer yet.",
+    "cta_progress": "View development →",
+    "grp_community": "Community & free tools",
+    "postly_tag": "Markdown publishing",
+    "postly_desc": "Build your own static blog from Obsidian or Markdown. Free and open source; currently a development preview.",
+    "th_tag": "A native client for the Racket community forum",
+    "th_desc": "Read, search and join Racket community discussions on desktop, with optional summaries and translation using your own model key. A free community tool.",
+    "sp_tag": "Native Linux desktop for Resilio Sync",
+    "sp_desc": "Manage the official Resilio Sync daemon, startup and file synchronization from your Linux desktop.",
+    "grp_publishing": "Writing & publishing",
+    "py_tag": "Write the article. Let tools handle publishing.",
+    "py_desc": "Start in Obsidian, format Markdown and render card posts, then deliver drafts through official APIs. See the product site for hosted service and setup requirements.",
+    "pb_tag": "An automotive industry journal for engineers",
+    "pb_desc": "Moving from a daily digest to a paid weekly journal focused on industry developments worth reading closely. See the product site for subscription availability.",
+    "grp_internal": "Internal tools",
+    "fb_tag": "File-encryption resilience workbench",
+    "fb_desc": "Internal tooling: inventory encryption state, verify offline recovery and adversarially test Windows transparent file encryption. Owner-use only; updates ride the rivet-signed channel.",
+    "oss_title": "For builders",
+    "oss_glaze": "Desktop apps with Racket logic and a web UI: native windows hosting the system WebView, pure FFI with no native toolchain, the page calling Racket directly over GLZ1.",
+    "oss_rivet": "Racket logic in first-party native apps: the Racket runtime embedded in WinUI 3 / SwiftUI / GTK4 hosts, with typed Swift / C++ / Kotlin clients generated at build time.",
+    "oss_loom": "A full-stack web framework for Racket: routing, HTML components, databases, authentication, OpenAPI and live interaction in one development experience. MIT-licensed; currently a development preview.",
+    "oss_keel": "The transport-neutral contract shared by Rivet and Glaze: one value model, one canonical byte encoding, one structured error shape — both runtimes speak the same bytes.",
+    "oss_permit": "An open protocol for signed product rights: apps verify purchases, trials and subscriptions offline; timely enforcement uses an explicit managed lease.",
+    "oss_commerce": "Provider-neutral commerce orchestration for independent software: durable payment events in, signed Permit rights out — duplicate delivery is harmless, and switching payment providers never touches the product.",
+    "tagline": "Build useful software. Explain complex technology clearly.",
+    "footer_tools": "Software",
+    "footer_writing": "Writing",
+    "grp_books": "Books",
+    "footer_about_h": "About",
+    "footer_about": "About & privacy"
+  },
+  "__meta__": {
+    "zh": {
+      "title": "软件 · TurLamAI",
+      "description": "为日常工作和工程实践构建实用的软件。各产品主页提供实际可用范围、支持平台和获取方式。"
+    },
+    "en": {
+      "title": "Software · TurLamAI",
+      "description": "Useful software for everyday work and engineering practice. Each product page describes actual availability, supported platforms and how to get started."
+    }
+  }
+}</script>
+</body>
+
+</html>

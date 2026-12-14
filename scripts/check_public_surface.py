@@ -54,7 +54,7 @@ def check():
                 "docs/PUBLIC-PRESENTATION.zh-CN.md"):
         if not (ROOT / rel).is_file():
             problems.append(f"required entry point missing: {rel}")
-    for rel in ("index.html", "books/index.html"):
+    for rel in ("index.html", "books/index.html", "software/index.html"):
         if not (ROOT / rel).is_file():
             problems.append(f"missing page: {rel}")
             continue
@@ -67,7 +67,7 @@ def check():
         for p in problems:
             print("ERROR:", p, file=sys.stderr)
         return 1
-    print("OK: homepage and books catalog checked")
+    print("OK: homepage, books and software catalogs checked")
     print("NOTE: external links, rendered layout and deployed bytes still need manual review")
     return 0
 
@@ -109,12 +109,18 @@ def check_page(rel):
     if rel == "index.html":
         if '/books/' not in page.assets:
             problems.append("homepage does not link to books catalog")
-    else:
+    elif rel == "books/index.html":
         if "/" not in page.assets:
             problems.append("books catalog has no homepage link")
         book_links = re.findall(r'<a href="([^"]+)" class="product-card"', html)
         if not book_links or len(book_links) != len(set(book_links)):
             problems.append("empty catalog or duplicate book links")
+    if rel == "index.html":
+        for href in ("/software/", "/articles/", "https://x.com/turlamai", "https://space.bilibili.com/18394970", "https://www.youtube.com/channel/UCTWl3VJcrcWV74DxSeQDCQg"):
+            if href not in page.assets:
+                problems.append(f"missing creator route: {href}")
+    if rel == "software/index.html" and (not {"works", "oss"}.issubset(page.ids) or "/" not in page.assets):
+        problems.append("software catalog missing sections or homepage route")
     return [f"{rel}: {p}" for p in problems]
 
 

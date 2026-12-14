@@ -5,6 +5,8 @@ on:
     paths:
       - "index.html"
       - "books/**"
+      - "software/**"
+      - "site.css"
       - "assets/**"
       - "README*.md"
       - "docs/PUBLIC-PRESENTATION*.md"
@@ -15,6 +17,8 @@ on:
     paths:
       - "index.html"
       - "books/**"
+      - "software/**"
+      - "site.css"
       - "assets/**"
       - "README*.md"
       - "docs/PUBLIC-PRESENTATION*.md"

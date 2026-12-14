@@ -163,3 +163,21 @@ html[data-theme="dark"] .kit-icon-sun { display: none; }
 
 /* Ported from the old hand-edited family.css (drift issue site-kit#6): */
 .kit-footer-bottom a { color: inherit; font-size: inherit; }
+
+/* Author front door: a compact, equal-weight set of creative paths. */
+.creator-hero { padding-bottom: 36px; }
+.creator-section { padding: 0 0 64px; }
+.creator-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.creator-card { min-width: 0; }
+.creator-card .product-desc { margin-top: 12px; }
+.creator-media { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,290px); gap: 28px; align-items: start; }
+.creator-channel-list { display: grid; gap: 10px; }
+.creator-channel { display: grid; grid-template-columns: minmax(90px,0.65fr) minmax(0,1fr) auto; align-items: center; gap: 12px; padding: 14px 18px; border: 1px solid var(--kit-border); border-radius: var(--kit-radius-l); background: var(--kit-bg-elevated); overflow-wrap: anywhere; }
+.creator-channel:hover { border-color: var(--kit-border-strong); }
+.creator-channel .product-desc { margin: 0; }
+.creator-channel-pending { display: block; color: var(--kit-text-2); background: transparent; }
+.creator-arrow { color: var(--kit-accent-strong); }
+.creator-media .wechat-qr-card { padding: 22px; min-width: 0; }
+.creator-media .wechat-qr-card img { margin: 14px auto 0; width: min(100%,208px); height: auto; }
+.creator-dev { padding-block: 40px; }
+@media (max-width: 768px) { .creator-grid,.creator-media { grid-template-columns: minmax(0,1fr); } .creator-section { padding-bottom: 40px; } .creator-channel { padding: 12px; } .creator-media .wechat-qr-card { max-width: 290px; width: 100%; justify-self: center; } }
