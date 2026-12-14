@@ -8,6 +8,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import sys
+import json
+import re
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -52,7 +54,27 @@ def check():
                 "docs/PUBLIC-PRESENTATION.zh-CN.md"):
         if not (ROOT / rel).is_file():
             problems.append(f"required entry point missing: {rel}")
-    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    for rel in ("index.html", "books/index.html"):
+        if not (ROOT / rel).is_file():
+            problems.append(f"missing page: {rel}")
+            continue
+        problems.extend(check_page(rel))
+    for file, needle in (("README.md", "PUBLIC-PRESENTATION.md"),
+                         ("README.zh-CN.md", "PUBLIC-PRESENTATION.zh-CN.md")):
+        if needle not in (ROOT / file).read_text(encoding="utf-8"):
+            problems.append(f"{file} does not link to the public presentation standard")
+    if problems:
+        for p in problems:
+            print("ERROR:", p, file=sys.stderr)
+        return 1
+    print("OK: homepage and books catalog checked")
+    print("NOTE: external links, rendered layout and deployed bytes still need manual review")
+    return 0
+
+
+def check_page(rel):
+    problems = []
+    html = (ROOT / rel).read_text(encoding="utf-8")
     page = Page()
     page.feed(html)
     page.close()
@@ -69,20 +91,31 @@ def check():
         path = unquote(parts.path)
         if not path or path.startswith("#"):
             continue
-        target = (ROOT / path).resolve()
+        target = (ROOT / rel).parent.joinpath(path).resolve()
         if not target.is_relative_to(ROOT) or not target.is_file():
             problems.append(f"missing or unsafe local asset/link: {link}")
-    for file, needle in (("README.md", "PUBLIC-PRESENTATION.md"),
-                         ("README.zh-CN.md", "PUBLIC-PRESENTATION.zh-CN.md")):
-        if needle not in (ROOT / file).read_text(encoding="utf-8"):
-            problems.append(f"{file} does not link to the public presentation standard")
-    if problems:
-        for p in problems:
-            print("ERROR:", p, file=sys.stderr)
-        return 1
-    print(f"OK: {len(page.ids)} ids, {len(page.fragments)} anchors and {len(page.assets)} link/asset references inspected")
-    print("NOTE: release claims, screenshot provenance, languages and deployed bytes still need manual review")
-    return 0
+    match = re.search(r'<script type="application/json" id="kit-i18n">(.*?)</script>', html, re.S)
+    if not match:
+        problems.append("missing localization dictionary")
+    else:
+        try:
+            dictionaries = json.loads(match.group(1))
+            for key in set(re.findall(r'data-i18n="([^"]+)"', html)):
+                for lang in ("zh", "en"):
+                    if not dictionaries.get(lang, {}).get(key):
+                        problems.append(f"missing {lang} translation: {key}")
+        except (ValueError, AttributeError) as exc:
+            problems.append(f"invalid localization dictionary: {exc}")
+    if rel == "index.html":
+        if '/books/' not in page.assets:
+            problems.append("homepage does not link to books catalog")
+    else:
+        if "/" not in page.assets:
+            problems.append("books catalog has no homepage link")
+        book_links = re.findall(r'<a href="([^"]+)" class="product-card"', html)
+        if not book_links or len(book_links) != len(set(book_links)):
+            problems.append("empty catalog or duplicate book links")
+    return [f"{rel}: {p}" for p in problems]
 
 
 if __name__ == "__main__":

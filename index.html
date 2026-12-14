@@ -68,6 +68,7 @@
             </a>
             <nav class="kit-nav-links">
                 <a href="#works" data-i18n="nav_works">工具</a>
+                <a href="/books/" data-i18n="books_nav">书籍</a>
                 <a href="/articles/" data-i18n="nav_articles">文章</a>
                 <a href="#wechat" data-i18n="nav_wechat" data-lang-block="zh">公众号</a>
                 <a href="#oss" data-i18n="nav_oss">开发者</a>
@@ -99,6 +100,7 @@
                 <p class="kit-lead" data-i18n="subtitle">独立开发的应用与工程工具。整理任务、快速找到文件、专注阅读，或解决棘手的工程问题。找到适合你的那一个。</p>
                 <div class="kit-btn-row">
                     <a href="#works" class="kit-btn kit-btn--primary" data-i18n="cta_works">探索产品</a>
+                    <a href="/books/" class="kit-btn kit-btn--secondary" data-i18n="books_nav">书籍</a>
                     <a href="/articles/" class="kit-btn kit-btn--secondary" data-i18n="cta_writing" data-lang-block="zh">阅读技术文章</a>
                     <a href="/articles/" class="kit-btn kit-btn--secondary" data-i18n="cta_writing" data-lang-block="en" hidden>Read the writing</a>
                 </div>
@@ -185,56 +187,11 @@
 
                 <div class="work-group" id="books">
                     <h3 class="work-group-title" data-i18n="grp_books">书籍</h3>
-                    <div class="product-grid product-grid--2">
-                        <a href="https://racket.jrtx.site" class="product-card product-card--wide" target="_blank" rel="noopener">
-                            <div class="product-wide-head">
-                                <h3 class="product-name">Racket 编程入门</h3>
-                                <p class="product-tagline" data-i18n="rk_tag">从语法到语言设计的在线技术书</p>
-                            </div>
-                            <p class="product-desc" data-i18n="rk_desc">覆盖 Racket 核心语法、宏系统、并发与契约编程，以及用 #lang 创造新语言。</p>
-                            <span class="product-cta" data-i18n="cta_read">在线阅读 →</span>
-                        </a>
-                        <a href="https://fundamentals.jrtx.site" class="product-card product-card--wide" target="_blank" rel="noopener">
-                            <div class="product-wide-head">
-                                <h3 class="product-name">AI 时代的基本功</h3>
-                                <p class="product-tagline" data-i18n="fd_tag">普通人开发缺失的一课</p>
-                            </div>
-                            <p class="product-desc" data-i18n="fd_desc">写给用 AI 造东西的非程序员：机器、网络、云与 AI 的常识，加上把 AI 产物真正拿在手里的判断力。</p>
-                            <span class="product-cta" data-i18n="cta_read">在线阅读 →</span>
-                        </a>
-                        <a href="https://github.com/turlamai/schematics" class="product-card product-card--wide" target="_blank" rel="noopener">
-                            <div class="product-wide-head">
-                                <h3 class="product-name">从电路到原理图</h3>
-                                <p class="product-tagline" data-i18n="sc_tag">硬件设计入门 · 初稿</p>
-                            </div>
-                            <p class="product-desc" data-i18n="sc_desc">从电压、电流与元件讲起，用 KiCad 完成 CAN 温度采集节点的原理图。</p>
-                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
-                        </a>
-                        <a href="https://github.com/turlamai/mechanicals" class="product-card product-card--wide" target="_blank" rel="noopener">
-                            <div class="product-wide-head">
-                                <h3 class="product-name">从受力到结构件</h3>
-                                <p class="product-tagline" data-i18n="mc_tag">电子产品结构设计 · 编写中</p>
-                            </div>
-                            <p class="product-desc" data-i18n="mc_desc">从力学、材料与公差讲起，用 FreeCAD 为电子产品设计可装配的外壳。</p>
-                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
-                        </a>
-                        <a href="https://github.com/turlamai/ui-fundamentals" class="product-card product-card--wide" target="_blank" rel="noopener">
-                            <div class="product-wide-head">
-                                <h3 class="product-name">界面设计的基本功</h3>
-                                <p class="product-tagline" data-i18n="ui_tag">从像素到体验 · 编写中</p>
-                            </div>
-                            <p class="product-desc" data-i18n="ui_desc">面向工程师，理解视觉层级、交互、信息架构与设计系统，建立界面设计判断力。</p>
-                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
-                        </a>
-                        <a href="https://github.com/turlamai/motors" class="product-card product-card--wide" target="_blank" rel="noopener">
-                            <div class="product-wide-head">
-                                <h3 class="product-name">从电流到转矩</h3>
-                                <p class="product-tagline" data-i18n="mt_tag">电机控制入门 · 编写中</p>
-                            </div>
-                            <p class="product-desc" data-i18n="mt_desc">从电磁原理与三相驱动讲起，理解 PID、FOC 与实时控制，最终实现无刷电机恒速转镜。</p>
-                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
-                        </a>
-                    </div>
+                    <a href="/books/" class="product-card">
+                        <h3 class="product-name" data-i18n="books_nav">书籍</h3>
+                        <p class="product-desc" data-i18n="books_intro">从计算机与编程到硬件、结构、界面和电机控制，探索完整的技术书籍目录。</p>
+                        <span class="product-cta" data-i18n="books_all">浏览全部书籍 →</span>
+                    </a>
                 </div>
 
                 <div class="work-group">
@@ -451,7 +408,7 @@
                     <h4 data-i18n="footer_writing">写作</h4>
                     <ul>
                         <li><a href="#wechat" data-i18n="nav_wechat">公众号</a></li>
-                        <li><a href="#books" data-i18n="grp_books">书籍</a></li>
+                        <li><a href="/books/" data-i18n="grp_books">书籍</a></li>
                     </ul>
                 </div>
                 <div>
@@ -518,11 +475,6 @@
     "ax_tag": "AUTOSAR 集成工作台",
     "ax_desc": "语义索引 OEM 交付的 ARXML：引用图追溯、两版交付语义 diff、ECU 影响分析、通信链路投影；受控编辑全程语义 diff 门禁，AI agent 走 MCP 接口，提供开发预览。",
     "cta_progress": "查看开发进展 →",
-    "rk_tag": "从语法到语言设计的在线技术书",
-    "rk_desc": "覆盖 Racket 核心语法、宏系统、并发与契约编程，以及用 #lang 创造新语言。",
-    "fd_tag": "普通人开发缺失的一课",
-    "fd_desc": "写给用 AI 造东西的非程序员：机器、网络、云与 AI 的常识，加上把 AI 产物真正拿在手里的判断力。",
-    "cta_read": "在线阅读 →",
     "oss_title": "为开发者构建的基础库",
     "oss_glaze": "Racket 写逻辑、Web 做 UI 的桌面应用框架：原生窗口内嵌系统 WebView，纯 FFI 免原生工具链，页面经 GLZ1 直调 Racket。",
     "oss_rivet": "Racket 写逻辑，交付一等原生应用：WinUI 3 / SwiftUI / GTK4 宿主内嵌 Racket 运行时，构建期生成 Swift / C++ / Kotlin 类型化客户端。",
@@ -556,15 +508,9 @@
     "grp_internal": "内部工具",
     "fb_tag": "文件加密韧性研究工作台",
     "fb_desc": "内部工具：盘点加密状态、验证离线恢复并对抗性检验 Windows 透明文件加密。仅限所有者使用，不对外分发；更新走 rivet 签名通道。",
-    "sc_tag": "硬件设计入门 · 初稿",
-    "sc_desc": "从电压、电流与元件讲起，用 KiCad 完成 CAN 温度采集节点的原理图。",
-    "mc_tag": "电子产品结构设计 · 编写中",
-    "mc_desc": "从力学、材料与公差讲起，用 FreeCAD 为电子产品设计可装配的外壳。",
-    "ui_tag": "从像素到体验 · 编写中",
-    "ui_desc": "面向工程师，理解视觉层级、交互、信息架构与设计系统，建立界面设计判断力。",
-    "mt_tag": "电机控制入门 · 编写中",
-    "mt_desc": "从电磁原理与三相驱动讲起，理解 PID、FOC 与实时控制，最终实现无刷电机恒速转镜。",
-    "cta_book_source": "查看书籍与目录 →"
+    "books_intro": "从计算机与编程到硬件、结构、界面和电机控制，探索完整的技术书籍目录。",
+    "books_all": "浏览全部书籍 →",
+    "books_nav": "书籍"
   },
   "en": {
     "cta_writing": "Read the writing",
@@ -609,11 +555,6 @@
     "ax_tag": "The AUTOSAR integration workbench",
     "ax_desc": "Semantic index for OEM AUTOSAR deliveries — reference tracing, semantic diff between deliveries, ECU impact analysis, communication projection. Reviewed editing gated by semantic diffs, MCP interface for AI agents. Development preview available.",
     "cta_progress": "View development →",
-    "rk_tag": "An online book: from syntax to language design",
-    "rk_desc": "Racket core syntax, macros, concurrency & contracts, and building new languages with #lang.",
-    "fd_tag": "The missing fundamentals for everyday builders",
-    "fd_desc": "For non-programmers building with AI: machines, networks, the cloud, and the judgment to own what the machine wrote.",
-    "cta_read": "Read online →",
     "oss_title": "For builders",
     "oss_glaze": "Desktop apps with Racket logic and a web UI: native windows hosting the system WebView, pure FFI with no native toolchain, the page calling Racket directly over GLZ1.",
     "oss_rivet": "Racket logic in first-party native apps: the Racket runtime embedded in WinUI 3 / SwiftUI / GTK4 hosts, with typed Swift / C++ / Kotlin clients generated at build time.",
@@ -647,15 +588,9 @@
     "grp_internal": "Internal tools",
     "fb_tag": "File-encryption resilience workbench",
     "fb_desc": "Internal tooling: inventory encryption state, verify offline recovery and adversarially test Windows transparent file encryption. Owner-use only; updates ride the rivet-signed channel.",
-    "sc_tag": "Hardware design · First draft",
-    "sc_desc": "From voltage, current and components to a CAN temperature node schematic in KiCad.",
-    "mc_tag": "Mechanical design · In progress",
-    "mc_desc": "From mechanics, materials and tolerances to an assemblable electronics enclosure in FreeCAD.",
-    "ui_tag": "From pixels to experience · In progress",
-    "ui_desc": "Build design judgment as an engineer through visual hierarchy, interaction, information architecture and design systems.",
-    "mt_tag": "Motor control · In progress",
-    "mt_desc": "From electromagnetism and three-phase drives to PID, FOC and real-time control for a constant-speed brushless scanning mirror.",
-    "cta_book_source": "View book and contents →"
+    "books_intro": "Explore the complete catalog, from computing and programming to circuits, mechanics, interface design and motor control.",
+    "books_all": "Browse all books →",
+    "books_nav": "Books"
   },
   "__meta__": {
     "zh": {

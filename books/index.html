@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-kit-id="portal" data-kit-theme-key="tl-theme" data-kit-lang-key="tl-lang-override-v2">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>书籍 · TurLamAI</title>
+    <meta name="description" content="独立创作的中文技术书籍，涵盖计算机基础、编程、硬件、结构、界面设计与电机控制。">
+    <meta name="google-adsense-account" content="ca-pub-3215512126020129">
+    <link rel="canonical" href="https://jrtx.site/books/">
+    <meta property="og:site_name" content="TurLamAI">
+    <meta property="og:title" content="书籍 · TurLamAI">
+    <meta property="og:description" content="独立创作的中文技术书籍。$2>
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jrtx.site/books/">
+    <meta property="og:image" content="https://jrtx.site/assets/img/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="TurLamAI — 把复杂技术做直观">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="书籍 · TurLamAI">
+    <meta name="twitter:description" content="独立创作的中文技术书籍。$2>
+    <meta name="twitter:image" content="https://jrtx.site/assets/img/og.png">
+    <meta name="theme-color" content="#D97757">
+
+    <!-- Theme + language pre-paint: no flash before the stylesheet paints.
+         Historical keys (tl-theme / tl-lang-override-v2) are carried forward. -->
+    <script>
+        (function () {
+            var t;
+            try { t = localStorage.getItem('tl-theme'); } catch (e) { }
+            if (t !== 'dark' && t !== 'light') {
+                t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            }
+            document.documentElement.dataset.theme = t;
+            var l;
+            try { l = localStorage.getItem('tl-lang-override-v2'); } catch (e) { }
+            if (l !== 'zh' && l !== 'en') {
+                l = (navigator.languages && navigator.languages[0] || navigator.language || 'zh').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
+            }
+            document.documentElement.lang = l === 'zh' ? 'zh-CN' : 'en';
+        })();
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23D97757'/%3E%3Ctext x='50' y='72' font-size='64' font-weight='700' text-anchor='middle' fill='%23FFFFFF' font-family='Georgia,serif'%3E%CE%BB%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../family.css">
+    <link rel="stylesheet" href="../site.css">
+    <link rel="preload" href="../fonts/newsreader-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+    <script src="../family.js" defer></script>
+    <script>
+        var _hmt = _hmt || [];
+        (function () {
+            var hm = document.createElement("script");
+            hm.src = "https://hm.baidu.com/hm.js?8e2445912635226bcba0c400bfb6079d";
+            var s = document.getElementsByTagName("script")[0];
+            s.parentNode.insertBefore(hm, s);
+        })();
+    </script>
+</head>
+
+<body>
+    <header class="kit-nav">
+        <div class="kit-container kit-nav-inner">
+            <a class="kit-brand" href="/">
+                <svg class="kit-brand-mark" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#D97757"/><text x="50" y="72" font-size="64" font-weight="700" text-anchor="middle" fill="#FFFFFF" font-family="Georgia,serif">λ</text></svg>
+                <span>TurLamAI</span>
+            </a>
+            <nav class="kit-nav-links">
+                <a href="/#works" data-i18n="nav_works">工具</a>
+                <a href="/books/" data-i18n="books_nav" aria-current="page">书籍</a>
+                <a href="/articles/" data-i18n="nav_articles">文章</a>
+                <a href="/#wechat" data-i18n="nav_wechat" data-lang-block="zh">公众号</a>
+                <a href="/#oss" data-i18n="nav_oss">开发者</a>
+                <a href="https://github.com/turlamai" target="_blank" rel="noopener">GitHub</a>
+            </nav>
+            <div class="kit-nav-actions">
+                <div class="kit-lang">
+                    <button class="kit-lang-btn" type="button" aria-haspopup="true" aria-expanded="false">
+                        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M1.8 8h12.4M8 1.8c-4.6 4-4.6 8.4 0 12.4 4.6-4 4.6-8.4 0-12.4z"/></svg>
+                        <span class="kit-lang-current">简体中文</span>
+                    </button>
+                    <ul class="kit-lang-menu">
+                        <li><button type="button" data-kit-lang="zh">简体中文</button></li>
+                        <li><button type="button" data-kit-lang="en">English</button></li>
+                    </ul>
+                </div>
+                <button class="kit-icon-btn kit-theme-toggle" type="button" aria-pressed="false" aria-label="Theme">
+                    <svg class="kit-icon-sun" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="4"/><path d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6L16 16M16 4l-1.4 1.4M5.4 14.6L4 16"/></svg>
+                    <svg class="kit-icon-moon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7z"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+        <main id="main">
+        <header class="kit-hero">
+            <div class="kit-container">
+                <h1 data-i18n="books_title">书籍</h1>
+                <p class="kit-lead" data-i18n="books_lead">从基本原理出发，理解技术为什么如此设计，并通过工程实践把知识变成能力。书籍正文为中文。</p>
+                <div class="kit-btn-row">
+                    <a class="kit-btn kit-btn--primary" href="#published" data-i18n="books_published">在线阅读</a>
+                    <a class="kit-btn kit-btn--secondary" href="#in-progress" data-i18n="books_progress">正在创作</a>
+                    <a class="kit-btn kit-btn--secondary" href="/" data-i18n="books_home">返回主页</a>
+                </div>
+            </div>
+        </header>
+        <div class="portal-section">
+            <div class="kit-container">
+                <section class="work-group" aria-labelledby="published">
+                    <h2 id="published" class="work-group-title" data-i18n="books_published">在线阅读</h2>
+                    <div class="product-grid product-grid--2">
+                        <a href="https://racket.jrtx.site" class="product-card">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Racket 编程入门</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="rk_tag">从语法到语言设计的在线技术书</p>
+                            <p class="product-desc" data-i18n="rk_desc">覆盖 Racket 核心语法、宏系统、并发与契约编程，以及用 #lang 创造新语言。</p>
+                            <span class="product-cta" data-i18n="cta_read">在线阅读 →</span>
+                        </a>
+                        <a href="https://fundamentals.jrtx.site" class="product-card">
+                            <div class="product-name-row">
+                                <h3 class="product-name">AI 时代的基本功</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="fd_tag">普通人开发缺失的一课</p>
+                            <p class="product-desc" data-i18n="fd_desc">写给用 AI 造东西的非程序员：机器、网络、云与 AI 的常识，加上把 AI 产物真正拿在手里的判断力。</p>
+                            <span class="product-cta" data-i18n="cta_read">在线阅读 →</span>
+                        </a>
+                    </div>
+                </section>
+                <section class="work-group" aria-labelledby="in-progress">
+                    <h2 id="in-progress" class="work-group-title" data-i18n="books_progress">正在创作</h2>
+                    <div class="product-grid product-grid--2">
+                        <a href="https://github.com/turlamai/schematics" class="product-card">
+                            <div class="product-name-row">
+                                <h3 class="product-name">从电路到原理图</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="sc_tag">硬件设计入门 · 初稿</p>
+                            <p class="product-desc" data-i18n="sc_desc">从电压、电流与元件讲起，用 KiCad 完成 CAN 温度采集节点的原理图。</p>
+                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
+                        </a>
+                        <a href="https://github.com/turlamai/mechanicals" class="product-card">
+                            <div class="product-name-row">
+                                <h3 class="product-name">从受力到结构件</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="mc_tag">电子产品结构设计 · 编写中</p>
+                            <p class="product-desc" data-i18n="mc_desc">从力学、材料与公差讲起，用 FreeCAD 为电子产品设计可装配的外壳。</p>
+                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
+                        </a>
+                        <a href="https://github.com/turlamai/ui-fundamentals" class="product-card">
+                            <div class="product-name-row">
+                                <h3 class="product-name">界面设计的基本功：从像素到体验</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="ui_tag">从像素到体验 · 编写中</p>
+                            <p class="product-desc" data-i18n="ui_desc">面向工程师，理解视觉层级、交互、信息架构与设计系统，建立界面设计判断力。</p>
+                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
+                        </a>
+                        <a href="https://github.com/turlamai/motors" class="product-card">
+                            <div class="product-name-row">
+                                <h3 class="product-name">从电流到转矩</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="mt_tag">电机控制入门 · 编写中</p>
+                            <p class="product-desc" data-i18n="mt_desc">从电磁原理与三相驱动讲起，理解 PID、FOC 与实时控制，最终实现无刷电机恒速转镜。</p>
+                            <span class="product-cta" data-i18n="cta_book_source">查看书籍与目录 →</span>
+                        </a>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="kit-footer">
+        <div class="kit-container">
+            <div class="kit-footer-grid">
+                <div>
+                    <a class="kit-brand" href="/">
+                        <svg class="kit-brand-mark" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#D97757"/><text x="50" y="72" font-size="64" font-weight="700" text-anchor="middle" fill="#FFFFFF" font-family="Georgia,serif">λ</text></svg>
+                        <span>TurLamAI</span>
+                    </a>
+                    <p class="kit-footer-tagline" data-i18n="tagline">为每天的工作，做更趁手的工具</p>
+                </div>
+                <div>
+                    <h4 data-i18n="footer_tools">工具</h4>
+                    <ul>
+                        <li><a href="/#works" data-i18n="nav_works">工具</a></li>
+                        <li><a href="/#oss" data-i18n="nav_oss">开发者</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 data-i18n="footer_writing">写作</h4>
+                    <ul>
+                        <li><a href="/#wechat" data-i18n="nav_wechat">公众号</a></li>
+                        <li><a href="/books/" data-i18n="grp_books">书籍</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 data-i18n="footer_about_h">关于</h4>
+                    <ul>
+                        <li><a href="https://github.com/turlamai/turlamai.github.io/blob/master/docs/ABOUT.md" data-i18n="footer_about" data-en-href="https://github.com/turlamai/turlamai.github.io/blob/master/docs/ABOUT.md" data-zh-href="https://github.com/turlamai/turlamai.github.io/blob/master/docs/ABOUT.zh-CN.md">About &amp; privacy</a></li>
+                        <li><a href="https://github.com/turlamai" target="_blank" rel="noopener">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="kit-footer-bottom">
+                <span>© 2026 TurLamAI</span>
+                <span>
+                    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">苏ICP备2026093284号-1</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="https://beian.mps.gov.cn/#/query/webSearch?code=32132202001612" target="_blank" rel="noopener">苏公网安备32132202001612号</a>
+                </span>
+                <span class="kit-mono">site-kit v1.1.1</span>
+            </div>
+        </div>
+    </footer>
+
+    <script type="application/json" id="kit-i18n">{
+  "zh": {
+    "nav_works": "工具",
+    "books_nav": "书籍",
+    "nav_articles": "文章",
+    "nav_wechat": "公众号",
+    "nav_oss": "开发者",
+    "books_title": "书籍",
+    "books_lead": "从基本原理出发，理解技术为什么如此设计，并通过工程实践把知识变成能力。书籍正文为中文。",
+    "books_published": "在线阅读",
+    "books_progress": "正在创作",
+    "books_home": "返回主页",
+    "rk_tag": "从语法到语言设计的在线技术书",
+    "rk_desc": "覆盖 Racket 核心语法、宏系统、并发与契约编程，以及用 #lang 创造新语言。",
+    "cta_read": "在线阅读 →",
+    "fd_tag": "普通人开发缺失的一课",
+    "fd_desc": "写给用 AI 造东西的非程序员：机器、网络、云与 AI 的常识，加上把 AI 产物真正拿在手里的判断力。",
+    "sc_tag": "硬件设计入门 · 初稿",
+    "sc_desc": "从电压、电流与元件讲起，用 KiCad 完成 CAN 温度采集节点的原理图。",
+    "cta_book_source": "查看书籍与目录 →",
+    "mc_tag": "电子产品结构设计 · 编写中",
+    "mc_desc": "从力学、材料与公差讲起，用 FreeCAD 为电子产品设计可装配的外壳。",
+    "ui_tag": "从像素到体验 · 编写中",
+    "ui_desc": "面向工程师，理解视觉层级、交互、信息架构与设计系统，建立界面设计判断力。",
+    "mt_tag": "电机控制入门 · 编写中",
+    "mt_desc": "从电磁原理与三相驱动讲起，理解 PID、FOC 与实时控制，最终实现无刷电机恒速转镜。",
+    "tagline": "为每天的工作，做更趁手的工具",
+    "footer_tools": "工具",
+    "footer_writing": "写作",
+    "grp_books": "书籍",
+    "footer_about_h": "关于",
+    "footer_about": "关于与隐私"
+  },
+  "en": {
+    "nav_works": "Tools",
+    "books_nav": "Books",
+    "nav_articles": "Articles",
+    "nav_wechat": "WeChat",
+    "nav_oss": "For builders",
+    "books_title": "Books",
+    "books_lead": "Understand why technology is designed the way it is, starting from first principles and turning knowledge into practical engineering skills. The books themselves are in Chinese.",
+    "books_published": "Read online",
+    "books_progress": "In progress",
+    "books_home": "Back to homepage",
+    "rk_tag": "An online book: from syntax to language design",
+    "rk_desc": "Racket core syntax, macros, concurrency & contracts, and building new languages with #lang.",
+    "cta_read": "Read online →",
+    "fd_tag": "The missing fundamentals for everyday builders",
+    "fd_desc": "For non-programmers building with AI: machines, networks, the cloud, and the judgment to own what the machine wrote.",
+    "sc_tag": "Hardware design · First draft",
+    "sc_desc": "From voltage, current and components to a CAN temperature node schematic in KiCad.",
+    "cta_book_source": "View book and contents →",
+    "mc_tag": "Mechanical design · In progress",
+    "mc_desc": "From mechanics, materials and tolerances to an assemblable electronics enclosure in FreeCAD.",
+    "ui_tag": "From pixels to experience · In progress",
+    "ui_desc": "Build design judgment as an engineer through visual hierarchy, interaction, information architecture and design systems.",
+    "mt_tag": "Motor control · In progress",
+    "mt_desc": "From electromagnetism and three-phase drives to PID, FOC and real-time control for a constant-speed brushless scanning mirror.",
+    "tagline": "Make everyday work a little easier",
+    "footer_tools": "Tools",
+    "footer_writing": "Writing",
+    "grp_books": "Books",
+    "footer_about_h": "About",
+    "footer_about": "About & privacy"
+  },
+  "__meta__": {
+    "zh": {
+      "title": "书籍 · TurLamAI",
+      "description": "独立创作的中文技术书籍，涵盖计算机基础、编程、硬件、结构、界面设计与电机控制。"
+    },
+    "en": {
+      "title": "Books · TurLamAI",
+      "description": "Independent technical books in Chinese, covering computing, programming, circuits, mechanics, interface design and motor control."
+    }
+  }
+}</script>
+</body>
+</html>

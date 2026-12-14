@@ -28,6 +28,8 @@ Most applications remain development previews. Each page and paired user guide d
 | [Bitsmith](https://bitsmith.jrtx.site/) | Prototype workbench for inspecting and safely editing HEX, S19 and BIN firmware images; no production installer. |
 | [FileBoundary](https://github.com/turlamai/fileboundary) | Internal Windows tooling for file-encryption resilience: inventory, verified offline recovery and adversarial research; owner-use only. |
 
+[Books](https://jrtx.site/books/) — the complete catalog of Chinese technical books, including published works and works in progress.
+
 [About and privacy](docs/ABOUT.md). Chinese books and third-party archives retain the original content language.
 
 ## Features
