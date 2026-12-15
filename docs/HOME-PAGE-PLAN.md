@@ -5,37 +5,13 @@ self-hosted-font architecture. Implement separately from active product work.
 
 ## jrtx.site information architecture
 
-Owner direction, 2026-12-14: the homepage is the author’s long-term creative hub, with equal entry points for independent software, technical books and writing. Keep full software/library and book catalogs at `/software/` and `/books/`; articles remain at `/articles/`. Present the author as an employed engineer creating outside work, not as an already full-time independent developer. Link the confirmed X, Bilibili, YouTube and GitHub accounts. Group the WeChat official account (articles, photo posts and updates) and WeChat Channels (short videos) with separate scan cards. The Channels name is 图兰智 and its QR asset is cropped and web-optimized from the owner-provided image; phone scanning remains to be verified. Keep the official account name TuringLambdaAI until its rename is confirmed. Photo posts belong to the existing official account, not a separate platform entry. Do not add speculative platforms or fake account links. This supersedes the homepage hierarchy in the original brief below; product landing-page requirements remain in force.
-
-
-The current page leads with the author and then presents a long technical
-catalog. Keep the writing/community identity, but give a visitor a faster route
-to a useful product. First screen: a concrete independent-software promise,
-one short author sentence, primary “Explore tools / 寻找工具” and secondary
-“Read the writing / 阅读文章”. Keep the Chinese WeChat path and English GitHub
-path as secondary community choices.
-
-Below it, show at most three featured product stories, initially Taskly,
-Fulcrum and Booklight when their linked release and primary flow are verified.
-Choose the actual featured set from readiness, not this list alone. Each story
-contains one user outcome, a real product screenshot, availability, current
-business model in words and one primary CTA. Automotive tools get a separate
-professional section. The complete catalog follows in compact categories:
-Productivity, Reading & Learning, Automotive, Community & Writing. Put
-experimental/unreleased products in a clearly labelled “In the lab” group.
-
-Do not give Alpha, maintenance, and released products identical “Download”
-weight. Released products link to their product site; unreleased products use
-“View progress”. Frameworks live in a separate “For builders” section, with the
-Rivet/Glaze choice and Keel/Permit/Commerce roles stated briefly. Framework
-names become secondary metadata on product cards, not the sales argument.
-
+Owner direction, 2026-12-15: jrtx.site is the personal brand homepage, not a product storefront or an aggregated feed. A first-time visitor should understand who the author is, what he makes, and where he publishes. Use one editorial reading column, a short truthful author introduction, two work destinations (software including libraries, and books), and a single platform list (personal blog, X, Bilibili, YouTube, GitHub, WeChat official account and Channels). The blog is a first-party platform at the existing /articles/ route, not a third work catalog. QR codes expand on demand; retain the confirmed account names, existing QR assets and stable historical URLs/anchors. Do not duplicate homepage destinations in its header or footer. Catalog pages own the full inventories, and product pages own current availability. The generated blog links home and to its own archive and RSS, not back to the homepage's platform section. Preserve bilingual copy, theme switching, legal notices and self-hosted styling. This supersedes earlier homepage hierarchy and product-feature proposals; product-specific landing-page standards below remain in force.
 
 ## Customer information versus maintainer decisions
 
-jrtx.site is the user-facing directory of the whole product family. Its navigation and footer must not link to PORTFOLIO, draft PRICING policies, agent handoffs or internal implementation plans. Keep those discoverable through the repository's maintainer map and AGENTS. A public repository does not make every document a customer journey.
+The /software/ catalog is the user-facing directory of the product family; jrtx.site is the personal introduction and entry point. Its navigation and footer must not link to PORTFOLIO, draft PRICING policies, agent handoffs or internal implementation plans. Keep those discoverable through the repository's maintainer map and AGENTS. A public repository does not make every document a customer journey.
 
-The main site answers what a product does, who it serves, what is available and where to try it. Each product site owns the actual public offer: price, included rights, trial, renewal/cancellation and support when ready for sale. Before then, state current free/development availability and honest maturity. Do not add a portfolio-wide pricing center while product offers remain hypotheses. A public roadmap is optional and explains user outcomes rather than internal tasks.
+The software catalog answers what a product does, who it serves, what is available and where to try it. Each product site owns the actual public offer: price, included rights, trial, renewal/cancellation and support when ready for sale. Before then, state current free/development availability and honest maturity. Do not add a portfolio-wide pricing center while product offers remain hypotheses. A public roadmap is optional and explains user outcomes rather than internal tasks.
 
 ## Product page template
 

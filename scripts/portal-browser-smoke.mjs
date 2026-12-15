@@ -40,16 +40,16 @@ try {
         }));
         check(state.width <= state.viewport + 2, "horizontal overflow: " + state.width);
         check(state.broken.length === 0, "broken image: " + state.broken.join(", "));
-        check(state.nav.length === 4 && state.nav.every(a=>a.visible), "primary navigation missing or hidden");
+        check(state.nav.length === (path === "/" ? 0 : 3) && state.nav.every(a=>a.visible), "primary navigation missing or hidden");
         if (path === "/") {
-          check(await page.locator(".creator-card").count() === 3, "missing creator routes");
-          check(await page.locator(".creator-qr-image img").count() === 2, "missing QR images");
+          check(await page.locator(".home-work").count() === 2, "missing creator routes");
+          check(await page.locator(".home-qr-content img").count() === 2, "missing QR images");
           for (const img of await page.locator(".creator-qr-image img").all()) {
             await img.scrollIntoViewIfNeeded();
             await img.evaluate(el => el.decode());
             check(await img.evaluate(el => el.naturalWidth > 0), "invalid QR image");
           }
-          check(await page.locator(".creator-channel[href]").count() === 4, "missing channels");
+          check(await page.locator(".home-platform").count() === 7, "missing channels");
           await page.evaluate(() => scrollTo(0,0));
         }
         if (path === "/books/") check(await page.locator(".product-card").count() >= 6, "missing book cards");
@@ -69,12 +69,12 @@ try {
     await page.goto(origin + "/");
     await page.locator(".kit-lang-btn").click();
     await page.locator('[data-kit-lang="en"]').click();
-    await page.waitForFunction(() => document.documentElement.lang === "en" && document.querySelector("h1").textContent.includes("Build useful software"));
+    await page.waitForFunction(() => document.documentElement.lang === "en" && document.querySelector("h1").textContent.includes("TurLamAI"));
     const before = await page.evaluate(() => document.documentElement.dataset.theme);
     await page.locator(".kit-theme-toggle").click();
     const after = before === "dark" ? "light" : "dark";
     await page.waitForFunction(t=>document.documentElement.dataset.theme===t,after);
-    await page.locator('.kit-nav-links a[href="/books/"]').click();
+    await page.locator('.home-work[href="/books/"]').click();
     await page.waitForURL(origin + "/books/");
     await page.waitForFunction(t=>document.documentElement.lang === "en" && document.documentElement.dataset.theme === t,after);
     await page.locator('.kit-nav-links a[href="/software/"]').click();
@@ -83,9 +83,9 @@ try {
     await page.locator('.kit-nav-links a[href="/articles/"]').click();
     await page.waitForURL(origin + "/articles/");
     await page.waitForFunction(t=>document.documentElement.lang === "en" && document.documentElement.dataset.theme === t,after);
-    await page.locator('.kit-nav-links a[href="/#wechat"]').click();
-    await page.waitForURL(origin + "/#wechat");
-    check(await page.locator("#wechat").isVisible(),"follow section unavailable");
+    await page.locator('.kit-nav .kit-brand').click();
+    await page.waitForURL(origin + "/");
+    check(await page.locator("#wechat").isVisible(),"platform section unavailable");
     console.log("PASS language/theme controls and mobile navigation");
   } catch(err) { errors.push("controls: " + err.message); }
   await ctx.close();

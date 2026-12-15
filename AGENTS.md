@@ -22,11 +22,11 @@ inputs must be reported as unverified, not silently claimed current.
 
 **English** · [简体中文](AGENTS.zh-CN.md)
 
-This repository is the TurLamAI family front door at jrtx.site: hand-written static HTML/CSS, no dependencies or build step, served by GitHub Pages.
+This repository is the TurLamAI personal brand front door at jrtx.site: hand-written static HTML/CSS, no dependencies or build step, served by GitHub Pages.
 
 ## Source map and local preview
 
-- `index.html`: page structure, product cards and the Chinese/English i18n dictionaries.
+- `index.html`: personal introduction, work and platform destinations, and Chinese/English i18n dictionaries; full catalogs live in `software/` and `books/`.
 - `assets/`: self-hosted variable fonts and images.
 - `CNAME`: custom-domain binding.
 - `README.md` / `README.zh-CN.md`: paired public introductions.
@@ -57,4 +57,4 @@ Follow [the language policy](docs/DOCUMENTATION-LANGUAGES.md). Default public do
 
 ## Customer navigation boundary
 
-The main site is a product discovery front door. Keep portfolio strategy, draft pricing, authorization implementation plans and agent handoffs in repository maintainer documentation, outside customer navigation and footers. Product sites explain current availability and link to public prices/terms only when the offer is ready; a future price is not a live offer. Public progress pages, when useful, describe user outcomes and distinguish shipped work from plans without exposing internal execution queues.
+The main site is a personal brand front door; `/software/` is the product discovery catalog. Keep the homepage focused on identity, work and publishing platforms without repeated destination navigation. Keep portfolio strategy, draft pricing, authorization implementation plans and agent handoffs in repository maintainer documentation, outside customer navigation and footers. Product sites explain current availability and link to public prices/terms only when the offer is ready; a future price is not a live offer. Public progress pages, when useful, describe user outcomes and distinguish shipped work from plans without exposing internal execution queues.

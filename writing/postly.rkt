@@ -5,8 +5,6 @@
 (define config
   (hasheq 'title "TurLamAI · 图兰智"
           'base-url "https://jrtx.site/articles"
-          'nav '(("软件 / Software" . "https://jrtx.site/software/")
-                 ("书籍 / Books" . "https://jrtx.site/books/")
-                 ("文章 / Articles" . "/")
-                 ("关注 / Follow" . "https://jrtx.site/#wechat")
+          'nav '(("图兰智 / Home" . "https://jrtx.site/")
+                 ("博客 / Blog" . "/blog/")
                  ("RSS" . "/feed.xml"))))

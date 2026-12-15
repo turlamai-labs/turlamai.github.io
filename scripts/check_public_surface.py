@@ -80,7 +80,7 @@ def check_page(rel):
     page.close()
     problems.extend(page.errors)
     nav = re.search(r'<nav class="kit-nav-links"[^>]*>(.*?)</nav>', html, re.S)
-    if not nav or any(f'href="{route}"' not in nav.group(1) for route in ("/software/", "/books/", "/articles/", "/#wechat")):
+    if rel != "index.html" and (not nav or any(f'href="{route}"' not in nav.group(1) for route in ("/software/", "/books/", "/articles/")) or 'href="/#wechat"' in nav.group(1)):
         problems.append("missing primary navigation routes")
     if "<html" not in html or not page.ids:
         problems.append("main page is missing expected semantic structure")
@@ -110,6 +110,10 @@ def check_page(rel):
         except (ValueError, AttributeError) as exc:
             problems.append(f"invalid localization dictionary: {exc}")
     if rel == "index.html":
+        if nav:
+            problems.append("homepage repeats destination navigation")
+        if html.count('class="home-work"') != 2 or html.count('class="home-platform"') != 7:
+            problems.append("homepage must have two work destinations and seven platform entries")
         if '/books/' not in page.assets:
             problems.append("homepage does not link to books catalog")
         for asset in ("assets/img/wechat-qr.jpg", "assets/img/wechat-channels-qr.webp"):
