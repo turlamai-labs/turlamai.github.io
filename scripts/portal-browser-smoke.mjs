@@ -50,6 +50,8 @@ try {
             check(await img.evaluate(el => el.naturalWidth > 0), "invalid QR image");
           }
           check(await page.locator(".home-platform").count() === 7, "missing channels");
+          for (const summary of await page.locator(".home-qr[open] summary").all()) await summary.click();
+          check(await page.locator(".home-qr[open]").count() === 0, "QR details not collapsed");
           await page.evaluate(() => scrollTo(0,0));
         }
         if (path === "/books/") check(await page.locator(".product-card").count() >= 6, "missing book cards");
