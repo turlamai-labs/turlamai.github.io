@@ -81,10 +81,18 @@ jobs:
           printf '# CI fixture\n\n![](/assets/fixture.png)\n' > "$article"
           printf 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a7/wAAAAASUVORK5CYII=' | base64 --decode > "$content/assets/fixture.png"
           bash scripts/build-articles.sh "$content" "$RUNNER_TEMP/fixture-site"
-          grep -F 'src="/articles/assets/fixture.png"' "$RUNNER_TEMP/fixture-site/$page"
+          grep -F 'src="/blog/assets/fixture.png"' "$RUNNER_TEMP/fixture-site/$page"
           cmp "$content/assets/fixture.png" "$RUNNER_TEMP/fixture-site/assets/fixture.png"
           for file in feed.xml sitemap.xml; do
-            grep -F 'https://jrtx.site/articles/blog/2026/01/01/fixture/' "$RUNNER_TEMP/fixture-site/$file"
+            grep -F 'https://jrtx.site/blog/blog/2026/01/01/fixture/' "$RUNNER_TEMP/fixture-site/$file"
+          done
+          bash scripts/assemble-portal.sh "$RUNNER_TEMP/fixture-site" "$RUNNER_TEMP/fixture-portal"
+          fixture="$RUNNER_TEMP/fixture-portal"
+          route=/blog/2026/01/01/fixture/
+          test -s "$fixture${route}index.html"
+          grep -Fq "url=$route" "$fixture/articles/$page"
+          for file in feed.xml sitemap.xml; do
+            grep -Fq "https://jrtx.site$route" "$fixture/blog/$file"
           done
           rm "$article"
           bash scripts/build-articles.sh "$content" "$RUNNER_TEMP/withdrawn-site"
@@ -97,11 +105,16 @@ jobs:
         run: bash scripts/assemble-portal.sh "$RUNNER_TEMP/articles" "$RUNNER_TEMP/portal"
       - name: Verify generated article navigation
         run: |
-          for page in "$RUNNER_TEMP/portal/articles/index.html" "$RUNNER_TEMP/portal/articles/blog/index.html"; do
-            for route in "https://jrtx.site/software/" "https://jrtx.site/books/" "/articles/" "https://jrtx.site/#wechat" "/articles/feed.xml"; do
-              grep -Fq "href=\"$route\"" "$page"
+          for page in "$RUNNER_TEMP/portal/blog/index.html" "$RUNNER_TEMP/portal/blog/archive/index.html"; do
+            for route in "https://jrtx.site/" "/blog/archive/" "/blog/feed.xml"; do
+              if ! grep -Fq "href=\"$route\"" "$page"; then
+                echo "Missing navigation route $route in $page" >&2
+                exit 1
+              fi
             done
           done
+          cmp "$RUNNER_TEMP/portal/"{articles,blog}/feed.xml
+          grep -Fq 'url=/blog/' "$RUNNER_TEMP/portal/articles/index.html"
           test -s "$RUNNER_TEMP/portal/software/index.html"
           test -s "$RUNNER_TEMP/portal/books/index.html"
       - uses: actions/upload-artifact@v4

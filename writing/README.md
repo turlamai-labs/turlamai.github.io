@@ -4,7 +4,7 @@
 
 ## Publish from Obsidian
 
-In [Obsidian Postly](https://github.com/turlamai/obsidian-postly), set owner to `turlamai`, repository to `turlamai.github.io`, branch to `articles-content`, and target directory to `blog`. Use an existing token with Contents read/write limited to this repository. The branch contains public Markdown and staged images. Publish and withdraw from Obsidian, then verify the article at [jrtx.site/articles/](https://jrtx.site/articles/) after deployment.
+In [Obsidian Postly](https://github.com/turlamai/obsidian-postly), set owner to `turlamai`, repository to `turlamai.github.io`, branch to `articles-content`, and target directory to `blog`. Use an existing token with Contents read/write limited to this repository. The branch contains public Markdown and staged images. Publish and withdraw from Obsidian, then verify the article at [jrtx.site/blog/](https://jrtx.site/blog/) after deployment.
 
 ## Preview and deploy
 
@@ -16,7 +16,7 @@ bash scripts/assemble-portal.sh /tmp/jrtx-articles-preview /tmp/jrtx-portal-prev
 python3 -m http.server 8000 --directory /tmp/jrtx-portal-preview
 ```
 
-Both output paths must be new. The assembled portal uses the current Git commit and replaces only the generated Articles subtree of the public site.
+Both output paths must be new. The assembled portal uses the current Git commit and publishes /blog/ with /blog/archive/ and /blog/feed.xml. Old /articles/ pages use static redirects and the old feed stays available.
 
 The workflow builds the complete portal on pull requests, on `master` pushes, after content changes, on a twice-hourly fallback schedule and on manual dispatch. The `portal-preview` artifact includes the complete portal, and the run summary records the exact content commit. With Pages set to GitHub Actions and `POSTLY_PAGES_DEPLOY=true`, production runs deploy that assembled portal. GitHub can delay queued or scheduled runs.
 
