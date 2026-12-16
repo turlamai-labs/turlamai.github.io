@@ -21,7 +21,7 @@ try {
     }, v);
     await ctx.route("**/*", route => route.request().url().startsWith(origin + "/") ? route.continue() : route.abort());
     const page = await ctx.newPage();
-    for (const path of ["/", "/software/", "/books/", "/articles/"]) {
+    for (const path of ["/", "/software/", "/books/", "/blog/"]) {
       try {
         const response = await page.goto(origin + path, { waitUntil: "domcontentloaded" });
         check(response?.ok(), "missing route");
@@ -96,8 +96,8 @@ try {
     await page.locator('.kit-nav-links a[href="/software/"]').click();
     await page.waitForURL(origin + "/software/");
     await page.waitForFunction(t=>document.documentElement.lang === "en" && document.documentElement.dataset.theme === t,after);
-    await page.locator('.kit-nav-links a[href="/articles/"]').click();
-    await page.waitForURL(origin + "/articles/");
+    await page.locator('.kit-nav-links a[href="/blog/"]').click();
+    await page.waitForURL(origin + "/blog/");
     await page.waitForFunction(t=>document.documentElement.lang === "en" && document.documentElement.dataset.theme === t,after);
     await page.locator('.kit-nav .kit-brand').click();
     await page.waitForURL(origin + "/");

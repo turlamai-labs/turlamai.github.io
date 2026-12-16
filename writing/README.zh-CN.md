@@ -4,7 +4,7 @@
 
 ## 从 Obsidian 发布
 
-在 [Obsidian Postly](https://github.com/turlamai/obsidian-postly) 中设置所有者 `turlamai`、仓库 `turlamai.github.io`、分支 `articles-content` 和目标目录 `blog`，使用只对该仓库授予 Contents 读写权限的 token。这个分支存放公开 Markdown 和已选图片。从 Obsidian 发布或撤回，部署后到 [jrtx.site/articles/](https://jrtx.site/articles/) 核实。
+在 [Obsidian Postly](https://github.com/turlamai/obsidian-postly) 中设置所有者 `turlamai`、仓库 `turlamai.github.io`、分支 `articles-content` 和目标目录 `blog`，使用只对该仓库授予 Contents 读写权限的 token。这个分支存放公开 Markdown 和已选图片。从 Obsidian 发布或撤回，部署后到 [jrtx.site/blog/](https://jrtx.site/blog/) 核实。
 
 ## 预览和部署
 
@@ -16,7 +16,7 @@ bash scripts/assemble-portal.sh /tmp/jrtx-articles-preview /tmp/jrtx-portal-prev
 python3 -m http.server 8000 --directory /tmp/jrtx-portal-preview
 ```
 
-两个输出目录都须是新路径。整站产物以当前 Git 提交为底，只替换公开站点内由 Postly 生成的 Articles 目录。
+两个输出目录都须是新路径。整站产物以当前 Git 提交为底，发布 /blog/、归档 /blog/archive/ 和订阅 /blog/feed.xml。旧 /articles/ 页面使用静态跳转，旧订阅地址继续更新。
 
 工作流在 PR、`master` 更新、内容变更、每小时两次的兜底定时运行及手动触发时构建整站。`portal-preview` 包含完整站点，运行摘要会记录实际使用的内容提交。Pages 来源设为 GitHub Actions 且 `POSTLY_PAGES_DEPLOY=true` 时，生产运行会部署组装好的整站。GitHub 可能延迟排队或定时运行。
 

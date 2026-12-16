@@ -2,7 +2,7 @@
 
 **TurLamAI · 图兰智** — [jrtx.site](https://jrtx.site) is the author's personal website, with software and books as works and the blog alongside other publishing platforms. Build useful software; explain complex technology clearly.
 
-[Software and libraries](https://jrtx.site/software/) · [Books](https://jrtx.site/books/) · [Personal blog](https://jrtx.site/articles/)
+[Software and libraries](https://jrtx.site/software/) · [Books](https://jrtx.site/books/) · [Personal blog](https://jrtx.site/blog/)
 
 **English** · [中文](README.zh-CN.md)
 

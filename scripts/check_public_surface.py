@@ -54,7 +54,7 @@ def check():
                 "docs/PUBLIC-PRESENTATION.zh-CN.md"):
         if not (ROOT / rel).is_file():
             problems.append(f"required entry point missing: {rel}")
-    for rel in ("index.html", "books/index.html", "software/index.html", "articles/index.html"):
+    for rel in ("index.html", "books/index.html", "software/index.html", "blog/index.html"):
         if not (ROOT / rel).is_file():
             problems.append(f"missing page: {rel}")
             continue
@@ -80,7 +80,7 @@ def check_page(rel):
     page.close()
     problems.extend(page.errors)
     nav = re.search(r'<nav class="kit-nav-links"[^>]*>(.*?)</nav>', html, re.S)
-    if rel != "index.html" and (not nav or any(f'href="{route}"' not in nav.group(1) for route in ("/software/", "/books/", "/articles/")) or 'href="/#wechat"' in nav.group(1)):
+    if rel != "index.html" and (not nav or any(f'href="{route}"' not in nav.group(1) for route in ("/software/", "/books/", "/blog/")) or 'href="/#wechat"' in nav.group(1)):
         problems.append("missing primary navigation routes")
     if "<html" not in html or not page.ids:
         problems.append("main page is missing expected semantic structure")
@@ -133,7 +133,7 @@ def check_page(rel):
         if not book_links or len(book_links) != len(set(book_links)):
             problems.append("empty catalog or duplicate book links")
     if rel == "index.html":
-        for href in ("/software/", "/articles/", "https://x.com/turlamai", "https://space.bilibili.com/18394970", "https://www.youtube.com/channel/UCTWl3VJcrcWV74DxSeQDCQg"):
+        for href in ("/software/", "/blog/", "https://x.com/turlamai", "https://space.bilibili.com/18394970", "https://www.youtube.com/channel/UCTWl3VJcrcWV74DxSeQDCQg"):
             if href not in page.assets:
                 problems.append(f"missing creator route: {href}")
     if rel == "software/index.html" and (not {"works", "oss"}.issubset(page.ids) or "/" not in page.assets):

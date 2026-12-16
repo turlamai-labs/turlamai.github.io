@@ -2,7 +2,7 @@
 
 **TurLamAI · 图兰智** — [jrtx.site](https://jrtx.site) 是作者的个人主页，集中介绍本人、软件与书籍作品，以及包括个人博客在内的创作平台。做实用的软件，把复杂的技术讲明白。
 
-[软件与基础库](https://jrtx.site/software/) · [书籍](https://jrtx.site/books/) · [个人博客](https://jrtx.site/articles/)
+[软件与基础库](https://jrtx.site/software/) · [书籍](https://jrtx.site/books/) · [个人博客](https://jrtx.site/blog/)
 
 [English](README.md) · **中文**
 
