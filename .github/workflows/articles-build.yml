@@ -33,7 +33,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: turlamai/postly
-          ref: 7c212a7fd479139383e9c836bc9134a55fcfe77a
+          ref: 31e8b6de7cd4b8d4cfdec9d91200ed3e015dd4e8
           path: deps/postly
       - uses: Bogdanp/setup-racket@v1.11
         with:
@@ -90,6 +90,25 @@ jobs:
           fixture="$RUNNER_TEMP/fixture-portal"
           route=/blog/2026/01/01/fixture/
           test -s "$fixture${route}index.html"
+          python3 - "$fixture${route}index.html" <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import sys
+
+          class Headings(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.ids = []
+
+              def handle_starttag(self, tag, attrs):
+                  if tag == "h1":
+                      self.ids.append(dict(attrs).get("id"))
+
+          page = Headings()
+          page.feed(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          if page.ids != ["ci-fixture"]:
+              raise SystemExit(f"Expected one anchored fixture title, got {page.ids}")
+          PY
           grep -Fq "url=$route" "$fixture/articles/$page"
           for file in feed.xml sitemap.xml; do
             grep -Fq "https://jrtx.site$route" "$fixture/blog/$file"
