@@ -44,13 +44,27 @@ try {
         if (path === "/") {
           check(await page.locator(".home-work").count() === 2, "missing creator routes");
           check(await page.locator(".home-qr-content img").count() === 2, "missing QR images");
-          for (const img of await page.locator(".creator-qr-image img").all()) {
+          check(await page.locator(".home-platform").count() === 7, "missing channels");
+          const qrDetails = page.locator(".home-qr");
+          check(await qrDetails.count() === 2, "missing QR disclosures");
+          check(await page.locator(".home-qr[open]").count() === 0, "QR details should start collapsed");
+          for (const details of await qrDetails.all()) {
+            const summary = details.locator("summary");
+            await summary.scrollIntoViewIfNeeded();
+            await summary.focus();
+            await summary.press("Enter");
+            check(await details.evaluate(el => el.open), "QR detail did not open with keyboard");
+            const img = details.locator("img");
+            check(await img.isVisible(), "expanded QR image hidden");
             await img.scrollIntoViewIfNeeded();
             await img.evaluate(el => el.decode());
             check(await img.evaluate(el => el.naturalWidth > 0), "invalid QR image");
+            check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2),
+              "expanded QR causes horizontal overflow");
+            await summary.focus();
+            await summary.press("Space");
+            check(!(await details.evaluate(el => el.open)), "QR detail did not collapse with keyboard");
           }
-          check(await page.locator(".home-platform").count() === 7, "missing channels");
-          for (const summary of await page.locator(".home-qr[open] summary").all()) await summary.click();
           check(await page.locator(".home-qr[open]").count() === 0, "QR details not collapsed");
           await page.evaluate(() => scrollTo(0,0));
         }
