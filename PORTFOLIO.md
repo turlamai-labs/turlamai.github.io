@@ -28,13 +28,13 @@ This is **not** a promise that every future edition will be free forever. Any fu
 | --- | --- | --- |
 | Everyday tools | Taskly, Fulcrum, MoveBit, TermPilot | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
 | Reading | Booklight, PodLens, HackDigest | Reading/listening quality, BYOK privacy and recovery; no hosted paid Pro plans |
-| Automotive | Autarx, FlashPilot, gPTP Studio, Bitsmith | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
+| Automotive | Autarx, FlashPilot, gPTP Studio, Bitsmith, Canal | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
 | Community and free tools | Threadly, SyncPilot | Free community tools, accurately labeled; no paywalls |
 | Internal tools | FileBoundary | Owner-use only; not sold or publicly distributed; Windows security research tooling with a rivet-signed update channel |
 | Publishing | **Publy**, **Pitboard** | Active commercial exceptions: Publy under its PRICING decision's gates and open work; Pitboard as the paid automotive weekly journal under repo decision `2026-12-paid-journal-1` |
 | Content | Racket Programming | Publication and attribution, not products to paywall |
 
-Bitsmith is **an early-stage product in direct development**, not a verified packaged installer. Never use a "Download" CTA for a product without a real tested artifact. Each product owns its accurate maturity, platform, privacy, feedback and release details; the portal is an index, not runtime acceptance evidence.
+Bitsmith is **an early-stage product in direct development**, not a verified packaged installer. Canal is **at project initiation** — repository skeleton, release pipeline and update trust chain only; no bus engine, no workbench UI, no installers. Never use a "Download" CTA for a product without a real tested artifact. Each product owns its accurate maturity, platform, privacy, feedback and release details; the portal is an index, not runtime acceptance evidence.
 
 ## Platform and line changes — shipped (2026-11-19 decision, landed 2026-11-23)
 
