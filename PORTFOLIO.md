@@ -34,7 +34,7 @@ This is **not** a promise that every future edition will be free forever. Any fu
 | Publishing | **Publy**, **Pitboard** | Active commercial exceptions: Publy under its PRICING decision's gates and open work; Pitboard as the paid automotive weekly journal under repo decision `2026-12-paid-journal-1` |
 | Content | Racket Programming | Publication and attribution, not products to paywall |
 
-Bitsmith is **an early-stage product in direct development**, not a verified packaged installer. Canal is **at project initiation** — repository skeleton, release pipeline and update trust chain only; no bus engine, no workbench UI, no installers. Never use a "Download" CTA for a product without a real tested artifact. Each product owns its accurate maturity, platform, privacy, feedback and release details; the portal is an index, not runtime acceptance evidence.
+Bitsmith is **an early-stage product in direct development**, not a verified packaged installer. Canal's **P1 observe loop runs and is measured** — the virtual-bus engine, DBC full chain, trace workbench, record/replay and the headless CLI all carry measured evidence (real-window acceptance at 8k msg/s); no installers yet, with SocketCAN and diagnostics next. Never use a "Download" CTA for a product without a real tested artifact. Each product owns its accurate maturity, platform, privacy, feedback and release details; the portal is an index, not runtime acceptance evidence.
 
 ## Platform and line changes — shipped (2026-11-19 decision, landed 2026-11-23)
 
