@@ -28,13 +28,13 @@
 | --- | --- | --- |
 | 日常工具 | Taskly、Fulcrum、MoveBit、TermPilot | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
 | 阅读学习 | Booklight、PodLens、HackDigest | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro |
-| 汽车工程 | Autarx、FlashPilot、gPTP Studio、Bitsmith、Canal | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
+| 汽车工程 | Autarx、FlashPilot、Vernier、gPTP Studio、Bitsmith、Canal | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
 | 社区与免费工具 | Threadly、SyncPilot | 免费社区工具，真实标注状态，不设付费门禁 |
 | 内部工具 | FileBoundary | 仅限所有者使用；不售卖、不对外分发；Windows 安全研究工具，rivet 签名更新通道 |
 | 出版发行 | **Publy**、**Pitboard** | 商业化例外：Publy 以其收费决策门禁与事项为准；Pitboard 为付费汽车行业周刊，以仓库决策 `2026-12-paid-journal-1` 为准 |
 | 内容网站 | Racket 程序设计 | 聚焦内容、来源和维护，不将内容收费隔离 |
 
-Bitsmith 是**早期直接开发的产品**，尚无验证过的安装包，不能把设计稿当成已发布安装包。Canal 的 **P1 观测环与 P2 仿真核心已实测交付**——虚拟总线引擎、DBC 全链、四视图工作台（trace/信号图/适配器/仿真）、记录回放、无头 CLI、SocketCAN 腿（CI 真 vcan 内核实测）与 restbus 静默控制加刺激写路径均带实测证据（真机验收 8 k msg/s），尚无安装包，诊断栈随后。没有真实可验证发行资产的产品不能挂“立即下载”。各产品仓库负责平台、成熟度、隐私、反馈、发布证据；总主页只负责准确索引。
+Bitsmith 是**早期直接开发的产品**，尚无验证过的安装包，不能把设计稿当成已发布安装包。Canal 的 **P1 观测环与 P2 仿真核心已实测交付**——虚拟总线引擎、DBC 全链、四视图工作台（trace/信号图/适配器/仿真）、记录回放、无头 CLI、SocketCAN 腿（CI 真 vcan 内核实测）与 restbus 静默控制加刺激写路径均带实测证据（真机验收 8 k msg/s），尚无安装包，诊断栈随后。Vernier 的 **P0 标定闭环已实测交付**——A2L 解析、XCP 编解码与主站、带工作页/参考页/Flash 与 DAQ 的虚拟 ECU、工作台首屏、真实 WebView 验收脚本与 CLI/MCP agent 面；尚无真实 ECU 传输与安装包。没有真实可验证发行资产的产品不能挂“立即下载”。各产品仓库负责平台、成熟度、隐私、反馈、发布证据；总主页只负责准确索引。
 
 ## 平台与线路变更——已发布（2026-11-19 决策，2026-11-23 落地）
 
