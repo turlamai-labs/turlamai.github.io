@@ -26,7 +26,7 @@
 
 | 分类 | 产品 | 当前原则 |
 | --- | --- | --- |
-| 日常工具 | Taskly、Fulcrum、MoveBit、TermPilot | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
+| 日常工具 | Taskly、Fulcrum、MoveBit、Patchbay | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
 | 阅读学习 | Booklight、PodLens、HackDigest | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro |
 | 汽车工程 | Autarx、Crucible、Vernier、gPTP Studio、Bitsmith、Canal | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
 | 社区与免费工具 | Threadly、SyncPilot | 免费社区工具，真实标注状态，不设付费门禁 |

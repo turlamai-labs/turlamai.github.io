@@ -21,7 +21,7 @@ only per the internal-docs exemption).
   `app/` keeps shell meaning). threadly got package identity (`racket/info.rkt`),
   schema, acceptance manifest, `docs/reader-design.md` move.
 - autarx, booklight, gptp-studio, movebit, syncpilot, taskly,
-  hackdigest, termpilot(n/a): website kits moved `docs/` → `site/`; Pages
+  hackdigest, patchbay(n/a): website kits moved `docs/` → `site/`; Pages
   deployments switched to the workflow build type with `pages.yml`
   (legacy `main:/docs` cannot serve `site/`).
 - movebit: `Assets/` → `assets/`, `integration-tests/` folded, `packaging/`
@@ -38,7 +38,7 @@ only per the internal-docs exemption).
   `.gitignore.rivet` deleted; payback `docs/UPDATE.md` → `update.md` with all
   stale `updates.md` references fixed; publy versions aligned (0.1.0 → 0.8.7)
   and scope unified (`@publy/cli`); racket-programming package name aligned;
-  obsidian-postly identity divergence documented; termpilot CLI/MCP entries
+  obsidian-postly identity divergence documented; patchbay CLI/MCP entries
   moved to `backend/`; sonar/switchboard records: docs/examples absent is a
   recorded decision (thin protocol libs, README+scribblings are the docs).
 - publy: root `manifest.json`/`versions.json` kept — they are CI-guarded
