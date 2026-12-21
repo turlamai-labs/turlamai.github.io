@@ -28,7 +28,7 @@
 | --- | --- | --- |
 | 日常工具 | Taskly、Fulcrum、MoveBit、TermPilot | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
 | 阅读学习 | Booklight、PodLens、HackDigest | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro |
-| 汽车工程 | Autarx、FlashPilot、Vernier、gPTP Studio、Bitsmith、Canal | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
+| 汽车工程 | Autarx、Crucible、Vernier、gPTP Studio、Bitsmith、Canal | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
 | 社区与免费工具 | Threadly、SyncPilot | 免费社区工具，真实标注状态，不设付费门禁 |
 | 内部工具 | FileBoundary | 仅限所有者使用；不售卖、不对外分发；Windows 安全研究工具，rivet 签名更新通道 |
 | 出版发行 | **Publy**、**Pitboard** | 商业化例外：Publy 以其收费决策门禁与事项为准；Pitboard 为付费汽车行业周刊，以仓库决策 `2026-12-paid-journal-1` 为准 |
