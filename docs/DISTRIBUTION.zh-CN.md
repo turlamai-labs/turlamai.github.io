@@ -26,7 +26,7 @@ Azure Artifact Signing 的公开信任个人开户目前要求居住于美国或
 | --- | --- |
 | Taskly、Fulcrum、Booklight | 已支持的 macOS 优先签名/公证官网发行；已支持的 Windows 在免费试点之后评估 Store MSIX，保留官网替代渠道。付费商店版还必须通过下述更新窗口兼容门禁。 |
 | PodLens、MoveBit | 保持免费。支持 Windows 的产品可评估 Store MSIX；Mac 公开包仍需同样的发行者信任门禁。 |
-| gPTP Studio、Autarx、FlashPilot | 优先工程用途的官网/系统原生发行，只提供已验证平台；保留已支持的 Linux 包/CLI。评估商店前核实硬件访问、权限和驱动依赖；模拟器不能代替硬件验收。gPTP 仍是商业技术试点，与 Windows 商店试点分开。 |
+| gPTP Studio、Autarx、Crucible | 优先工程用途的官网/系统原生发行，只提供已验证平台；保留已支持的 Linux 包/CLI。评估商店前核实硬件访问、权限和驱动依赖；模拟器不能代替硬件验收。gPTP 仍是商业技术试点，与 Windows 商店试点分开。 |
 | HackDigest | 本地/BYOK 桌面渠道遵循上述 Mac/Windows 规则。托管权益与服务收费另过上线门禁；验证后端不要求先上商店。 |
 | Publy | 优先免费 CLI/插件/自托管；先做受控托管试点，再考虑公开服务。Web 托管无需 Apple/Windows 开发者账号；确实增加并验证桌面发行时才应用桌面规则。 |
 | Threadly | 优先维护和已支持平台的签名官网包；先证明现有登录、阅读和更新闭环再考虑商店。本次不扩展移动端。 |
