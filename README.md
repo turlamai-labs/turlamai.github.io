@@ -22,6 +22,7 @@ Most applications remain development previews. Each page and paired user guide d
 | [Crucible](https://crucible.jrtx.site/) | Validate declarative ECU flash plans with a deterministic engine, CLI/MCP and native desktop hosts. |
 | [Vernier](https://vernier.jrtx.site/) | Calibrate an ECU over XCP from its A2L description: change values on a working page, stream measurements, check and burn to flash. |
 | [Netsmith](https://netsmith.jrtx.site/) | Debug the device at the other end of a network cable: TFTP / FTP file servers, TCP / UDP endpoints, interface and port lookups, port scanning and capture; port scanning works today. |
+| [Iris](https://iris.jrtx.site/) | Screen capture for people and agents: list monitors and windows, capture a window, monitor, region or the whole desktop as a PNG with exact geometry; Windows works today. |
 | [HackDigest](https://hackdigest.jrtx.site/) | Read Hacker News with on-demand title translation, article digests and thread summaries. |
 | [Publy](https://publy.jrtx.site/) | Turn Markdown into WeChat article drafts and image-post cards, with local preview and a self-hosted delivery server. |
 | [PodLens](https://podlens.jrtx.site/) | Listen to podcasts and optionally create sentence-aligned transcripts, translations and summaries with your own model key. |
