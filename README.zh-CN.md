@@ -21,6 +21,7 @@
 | [Autarx](https://autarx.jrtx.site/) | 在实施经审阅的变更前，检查、比较并追踪 AUTOSAR 交付数据。 |
 | [Crucible](https://crucible.jrtx.site/) | 用确定性引擎、CLI/MCP 和原生桌面宿主验证声明式 ECU 烧录计划。 |
 | [Vernier](https://vernier.jrtx.site/) | 按 A2L 描述通过 XCP 在线标定 ECU：在工作页改值、实时采集测量量、核对后烧写进 Flash。 |
+| [Netsmith](https://netsmith.jrtx.site/) | 调试网线另一头的设备：TFTP / FTP 文件服务、TCP / UDP 端点、网卡与端口查询、端口扫描与抓包；目前端口扫描可用。 |
 | [HackDigest](https://hackdigest.jrtx.site/) | 通过按需标题翻译、文章摘要和讨论总结阅读 Hacker News。 |
 | [Publy](https://publy.jrtx.site/) | 将 Markdown 转为微信公众号文章草稿与图片卡片，提供本地预览和自托管投递服务。 |
 | [PodLens](https://podlens.jrtx.site/) | 收听播客，并可用自己的模型密钥生成逐句转写、翻译和总结。 |
