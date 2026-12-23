@@ -34,7 +34,7 @@
 
 ## 产品组合与交付治理
 
-组合归属以 `PORTFOLIO.md` 为准；交付基线见 `docs/PRODUCT-STANDARD.md`，本轮逐产品证据与 issue 入口见 `docs/PRODUCT-REVIEW-2026-10.md`，主页改版执行简报见 `docs/HOME-PAGE-PLAN.md`。库间依赖图仍以 Keel 的 `docs/family-architecture.md` 为准，不在主站另造协议或复制各仓实施队列。
+组合归属以 `PORTFOLIO.md` 为准；交付基线见 `docs/PRODUCT-STANDARD.md`，主页改版执行简报见 `docs/HOME-PAGE-PLAN.md`。库间依赖图仍以 Keel 的 `docs/family-architecture.md` 为准，不在主站另造协议或复制各仓实施队列。
 
 涉及打包、更新、公开发行或收费时，还需读取[发行者身份与全产品渠道矩阵](docs/DISTRIBUTION.zh-CN.md)（[English](docs/DISTRIBUTION.md)）。当前暂缓账号/证书采购，依赖凭据的门禁明确待验证；Store MSIX 仅是试点规划，不是框架已实现能力。产品既有 handoff 记录政策 SHA 与本地渠道决定。此维护规范不进入面向用户的网页导航。
 
