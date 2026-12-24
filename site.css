@@ -181,7 +181,14 @@ html[data-theme="dark"] .kit-icon-sun { display: none; }
     .kit-lang-btn { padding-inline: 6px; }
     .kit-nav-links a { font-size: 13px; }
 }
-
+/* Phones: the language choices expand inside the two-row header instead of
+   floating over the hero, where they would cover the page title. */
+@media (max-width: 420px) {
+    .kit-lang-menu { position: static; display: none; flex-direction: row; flex-wrap: wrap; gap: 6px; min-width: 0; margin: 6px 0 0; padding: 0; background: transparent; border: 0; box-shadow: none; }
+    .kit-lang.kit-open .kit-lang-menu { display: flex; }
+    .kit-lang-menu button { border: 1px solid var(--kit-border); }
+    .kit-nav-actions { flex-wrap: wrap; }
+}
 /* Personal homepage: one reading column, two distinct kinds of destinations. */
 .personal-home .kit-nav-inner { max-width: 880px; }
 .personal-home .kit-nav-actions { margin-left: auto; padding-left: 0; border-left: 0; }
