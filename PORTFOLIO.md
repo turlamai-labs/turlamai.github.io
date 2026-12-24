@@ -28,7 +28,7 @@ This is **not** a promise that every future edition will be free forever. Any fu
 | --- | --- | --- |
 | Everyday tools | Taskly, Fulcrum, MoveBit, Patchbay, Netsmith, Iris | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
 | Reading | Booklight, PodLens, HackDigest | Reading/listening quality, BYOK privacy and recovery; no hosted paid Pro plans |
-| Automotive | Autarx, Crucible, Vernier, gPTP Studio, Bitsmith, Canal | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
+| Automotive | Autarx, Crucible, Vernier, Jig, gPTP Studio, Bitsmith, Canal | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
 | Community and free tools | Threadly, SyncPilot | Free community tools, accurately labeled; no paywalls |
 | Internal tools | FileBoundary | Owner-use only; not sold or publicly distributed; Windows security research tooling with a rivet-signed update channel |
 | Publishing | **Publy**, **Pitboard** | Active commercial exceptions: Publy under its PRICING decision's gates and open work; Pitboard as the paid automotive weekly journal under repo decision `2026-12-paid-journal-1` |
