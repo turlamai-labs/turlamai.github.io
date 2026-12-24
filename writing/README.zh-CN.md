@@ -4,11 +4,11 @@
 
 ## 从 Obsidian 发布
 
-在 [Obsidian Postly](https://github.com/turlamai/obsidian-postly) 中设置所有者 `turlamai`、仓库 `turlamai.github.io`、分支 `articles-content` 和目标目录 `blog`，使用只对该仓库授予 Contents 读写权限的 token。这个分支存放公开 Markdown 和已选图片。从 Obsidian 发布或撤回，部署后到 [jrtx.site/blog/](https://jrtx.site/blog/) 核实。
+在 [Obsidian Postly](https://github.com/turlamai-labs/obsidian-postly) 中设置所有者 `turlamai`、仓库 `turlamai.github.io`、分支 `articles-content` 和目标目录 `blog`，使用只对该仓库授予 Contents 读写权限的 token。这个分支存放公开 Markdown 和已选图片。从 Obsidian 发布或撤回，部署后到 [jrtx.site/blog/](https://jrtx.site/blog/) 核实。
 
 ## 预览和部署
 
-按 [Postly 安装指南](https://github.com/turlamai/postly/blob/main/README.zh-CN.md#安装和运行)安装 Racket 依赖。将主站仓库的 `writing/postly.rkt` 复制到内容分支的本地副本，然后运行：
+按 [Postly 安装指南](https://github.com/turlamai-labs/postly/blob/main/README.zh-CN.md#安装和运行)安装 Racket 依赖。将主站仓库的 `writing/postly.rkt` 复制到内容分支的本地副本，然后运行：
 
 ```sh
 bash scripts/build-articles.sh /path/to/content /tmp/jrtx-articles-preview

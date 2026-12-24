@@ -27,12 +27,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          repository: turlamai/obsidian
+          repository: turlamai-labs/obsidian
           ref: db437b1aa823a207fe3425a9df7274cc8e0c0c64
           path: deps/obsidian
       - uses: actions/checkout@v4
         with:
-          repository: turlamai/postly
+          repository: turlamai-labs/postly
           ref: 31e8b6de7cd4b8d4cfdec9d91200ed3e015dd4e8
           path: deps/postly
       - uses: Bogdanp/setup-racket@v1.11

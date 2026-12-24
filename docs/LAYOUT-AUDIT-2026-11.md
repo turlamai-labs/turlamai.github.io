@@ -60,7 +60,7 @@ runs can be superseded manually).
 - autarx `rivet-schema.json` gitignored: documented generated-artifact
   precedent, allowed by the standard.
 - pitboard `skill/` (singular): the directory mirrors the served site URL
-  `/skill/pitboard/SKILL.md`; authority lives in turlamai/pitboard-skill with
+  `/skill/pitboard/SKILL.md`; authority lives in turlamai-labs/pitboard-skill with
   a CI consistency guard. Renaming would break a published URL.
 - pitboard Chinese topic slugs in `site/topic/`: Chinese SEO/content choice
   for a Chinese-automotive audience; keep, site-internal URLs only.

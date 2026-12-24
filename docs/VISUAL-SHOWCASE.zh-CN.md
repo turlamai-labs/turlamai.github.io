@@ -56,4 +56,4 @@
 
 ## 首轮推进（2026-11-04）
 
-首轮 18 个产品主页 PR 覆盖 Taskly、Booklight、Fulcrum、Movebit、Publy、PodLens、Autarx、FlashPilot、gPTP Studio、Rivet、Glaze、SyncPilot、Payback、HackDigest 和 Threadly。各站点的 PR 合并、CI、原生验收和 Pages 部署状态彼此独立，且持续变化；请以 **[统一追踪 Issue #18](https://github.com/turlamai/turlamai.github.io/issues/18)** 为准，不在长期规范中保留易过期的静态状态。现阶段采用标记为概念图的工作流插画，待相关 UI 稳定后再更新为有版本依据、经过验证的真实产品截图。
+首轮 18 个产品主页 PR 覆盖 Taskly、Booklight、Fulcrum、Movebit、Publy、PodLens、Autarx、FlashPilot、gPTP Studio、Rivet、Glaze、SyncPilot、Payback、HackDigest 和 Threadly。各站点的 PR 合并、CI、原生验收和 Pages 部署状态彼此独立，且持续变化；请以 **[统一追踪 Issue #18](https://github.com/turlamai-labs/turlamai.github.io/issues/18)** 为准，不在长期规范中保留易过期的静态状态。现阶段采用标记为概念图的工作流插画，待相关 UI 稳定后再更新为有版本依据、经过验证的真实产品截图。

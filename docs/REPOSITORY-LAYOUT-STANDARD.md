@@ -81,7 +81,7 @@ rivet.rktd  rivet-schema.json  rivet-acceptance.rktd  VERSION
   may delegate identity to `rivet.rktd` only when a check script enforces the
   equivalence (autarx precedent; relaypilot was the precedent until it moved
   to the glaze line and took a root `VERSION`,
-  turlamai/relaypilot#27). Two independent version strings in one
+  turlamai-labs/relaypilot#27). Two independent version strings in one
   repository are a defect.
 
 ## Glaze-line desktop product

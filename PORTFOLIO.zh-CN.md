@@ -6,7 +6,7 @@
 
 **决策版本：2026-12-02-fileboundary-internal。** 修订当前规则：FileBoundary 以仅内部产品加入产品组合——所有者自用的 Windows 安全研究工具（透明文件加密韧性：加密状态清单、经验证的离线恢复、对抗性研究）。不售卖、不对外分发、无商业工作流；其密钥与更新通道与其他产品一样纳入家族密钥仓管理。
 
-**决策版本：2026-12-02-pitboard-paid-journal。** 修订当前规则：Pitboard 由社区免费工具组移入出版发行组，重新分类为托管付费周刊（¥199/年、单 SKU、支付宝 Vibe Pay 网页一次性收款、手动续订）。授权依据为 pitboard 仓库的 [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md) 决策（取代其 2026-10 免费阅读授权）；上线门禁以该仓 ROADMAP 为准。
+**决策版本：2026-12-02-pitboard-paid-journal。** 修订当前规则：Pitboard 由社区免费工具组移入出版发行组，重新分类为托管付费周刊（¥199/年、单 SKU、支付宝 Vibe Pay 网页一次性收款、手动续订）。授权依据为 pitboard 仓库的 [`2026-12-paid-journal-1`](https://github.com/turlamai-labs/pitboard/blob/main/AGENTS.md) 决策（取代其 2026-10 免费阅读授权）；上线门禁以该仓 ROADMAP 为准。
 
 ## 当前规则
 
@@ -14,7 +14,7 @@
 
 - **Publy** —— 托管发布服务，收费门禁已有定义。
 - **MoveBit** —— 桌面商业产品，先跑通 macOS 桌面付费流程。
-- **Pitboard** —— 托管付费周刊，¥199/年、单 SKU、支付宝 Vibe Pay 网页一次性收款 + 手动续订（仓库决策 [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md)）。
+- **Pitboard** —— 托管付费周刊，¥199/年、单 SKU、支付宝 Vibe Pay 网页一次性收款 + 手动续订（仓库决策 [`2026-12-paid-journal-1`](https://github.com/turlamai-labs/pitboard/blob/main/AGENTS.md)）。
 
 其余产品均处于“质量与交付优先”的开发阶段：不做购买入口、结账、试用到期限制、收费功能隔离、订阅计划或产品级 Permit/Commerce 集成；也不再把未来 Pro 作为当前功能或发布任务。先把可用性、安装更新、数据恢复、隐私和可访问性做好。
 
@@ -38,9 +38,9 @@ Bitsmith 是**早期直接开发的产品**，尚无验证过的安装包，不�
 
 ## 平台与线路变更——已发布（2026-11-19 决策，2026-11-23 落地）
 
-- **MoveBit** 已收窄为 macOS + Windows（删 Linux，[movebit#169](https://github.com/turlamai/movebit/issues/169)），并进入商业化：桌面商业产品，先跑通 macOS 付费流程（自身收费决策待定）。重置版本 `v0.1.0` 仅含 macOS arm64/x64 + Windows x64 资产；门户卡片现声明 macOS + Windows。
+- **MoveBit** 已收窄为 macOS + Windows（删 Linux，[movebit#169](https://github.com/turlamai-labs/movebit/issues/169)），并进入商业化：桌面商业产品，先跑通 macOS 付费流程（自身收费决策待定）。重置版本 `v0.1.0` 仅含 macOS arm64/x64 + Windows x64 资产；门户卡片现声明 macOS + Windows。
 - **Fulcrum** 保持 quality-first、三桌面平台（macOS / Windows / Linux）全支持——家族唯一三端同支持的产品，三端广度即其身份；稳定的三端体验仍是未解挑战。
-- **Taskly / Booklight / PodLens** 已由 rivet 线改为 glaze 线：引擎、schema、数据格式保留，UI 为 glaze 载体上的单一 Web 实现（[taskly#141](https://github.com/turlamai/taskly/issues/141)、[booklight#75](https://github.com/turlamai/booklight/issues/75)、[podlens#63](https://github.com/turlamai/podlens/issues/63)）。三者均已发布重置版本：Taskly `v0.1.0`、Booklight `v0.1.0`、PodLens `v0.1.1`——均含 macOS arm64/x64、Windows x64、Linux x64/arm64 资产与签名更新 feed。
+- **Taskly / Booklight / PodLens** 已由 rivet 线改为 glaze 线：引擎、schema、数据格式保留，UI 为 glaze 载体上的单一 Web 实现（[taskly#141](https://github.com/turlamai-labs/taskly/issues/141)、[booklight#75](https://github.com/turlamai-labs/booklight/issues/75)、[podlens#63](https://github.com/turlamai-labs/podlens/issues/63)）。三者均已发布重置版本：Taskly `v0.1.0`、Booklight `v0.1.0`、PodLens `v0.1.1`——均含 macOS arm64/x64、Windows x64、Linux x64/arm64 资产与签名更新 feed。
 - 门户平台声明与「立即下载」CTA 仅在各自重置版本实际发布后更新（「没有真实可验证发行资产不能挂下载」全程生效）。门户卡片现将 Taskly / Booklight / PodLens 标为 Glaze，MoveBit 标为 macOS + Windows。
 
 ## 通用基础库
@@ -63,7 +63,7 @@ Rivet、Glaze、Keel 与协议库仍是基础设施；Permit、Commerce 保留�
 - 同时含真实产品质量事项的 Issue 改成质量任务，不丢失有效技术工作。
 - 移除 Publy、MoveBit、Pitboard 之外产品 README 和官网中的旧定价、试用、购买、Pro 宣传。
 - 不删除实际的代码签名、源码许可条件或 Publy 依赖的基础库。
-- Publy 商业实施以[自身收费决策](https://github.com/turlamai/publy/blob/main/PRICING.zh-CN.md)为准。
+- Publy 商业实施以[自身收费决策](https://github.com/turlamai-labs/publy/blob/main/PRICING.zh-CN.md)为准。
 
 
 2026-11-26 站长决定：InkVault（原王垠博客归档）退出活跃产品组合；停止定时抓取和产品推广。既有历史资料的留存须尊重原作者版权、更正和下架请求。

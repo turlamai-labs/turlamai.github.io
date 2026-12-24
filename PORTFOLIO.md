@@ -6,7 +6,7 @@
 
 **Decision revision: 2026-12-02-fileboundary-internal.** Amends the current rule: FileBoundary joins the portfolio as an internal-only product — owner-use Windows security research tooling (transparent file-encryption resilience: inventory, verified offline recovery, adversarial research). Not sold, not publicly distributed, no commercial workstream; its keys and update channel are managed in the family vault like every other product.
 
-**Decision revision: 2026-12-02-pitboard-paid-journal.** Amends the current rule: Pitboard moves from the free community tools group to Publishing as a hosted paid weekly journal (¥199/year, single SKU, one-time Alipay Vibe Pay web collection, manual renewal). Authorized by the repo's [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md) decision, which supersedes its 2026-10 free-reading authorization; the repo's ROADMAP owns the launch gates.
+**Decision revision: 2026-12-02-pitboard-paid-journal.** Amends the current rule: Pitboard moves from the free community tools group to Publishing as a hosted paid weekly journal (¥199/year, single SKU, one-time Alipay Vibe Pay web collection, manual renewal). Authorized by the repo's [`2026-12-paid-journal-1`](https://github.com/turlamai-labs/pitboard/blob/main/AGENTS.md) decision, which supersedes its 2026-10 free-reading authorization; the repo's ROADMAP owns the launch gates.
 
 ## Current rule
 
@@ -14,7 +14,7 @@
 
 - **Publy** — hosted publishing service; its pricing gates are already defined.
 - **MoveBit** — desktop commercial product; validates the macOS desktop payment flow first.
-- **Pitboard** — hosted paid weekly journal; ¥199/year, single SKU, one-time Alipay Vibe Pay web collection with manual renewal (repo decision [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md)).
+- **Pitboard** — hosted paid weekly journal; ¥199/year, single SKU, one-time Alipay Vibe Pay web collection with manual renewal (repo decision [`2026-12-paid-journal-1`](https://github.com/turlamai-labs/pitboard/blob/main/AGENTS.md)).
 
 Every other product is in quality-first development: no purchase prompts, checkout, trial expiry, paid feature restrictions, subscriptions, monetization tasks or app-level Permit/Commerce integrations. Do not plan a future paid tier as part of a current feature or release task. Improve a real user journey and verify installation, recovery, privacy and accessibility first.
 
@@ -38,9 +38,9 @@ Bitsmith is **an early-stage product in direct development**, not a verified pac
 
 ## Platform and line changes — shipped (2026-11-19 decision, landed 2026-11-23)
 
-- **MoveBit** narrowed to macOS + Windows (Linux dropped, [movebit#169](https://github.com/turlamai/movebit/issues/169)) and entered commercialization as the desktop commercial product, validating the macOS payment flow first (its own PRICING decision pending). Reset release `v0.1.0` ships macOS arm64/x64 + Windows x64 artifacts only; the portal card now claims macOS + Windows.
+- **MoveBit** narrowed to macOS + Windows (Linux dropped, [movebit#169](https://github.com/turlamai-labs/movebit/issues/169)) and entered commercialization as the desktop commercial product, validating the macOS payment flow first (its own PRICING decision pending). Reset release `v0.1.0` ships macOS arm64/x64 + Windows x64 artifacts only; the portal card now claims macOS + Windows.
 - **Fulcrum** stays quality-first on all three desktop platforms (macOS / Windows / Linux) — the family's only product supporting all three simultaneously, and that breadth is its identity. Reaching a stable three-platform experience remains its open challenge.
-- **Taskly / Booklight / PodLens** re-lined from rivet to glaze: engines, schemas and data formats survived; the UI is a single web implementation on the glaze carrier ([taskly#141](https://github.com/turlamai/taskly/issues/141), [booklight#75](https://github.com/turlamai/booklight/issues/75), [podlens#63](https://github.com/turlamai/podlens/issues/63)). Each shipped its version reset: Taskly `v0.1.0`, Booklight `v0.1.0`, PodLens `v0.1.1` — all three with macOS arm64/x64, Windows x64 and Linux x64/arm64 artifacts and a signed update feed.
+- **Taskly / Booklight / PodLens** re-lined from rivet to glaze: engines, schemas and data formats survived; the UI is a single web implementation on the glaze carrier ([taskly#141](https://github.com/turlamai-labs/taskly/issues/141), [booklight#75](https://github.com/turlamai-labs/booklight/issues/75), [podlens#63](https://github.com/turlamai-labs/podlens/issues/63)). Each shipped its version reset: Taskly `v0.1.0`, Booklight `v0.1.0`, PodLens `v0.1.1` — all three with macOS arm64/x64, Windows x64 and Linux x64/arm64 artifacts and a signed update feed.
 - Portal platform claims and Download CTAs were updated only after each reset release actually published (the "no Download CTA without a real tested artifact" rule held throughout). The portal cards now label Taskly / Booklight / PodLens as Glaze and MoveBit as macOS + Windows.
 
 InkVault (formerly Yinwang Blog Archive) is retired from the active portfolio by owner decision on 2026-11-26. Existing historical materials may be retained subject to copyright and correction/removal requests; no scheduled source crawl or product promotion.
@@ -65,5 +65,5 @@ See the [product delivery standard](docs/PRODUCT-STANDARD.md), [public presentat
 - Rescope mixed quality/monetization issues to the quality work instead of discarding valuable engineering tasks.
 - Remove stale customer-facing pricing and purchase copy in non-commercial READMEs and sites (anything outside Publy, MoveBit, Pitboard). Do not claim a paid tier is about to launch.
 - Do not delete security signing, existing source license conditions, or the shared libraries Publy uses.
-- Keep Publy billing and commercial readiness under [Publy's own decision](https://github.com/turlamai/publy/blob/main/PRICING.md).
+- Keep Publy billing and commercial readiness under [Publy's own decision](https://github.com/turlamai-labs/publy/blob/main/PRICING.md).
 
