@@ -30,7 +30,7 @@
 | [Threadly](https://threadly.jrtx.site/) | 在原生桌面窗口中阅读和搜索 Racket 社区论坛。 |
 | [SyncPilot](https://syncpilot.jrtx.site/) | 在 Linux 桌面窗口中管理官方 Resilio Sync 守护进程。 |
 | [Bitsmith](https://bitsmith.jrtx.site/) | HEX、S19、BIN 固件镜像解析/编辑原型，尚无正式安装包。 |
-| [FileBoundary](https://github.com/turlamai/fileboundary) | 内部 Windows 文件加密韧性工具：加密状态清单、经验证的离线恢复与对抗性研究；仅限所有者使用。 |
+| [FileBoundary](https://github.com/turlamai-labs/fileboundary) | 内部 Windows 文件加密韧性工具：加密状态清单、经验证的离线恢复与对抗性研究；仅限所有者使用。 |
 
 [书籍](https://jrtx.site/books/) — 完整的中文技术书籍目录，包含已上线和正在创作的作品。
 
@@ -60,7 +60,7 @@
 ### 1. 克隆
 
 ```bash
-git clone https://github.com/turlamai/turlamai.github.io.git
+git clone https://github.com/turlamai-labs/turlamai.github.io.git
 cd turlamai.github.io
 ```
 
@@ -111,6 +111,6 @@ turlamai.github.io/
 
 ## 官网、文档与截图保鲜
 
-[公开展示规范](docs/PUBLIC-PRESENTATION.zh-CN.md)定义了产品主页、中英文 README、用户手册与真实发布信息的统一核对方式，避免依赖截图教程，并规定截图来源、版本和随软件更新的复查规则。[English](docs/PUBLIC-PRESENTATION.md)。进度由[全产品文档 Issue #5](https://github.com/turlamai/turlamai.github.io/issues/5)追踪；规范落地不代表全部站点已验收。
+[公开展示规范](docs/PUBLIC-PRESENTATION.zh-CN.md)定义了产品主页、中英文 README、用户手册与真实发布信息的统一核对方式，避免依赖截图教程，并规定截图来源、版本和随软件更新的复查规则。[English](docs/PUBLIC-PRESENTATION.md)。进度由[全产品文档 Issue #5](https://github.com/turlamai-labs/turlamai.github.io/issues/5)追踪；规范落地不代表全部站点已验收。
 
-Racket 基础库采用独立的[包 README / Scribble / 测试规范](docs/RACKET-PACKAGE-STANDARD.zh-CN.md)（[English](docs/RACKET-PACKAGE-STANDARD.md)），由 [Issue #7](https://github.com/turlamai/turlamai.github.io/issues/7) 跟踪；基础库**不需要产品式官网**。
+Racket 基础库采用独立的[包 README / Scribble / 测试规范](docs/RACKET-PACKAGE-STANDARD.zh-CN.md)（[English](docs/RACKET-PACKAGE-STANDARD.md)），由 [Issue #7](https://github.com/turlamai-labs/turlamai.github.io/issues/7) 跟踪；基础库**不需要产品式官网**。

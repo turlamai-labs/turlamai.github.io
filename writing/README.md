@@ -4,11 +4,11 @@
 
 ## Publish from Obsidian
 
-In [Obsidian Postly](https://github.com/turlamai/obsidian-postly), set owner to `turlamai`, repository to `turlamai.github.io`, branch to `articles-content`, and target directory to `blog`. Use an existing token with Contents read/write limited to this repository. The branch contains public Markdown and staged images. Publish and withdraw from Obsidian, then verify the article at [jrtx.site/blog/](https://jrtx.site/blog/) after deployment.
+In [Obsidian Postly](https://github.com/turlamai-labs/obsidian-postly), set owner to `turlamai`, repository to `turlamai.github.io`, branch to `articles-content`, and target directory to `blog`. Use an existing token with Contents read/write limited to this repository. The branch contains public Markdown and staged images. Publish and withdraw from Obsidian, then verify the article at [jrtx.site/blog/](https://jrtx.site/blog/) after deployment.
 
 ## Preview and deploy
 
-Install the Racket packages according to the [Postly setup guide](https://github.com/turlamai/postly#install-and-run). Put the trusted `writing/postly.rkt` into a local copy of the content branch, then run:
+Install the Racket packages according to the [Postly setup guide](https://github.com/turlamai-labs/postly#install-and-run). Put the trusted `writing/postly.rkt` into a local copy of the content branch, then run:
 
 ```sh
 bash scripts/build-articles.sh /path/to/content /tmp/jrtx-articles-preview

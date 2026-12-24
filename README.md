@@ -31,7 +31,7 @@ Most applications remain development previews. Each page and paired user guide d
 | [Threadly](https://threadly.jrtx.site/) | Read and search the Racket community forum in a native desktop window. |
 | [SyncPilot](https://syncpilot.jrtx.site/) | Manage the official Resilio Sync daemon from a Linux desktop window. |
 | [Bitsmith](https://bitsmith.jrtx.site/) | Prototype workbench for inspecting and safely editing HEX, S19 and BIN firmware images; no production installer. |
-| [FileBoundary](https://github.com/turlamai/fileboundary) | Internal Windows tooling for file-encryption resilience: inventory, verified offline recovery and adversarial research; owner-use only. |
+| [FileBoundary](https://github.com/turlamai-labs/fileboundary) | Internal Windows tooling for file-encryption resilience: inventory, verified offline recovery and adversarial research; owner-use only. |
 
 [Books](https://jrtx.site/books/) — the complete catalog of Chinese technical books, including published works and works in progress.
 
@@ -61,7 +61,7 @@ Most applications remain development previews. Each page and paired user guide d
 ### 1. Clone
 
 ```bash
-git clone https://github.com/turlamai/turlamai.github.io.git
+git clone https://github.com/turlamai-labs/turlamai.github.io.git
 cd turlamai.github.io
 ```
 
@@ -112,6 +112,6 @@ Documentation languages: [English policy](docs/DOCUMENTATION-LANGUAGES.md) · [�
 
 ## Public presentation and screenshot freshness
 
-Our [public presentation standard](docs/PUBLIC-PRESENTATION.md) explains how to keep product pages, bilingual READMEs, user guides and release claims aligned without screenshot-only tutorials. It also defines screenshot provenance and the release-bound documentation review. [中文规范](docs/PUBLIC-PRESENTATION.zh-CN.md). Progress: [portfolio documentation issue #5](https://github.com/turlamai/turlamai.github.io/issues/5). This is a standard, not a claim that all sites have passed it.
+Our [public presentation standard](docs/PUBLIC-PRESENTATION.md) explains how to keep product pages, bilingual READMEs, user guides and release claims aligned without screenshot-only tutorials. It also defines screenshot provenance and the release-bound documentation review. [中文规范](docs/PUBLIC-PRESENTATION.zh-CN.md). Progress: [portfolio documentation issue #5](https://github.com/turlamai-labs/turlamai.github.io/issues/5). This is a standard, not a claim that all sites have passed it.
 
-Racket packages have a separate [package README / Scribble / tests standard](docs/RACKET-PACKAGE-STANDARD.md) ([简体中文](docs/RACKET-PACKAGE-STANDARD.zh-CN.md)) and [tracking issue #7](https://github.com/turlamai/turlamai.github.io/issues/7). Libraries do **not** need customer-facing product homepages.
+Racket packages have a separate [package README / Scribble / tests standard](docs/RACKET-PACKAGE-STANDARD.md) ([简体中文](docs/RACKET-PACKAGE-STANDARD.zh-CN.md)) and [tracking issue #7](https://github.com/turlamai-labs/turlamai.github.io/issues/7). Libraries do **not** need customer-facing product homepages.

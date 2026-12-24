@@ -34,7 +34,7 @@ does not prove that an already running agent has read or implemented the policy.
 ## Ownership and composition
 
 The five-library graph and release order remain in
-[Keel's family architecture](https://github.com/turlamai/keel/blob/main/docs/family-architecture.md).
+[Keel's family architecture](https://github.com/turlamai-labs/keel/blob/main/docs/family-architecture.md).
 [PORTFOLIO.md](../PORTFOLIO.md) owns investment and commercial classification.
 Each product owns its domain, interaction contract, data format, release
 channels and commercial promise. Rivet and Glaze are alternative presentation
@@ -164,7 +164,7 @@ published tags/history or remove an old installer needed for update testing.
 
 ## Authorization decision before implementation
 
-Before changing trials, paid gates, credential import, renewal or update eligibility, read the product's complete authorization decision — the [portfolio decisions](../PORTFOLIO.md), the product's own pricing decision where one exists (Publy's [`PRICING.md`](https://github.com/turlamai/publy/blob/main/PRICING.md)), and the linked implementation issue; the per-product PRICING documents the other repositories used to carry were retired with the 2026-11-19 portfolio decision. Explicitly select no commercial integration, offline perpetual entitlement, or server-verified hosted rights; activation leases are opt-in and need a named business reason. Record decision revision and actual source/policy SHAs, plus offline/outage/expiry/recovery evidence. No policy-file or issue update proves a running agent has acknowledged it. Keep these maintainer decisions outside customer website navigation.
+Before changing trials, paid gates, credential import, renewal or update eligibility, read the product's complete authorization decision — the [portfolio decisions](../PORTFOLIO.md), the product's own pricing decision where one exists (Publy's [`PRICING.md`](https://github.com/turlamai-labs/publy/blob/main/PRICING.md)), and the linked implementation issue; the per-product PRICING documents the other repositories used to carry were retired with the 2026-11-19 portfolio decision. Explicitly select no commercial integration, offline perpetual entitlement, or server-verified hosted rights; activation leases are opt-in and need a named business reason. Record decision revision and actual source/policy SHAs, plus offline/outage/expiry/recovery evidence. No policy-file or issue update proves a running agent has acknowledged it. Keep these maintainer decisions outside customer website navigation.
 
 ## Commercial readiness
 
