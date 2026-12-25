@@ -12,6 +12,8 @@
 
 **Decision revision: 2026-12-25-fileboundary-product.** Reverses `2026-12-02-fileboundary-internal`: FileBoundary leaves Internal tools and ships like every other product. It is the Windows tool that restores files locked by enterprise transparent-encryption DLP (minifilter drivers) — identify what is encrypted, decrypt offline with key material the user already holds, verify each restored file against the original. Free for personal use on machines the user owns; no commercialization workstream. The repo's research invariants still hold, but they now scope research material (real samples, key material, recovered output, bypass tooling), not the product itself. It has no installer yet; the product README owns maturity and the portal card carries a progress CTA.
 
+**Decision revision: 2026-12-25-lemma-portfolio.** Amends the product table and the shared libraries list: Lemma joins the portfolio as a quality-first library — algorithms and data structures in idiomatic Racket, where every public function carries a contract, a written invariant, a stated cost and executed examples, and property tests check the invariant. It is a product in its own right rather than a teaching repository: the positioning decision is to exceed the reference that motivated it (TheAlgorithms/C, which the README names) on documentation and API quality instead of algorithm count, and never to translate its GPL-3.0 code. Lemma is in the preview stage, is distributed only through the Racket package catalog, has no release yet and no commercialization workstream; it follows the same product pipeline as every other product.
+
 ## Current rule
 
 **Publy, MoveBit and Pitboard are the products with active commercialization workstreams** (Pitboard added 2026-12-02). Each validates a distinct commercial path; Publy and MoveBit ship no purchase flow until their own PRICING decisions land, while Pitboard's offer is already authorized by its repo decision:
@@ -31,7 +33,7 @@ This is **not** a promise that every future edition will be free forever. Any fu
 | Group | Products | Current scope |
 | --- | --- | --- |
 | Everyday tools | Taskly, Fulcrum, MoveBit, Patchbay, Netsmith, Iris, FileBoundary | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
-| Developer tools | Burin | Cross-platform extensible editor with a Racket core (Glaze line); spike stage, no release yet, no commercialization |
+| Developer tools | Burin, Lemma | Burin: cross-platform extensible editor with a Racket core (Glaze line); spike stage, no release yet, no commercialization. Lemma: algorithms library in idiomatic Racket; preview stage, published to the Racket package catalog, no commercialization |
 | Reading | Booklight, PodLens, HackDigest | Reading/listening quality, BYOK privacy and recovery; no hosted paid Pro plans |
 | Automotive | Autarx, Crucible, Vernier, Jig, gPTP Studio, Bitsmith, Canal | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
 | Community and free tools | Threadly, SyncPilot | Free community tools, accurately labeled; no paywalls |
@@ -51,7 +53,7 @@ InkVault (formerly Yinwang Blog Archive) is retired from the active portfolio by
 
 ## Shared libraries
 
-Rivet, Glaze, Keel and protocol/tool libraries remain infrastructure. Permit and Commerce remain valid general-purpose libraries and may support Publy and Pitboard; halt product-family licensing rollouts to other apps. Preserve the libraries' licenses, security fixtures, cryptographic verification and compatibility tests. Do not delete legitimate Publy dependencies or confuse source licensing with commercial access gates.
+Rivet, Glaze, Keel and protocol/tool libraries remain infrastructure. Lemma is a standalone MIT library that depends on none of them and is consumed by none of them. Permit and Commerce remain valid general-purpose libraries and may support Publy and Pitboard; halt product-family licensing rollouts to other apps. Preserve the libraries' licenses, security fixtures, cryptographic verification and compatibility tests. Do not delete legitimate Publy dependencies or confuse source licensing with commercial access gates.
 
 ## Delivery gates across all products
 

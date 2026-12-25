@@ -12,6 +12,8 @@
 
 **决策版本：2026-12-25-fileboundary-product。** 反转 `2026-12-02-fileboundary-internal`：FileBoundary 退出「内部工具」，按普通产品对外。它是 Windows 上把被企业透明加密（minifilter DLP 驱动）锁住的存量文件还原成明文的工具——识别哪些文件被加密、用用户自己已持有的密钥材料离线解密、逐文件与原件比对。在用户自有机器上个人免费使用，没有商业化计划。仓库的研究不变式仍然有效，但作用范围改为研究材料（真实样本、密钥材料、恢复产物、绕过工具），不再是产品本身。目前尚无安装包；成熟度以产品 README 为准，门户卡片挂开发进展入口。
 
+**决策版本：2026-12-25-lemma-portfolio。** 修订产品表与通用基础库清单：Lemma 以质量优先的库加入产品组合——用地道的 Racket 写的算法与数据结构库，每个公开函数都带契约、写明的不变式、复杂度和真实执行的示例，并由属性测试检验不变式。它是独立的产品而不是教学仓库：定位是在文档与 API 质量上超越促成它的参照物（README 中点名的 TheAlgorithms/C），而不是比算法数量，并且绝不翻译其 GPL-3.0 代码。当前处于预览阶段，只通过 Racket 包目录分发，尚无发布版本，也没有商业化计划；与其他产品走同一条产品流水线。
+
 ## 当前规则
 
 **Publy、MoveBit、Pitboard 保留商业化开发计划**（Pitboard 于 2026-12-02 加入）。三者各自验证一条商业路径；Publy 与 MoveBit 在各自收费决策落地前不上购买入口，Pitboard 的定价已由其仓库决策授权：
@@ -31,7 +33,7 @@
 | 分类 | 产品 | 当前原则 |
 | --- | --- | --- |
 | 日常工具 | Taskly、Fulcrum、MoveBit、Patchbay、Netsmith、Iris、FileBoundary | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
-| 开发者工具 | Burin | 基于 Racket 内核的跨平台可扩展编辑器（Glaze 线）；技术验证阶段，尚无发布，不商业化 |
+| 开发者工具 | Burin、Lemma | Burin：基于 Racket 内核的跨平台可扩展编辑器（Glaze 线）；技术验证阶段，尚无发布，不商业化。Lemma：用地道的 Racket 写的算法库；预览阶段，经 Racket 包目录分发，不商业化 |
 | 阅读学习 | Booklight、PodLens、HackDigest | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro |
 | 汽车工程 | Autarx、Crucible、Vernier、gPTP Studio、Bitsmith、Canal | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
 | 社区与免费工具 | Threadly、SyncPilot | 免费社区工具，真实标注状态，不设付费门禁 |
@@ -49,7 +51,7 @@ Bitsmith 是**早期直接开发的产品**，尚无验证过的安装包，不�
 
 ## 通用基础库
 
-Rivet、Glaze、Keel 与协议库仍是基础设施；Permit、Commerce 保留为可复用开源库，也可服务 Publy 与 Pitboard，但停止向其他产品铺设商业授权。维护现有开源许可、加密验证、安全测试和兼容性，不得破坏 Publy 所依赖的实际接口。
+Rivet、Glaze、Keel 与协议库仍是基础设施。Lemma 是独立的 MIT 库，不依赖它们，也不被它们使用。Permit、Commerce 保留为可复用开源库，也可服务 Publy 与 Pitboard，但停止向其他产品铺设商业授权。维护现有开源许可、加密验证、安全测试和兼容性，不得破坏 Publy 所依赖的实际接口。
 
 ## 全产品交付门禁
 
