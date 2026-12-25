@@ -8,6 +8,8 @@
 
 **决策版本：2026-12-02-pitboard-paid-journal。** 修订当前规则：Pitboard 由社区免费工具组移入出版发行组，重新分类为托管付费周刊（¥199/年、单 SKU、支付宝 Vibe Pay 网页一次性收款、手动续订）。授权依据为 pitboard 仓库的 [`2026-12-paid-journal-1`](https://github.com/turlamai-labs/pitboard/blob/main/AGENTS.md) 决策（取代其 2026-10 免费阅读授权）；上线门禁以该仓 ROADMAP 为准。
 
+**决策版本：2026-12-25-burin-portfolio。** 修订产品表：Burin 以新增的「开发者工具」分组加入产品组合，属于质量与交付优先的开发者工具。它是基于 Glaze 技术线、内核用 Racket 写成的跨平台可扩展文本编辑器，学习 Emacs 与 Vim 的精髓而不背其历史包袱。当前处于技术验证阶段（按键延迟验证，[burin#1](https://github.com/turlamai-labs/burin/issues/1)），尚无发布版本，也没有商业化计划；与其他产品走同一条产品流水线。
+
 ## 当前规则
 
 **Publy、MoveBit、Pitboard 保留商业化开发计划**（Pitboard 于 2026-12-02 加入）。三者各自验证一条商业路径；Publy 与 MoveBit 在各自收费决策落地前不上购买入口，Pitboard 的定价已由其仓库决策授权：
@@ -27,6 +29,7 @@
 | 分类 | 产品 | 当前原则 |
 | --- | --- | --- |
 | 日常工具 | Taskly、Fulcrum、MoveBit、Patchbay、Netsmith、Iris | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
+| 开发者工具 | Burin | 基于 Racket 内核的跨平台可扩展编辑器（Glaze 线）；技术验证阶段，尚无发布，不商业化 |
 | 阅读学习 | Booklight、PodLens、HackDigest | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro |
 | 汽车工程 | Autarx、Crucible、Vernier、gPTP Studio、Bitsmith、Canal | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
 | 社区与免费工具 | Threadly、SyncPilot | 免费社区工具，真实标注状态，不设付费门禁 |
