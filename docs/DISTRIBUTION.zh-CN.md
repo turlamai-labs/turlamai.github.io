@@ -31,7 +31,7 @@ Azure Artifact Signing 的公开信任个人开户目前要求居住于美国或
 | Publy | 优先免费 CLI/插件/自托管；先做受控托管试点，再考虑公开服务。Web 托管无需 Apple/Windows 开发者账号；确实增加并验证桌面发行时才应用桌面规则。 |
 | Threadly | 优先维护和已支持平台的签名官网包；先证明现有登录、阅读和更新闭环再考虑商店。本次不扩展移动端。 |
 | SyncPilot | 维护已验证的 Linux/Resilio 集成，不增加 Apple/Windows 账号要求或自动移植义务。 |
-| FileBoundary | 仅内部使用；不对外分发、不上架、无公开下载渠道。所有者设备的更新走上述 rivet 签名通道。 |
+| FileBoundary | 仅 Windows 直发：等有合格的签名产物后在 GitHub Releases 提供 MSI（安装形态以产品仓库 ADR-0010 为准），CLI 在有自己的打包决策前保持从源码运行，不上架商店。免费产品，不适用购买流程；更新源仍走 rivet 签名。 |
 | Rivet、Glaze、Keel、Permit、Commerce | 库/源码包保持原许可与发行验证；框架示例可用开发签名。未来独立发行的二进制另做渠道判断；SDK 发版不要求商店会员。 |
 | jrtx.site、Pitboard、Racket Programming、Yinwang Archive | 网站/内容发布与故障恢复，不要求桌面开发者账号。本维护规范不进入面向用户的主页导航。 |
 
