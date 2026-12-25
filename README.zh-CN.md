@@ -24,6 +24,7 @@
 | [Netsmith](https://netsmith.jrtx.site/) | 调试网线另一头的设备：TFTP / FTP 文件服务、TCP / UDP 端点、网卡与端口查询、端口扫描与抓包；目前端口扫描可用。 |
 | [Iris](https://iris.jrtx.site/) | 给人和 agent 用的屏幕截图：列出显示器和窗口，按窗口、显示器、区域或整个桌面截成带精确坐标的 PNG；Windows 可用。 |
 | [HackDigest](https://hackdigest.jrtx.site/) | 通过按需标题翻译、文章摘要和讨论总结阅读 Hacker News。 |
+| [Amber](https://amber.jrtx.site/) | 经典博客与文章的归档阅读站，第一个合集是王垠博客的历史存档。 |
 | [Jig](https://jig.jrtx.site/) | 用一张操作表驱动 CCS、IAR 和 Keil：在命令行或 MCP 里构建、烧写、附着目标和读取内存。 |
 | [Canal](https://canal.jrtx.site/) | 观测并仿真 CAN 总线：trace、信号、适配器与 restbus 刺激集中在一个工作台。 |
 | [Troupe](https://troupe.jrtx.site/) | 自托管的长期运行 AI 智能体团队，按计划工作并互相交接。 |

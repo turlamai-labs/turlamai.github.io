@@ -36,7 +36,7 @@ This is **not** a promise that every future edition will be free forever. Any fu
 | --- | --- | --- |
 | Everyday tools | Taskly, Fulcrum, MoveBit, Patchbay, Netsmith, Iris, FileBoundary | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
 | Developer tools | Troupe, Burin, Lemma | Troupe: self-hosted team of long-lived AI agents on one Racket Core (desktop, browser, CLI, MCP); project skeleton, no release yet, no commercialization. Burin: cross-platform extensible editor with a Racket core (Glaze line); spike stage, no release yet, no commercialization. Lemma: algorithms library in idiomatic Racket; preview stage, published to the Racket package catalog, no commercialization |
-| Reading | Booklight, PodLens, HackDigest | Reading/listening quality, BYOK privacy and recovery; no hosted paid Pro plans |
+| Reading | Booklight, PodLens, HackDigest, **Amber** | Reading/listening quality, BYOK privacy and recovery; no hosted paid Pro plans. Amber: an archive of classic blogs and essays, first collection is the frozen yinwang.org snapshot |
 | Automotive | Autarx, Crucible, Vernier, Jig, gPTP Studio, Bitsmith, Canal | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
 | Community and free tools | Threadly, SyncPilot | Free community tools, accurately labeled; no paywalls |
 | Publishing | **Publy**, **Pitboard** | Active commercial exceptions: Publy under its PRICING decision's gates and open work; Pitboard as the paid automotive weekly journal under repo decision `2026-12-paid-journal-1` |
@@ -51,7 +51,7 @@ Bitsmith is **an early-stage product in direct development**, not a verified pac
 - **Taskly / Booklight / PodLens** re-lined from rivet to glaze: engines, schemas and data formats survived; the UI is a single web implementation on the glaze carrier ([taskly#141](https://github.com/turlamai-labs/taskly/issues/141), [booklight#75](https://github.com/turlamai-labs/booklight/issues/75), [podlens#63](https://github.com/turlamai-labs/podlens/issues/63)). Each shipped its version reset: Taskly `v0.1.0`, Booklight `v0.1.0`, PodLens `v0.1.1` — all three with macOS arm64/x64, Windows x64 and Linux x64/arm64 artifacts and a signed update feed.
 - Portal platform claims and Download CTAs were updated only after each reset release actually published (the "no Download CTA without a real tested artifact" rule held throughout). The portal cards now label Taskly / Booklight / PodLens as Glaze and MoveBit as macOS + Windows.
 
-InkVault (formerly Yinwang Blog Archive) is retired from the active portfolio by owner decision on 2026-11-26. Existing historical materials may be retained subject to copyright and correction/removal requests; no scheduled source crawl or product promotion.
+Amber (formerly InkVault / yinwang-archive) returned to the active portfolio by owner decision on 2026-12-25 as an archive of classic blogs and essays. The Wang Yin collection stays frozen (no crawl); its materials are kept subject to copyright and correction/removal requests. New collections need an owner-confirmed source and rights note before anything is collected.
 
 ## Shared libraries
 
