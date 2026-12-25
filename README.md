@@ -21,6 +21,10 @@ Most applications remain development previews. Each page and paired user guide d
 | [Autarx](https://autarx.jrtx.site/) | Inspect, compare and trace AUTOSAR delivery data before making a reviewed change. |
 | [Crucible](https://crucible.jrtx.site/) | Validate declarative ECU flash plans with a deterministic engine, CLI/MCP and native desktop hosts. |
 | [Vernier](https://vernier.jrtx.site/) | Calibrate an ECU over XCP from its A2L description: change values on a working page, stream measurements, check and burn to flash. |
+| [Chassis](https://chassis.jrtx.site/) | Open source automotive base software stack for MCUs in C99: CAN, LIN, Ethernet, diagnostics, memory, cybersecurity and secure flashing. |
+| [Powertrain](https://powertrain.jrtx.site/) | Open source automotive base software stack for SoCs in C: execution management, SOME/IP, IPC, persistency, diagnostics, cybersecurity and OTA. |
+| [Casting](https://casting.jrtx.site/) | Validate one textual ECU configuration and generate readable C configuration files for Chassis, from the CLI, Racket or MCP. |
+| [Dispatch](https://dispatch.jrtx.site/) | Roll out signed software packages batch by batch and proxy SOVD remote diagnostics from one automotive backend. |
 | [Netsmith](https://netsmith.jrtx.site/) | Debug the device at the other end of a network cable: TFTP / FTP file servers, TCP / UDP endpoints, interface and port lookups, port scanning and capture; port scanning works today. |
 | [Iris](https://iris.jrtx.site/) | Screen capture for people and agents: list monitors and windows, capture a window, monitor, region or the whole desktop as a PNG with exact geometry; Windows works today. |
 | [HackDigest](https://hackdigest.jrtx.site/) | Read Hacker News with on-demand title translation, article digests and thread summaries. |

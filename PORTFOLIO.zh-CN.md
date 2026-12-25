@@ -16,6 +16,8 @@
 
 **决策版本：2026-12-25-troupe-homepages。** 修订产品表：Troupe 以质量优先的开发者工具加入产品组合——自托管的长期运行 AI 智能体团队（Racket Core，Glaze 桌面壳、浏览器、CLI 与 MCP）；项目骨架阶段，尚无发布，不商业化。Troupe、Jig、Burin 补上 `jrtx.site` 主页、门户卡片与 family.json 登记（此前只登记、没有站点）。库不配主页：文档放在仓库里（双语 README 与包文档），门户用 GitHub 链接列出。已有主页的库保留，新建的库不再建主页。
 
+**决策版本：2026-12-25-automotive-stack-products。** 修订产品表与主页规则：Chassis、Powertrain、Casting、Dispatch 以 Apache-2.0 开源产品的身份加入汽车工程组，按所有者决定迁到 `turlamai-labs` 并公开。Chassis 是 MCU 基础软件栈（C99），Powertrain 是对应的 SoC 基础软件栈（C）；Casting 为 Chassis 做配置，Dispatch 是 OTA 与远程诊断后端（两者均为 Racket）。四者都处于阶段 1，只有主机测试，没有商业化计划；它们的价值在于被用于量产并收回反馈。它们是“库不配主页”规则的明确例外：各自都有 `jrtx.site` 主页、门户卡片和 family.json 登记。
+
 ## 当前规则
 
 **Publy、MoveBit、Pitboard 保留商业化开发计划**（Pitboard 于 2026-12-02 加入）。三者各自验证一条商业路径；Publy 与 MoveBit 在各自收费决策落地前不上购买入口，Pitboard 的定价已由其仓库决策授权：
@@ -37,7 +39,7 @@
 | 日常工具 | Taskly、Fulcrum、MoveBit、Patchbay、Netsmith、Iris、FileBoundary | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
 | 开发者工具 | Troupe、Burin、Lemma | Troupe：共用一个 Racket Core 的自托管长期运行 AI 智能体团队（桌面、浏览器、CLI、MCP）；项目骨架阶段，尚无发布，不商业化。Burin：基于 Racket 内核的跨平台可扩展编辑器（Glaze 线）；技术验证阶段，尚无发布，不商业化。Lemma：用地道的 Racket 写的算法库；预览阶段，经 Racket 包目录分发，不商业化 |
 | 阅读学习 | Booklight、PodLens、HackDigest、**Amber** | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro。Amber：经典博客与文章的归档阅读站，第一个合集是已冻结的王垠博客存档 |
-| 汽车工程 | Autarx、Crucible、Vernier、Jig、gPTP Studio、Bitsmith、Canal | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
+| 汽车工程 | Autarx、Crucible、Vernier、Jig、gPTP Studio、Bitsmith、Canal、Chassis、Powertrain、Casting、Dispatch | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权。Chassis、Powertrain、Casting、Dispatch 是 Apache-2.0 开源的车端软件栈（MCU、SoC、配置、更新后端） |
 | 社区与免费工具 | Threadly、SyncPilot | 免费社区工具，真实标注状态，不设付费门禁 |
 | 出版发行 | **Publy**、**Pitboard** | 商业化例外：Publy 以其收费决策门禁与事项为准；Pitboard 为付费汽车行业周刊，以仓库决策 `2026-12-paid-journal-1` 为准 |
 | 书籍 | Racket 编程入门、AI 时代的基本功、从电路到原理图、从受力到结构件、界面设计的基本功、从电流到转矩 | 用 Folio 构建的免费在线书；写作走书籍流水线；聚焦内容、来源和维护，不将内容收费隔离 |
