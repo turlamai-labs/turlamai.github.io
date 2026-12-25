@@ -24,6 +24,7 @@ Most applications remain development previews. Each page and paired user guide d
 | [Netsmith](https://netsmith.jrtx.site/) | Debug the device at the other end of a network cable: TFTP / FTP file servers, TCP / UDP endpoints, interface and port lookups, port scanning and capture; port scanning works today. |
 | [Iris](https://iris.jrtx.site/) | Screen capture for people and agents: list monitors and windows, capture a window, monitor, region or the whole desktop as a PNG with exact geometry; Windows works today. |
 | [HackDigest](https://hackdigest.jrtx.site/) | Read Hacker News with on-demand title translation, article digests and thread summaries. |
+| [Amber](https://amber.jrtx.site/) | Archive of classic blogs and essays; the first collection is the historical archive of Wang Yin's blog. |
 | [Jig](https://jig.jrtx.site/) | Drive Code Composer Studio, IAR and Keil through one operation table: build, flash, attach and read memory from the CLI or MCP. |
 | [Canal](https://canal.jrtx.site/) | Observe and simulate a CAN bus: trace, signals, adapters and restbus stimulation in one workbench. |
 | [Troupe](https://troupe.jrtx.site/) | A self-hosted team of long-lived AI agents that keep working on schedules and hand work to each other. |
