@@ -8,6 +8,8 @@
 
 **Decision revision: 2026-12-02-pitboard-paid-journal.** Amends the current rule: Pitboard moves from the free community tools group to Publishing as a hosted paid weekly journal (¥199/year, single SKU, one-time Alipay Vibe Pay web collection, manual renewal). Authorized by the repo's [`2026-12-paid-journal-1`](https://github.com/turlamai-labs/pitboard/blob/main/AGENTS.md) decision, which supersedes its 2026-10 free-reading authorization; the repo's ROADMAP owns the launch gates.
 
+**Decision revision: 2026-12-25-burin-portfolio.** Amends the product table: Burin joins the portfolio as a quality-first developer tool in a new Developer tools group. It is a cross-platform, extensible text editor with a Racket core on the Glaze line, learning from Emacs and Vim without their baggage. It is in the spike stage (keystroke latency verification, [burin#1](https://github.com/turlamai-labs/burin/issues/1)), has no release yet and no commercialization workstream; it follows the same product pipeline as every other product.
+
 ## Current rule
 
 **Publy, MoveBit and Pitboard are the products with active commercialization workstreams** (Pitboard added 2026-12-02). Each validates a distinct commercial path; Publy and MoveBit ship no purchase flow until their own PRICING decisions land, while Pitboard's offer is already authorized by its repo decision:
@@ -27,6 +29,7 @@ This is **not** a promise that every future edition will be free forever. Any fu
 | Group | Products | Current scope |
 | --- | --- | --- |
 | Everyday tools | Taskly, Fulcrum, MoveBit, Patchbay, Netsmith, Iris | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
+| Developer tools | Burin | Cross-platform extensible editor with a Racket core (Glaze line); spike stage, no release yet, no commercialization |
 | Reading | Booklight, PodLens, HackDigest | Reading/listening quality, BYOK privacy and recovery; no hosted paid Pro plans |
 | Automotive | Autarx, Crucible, Vernier, Jig, gPTP Studio, Bitsmith, Canal | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
 | Community and free tools | Threadly, SyncPilot | Free community tools, accurately labeled; no paywalls |
