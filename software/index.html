@@ -57,6 +57,11 @@
             s.parentNode.insertBefore(hm, s);
         })();
     </script>
+    <style>
+        .oss-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+        .oss-chips .kit-chip { text-decoration: none; }
+        .oss-more { margin: 40px 0 4px; }
+    </style>
 </head>
 
 <body>
@@ -195,6 +200,14 @@
                 <div class="work-group">
                     <h3 class="work-group-title" data-i18n="grp_auto">汽车工程</h3>
                     <div class="product-grid product-grid--2">
+                        <a href="https://jig.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Jig</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="jg_tag">驱动厂商工具链的统一操作表</p>
+                            <p class="product-desc" data-i18n="jg_desc">在 CCS、IAR 和 Keil 之上提供统一的构建、烧写和内存读取操作，命令行与 MCP 出自同一张操作表，失败时带回厂商自己的输出。开发中。</p>
+                            <span class="product-cta" data-i18n="cta_progress">查看开发进展 →</span>
+                        </a>
                         <a href="https://autarx.jrtx.site" class="product-card" target="_blank" rel="noopener">
                             <div class="product-name-row">
                                 <h3 class="product-name">Autarx</h3>
@@ -294,8 +307,27 @@
                             <span class="product-cta" data-i18n="cta_online">了解产品 →</span>
                         </a>
                     </div>
+                </div>                <div class="work-group">
+                    <h3 class="work-group-title" data-i18n="grp_agents">智能体与开发工具</h3>
+                    <div class="product-grid product-grid--2">
+                        <a href="https://troupe.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Troupe</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="tr_tag">你离开时继续工作的 AI 团队</p>
+                            <p class="product-desc" data-i18n="tr_desc">自托管的长期运行智能体团队：成员按计划和后台任务工作、互相交接，只在需要决策时来找你，数据留在自己的机器上。项目骨架阶段。</p>
+                            <span class="product-cta" data-i18n="cta_progress">查看开发进展 →</span>
+                        </a>
+                        <a href="https://burin.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Burin</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="bn_tag">核心写在 Racket 里的编辑器</p>
+                            <p class="product-desc" data-i18n="bn_desc">跨平台、可扩展的文本编辑器：编辑核心用 Racket 写，页面只渲染 Racket 返回的内容，扩展也用 Racket 写。目前在测量按键往返延迟。</p>
+                            <span class="product-cta" data-i18n="cta_progress">查看开发进展 →</span>
+                        </a>
+                    </div>
                 </div>
-            </div>
         </section>
 <section class="portal-section" id="oss">
             <div class="kit-container">
@@ -344,7 +376,105 @@
                             <span class="kit-chip">Racket</span>
                         </div>
                         <p class="oss-desc" data-i18n="oss_commerce">独立软件的中立商业编排层：支付事件持久入库、重复投递无害，商业结果签成 Permit 权利——产品不碰渠道密钥，换支付渠道不改产品。</p>
+                    </a>                    <a href="https://folio.jrtx.site" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">folio</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_folio">用 Pollen 和 Racket 出版技术书籍的框架：从纯 Markdown 到网站与 PDF，书籍与软件产品走同一条交付流水线。</p>
+                    </a>                    <a href="https://lemma.jrtx.site" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">lemma</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_lemma">用惯用 Racket 写的算法与数据结构，按原理、不变量和成本来文档化；独立的 MIT 库，不依赖家族其他库。</p>
+                    </a>                    <a href="https://github.com/turlamai-labs/kiln" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">kiln</h3>
+                            <span class="kit-chip">Racket + C</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_kiln">Racket 原生 MCU 平台的架构基础：显式语义、经过验证的原生 C 方向，以及以证据推进的嵌入式交付。</p>
+                    </a>                    <a href="https://github.com/turlamai-labs/switchboard" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">switchboard</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_switchboard">面向所有 LLM 提供商的统一聊天、工具调用与嵌入 API。</p>
+                    </a>                    <a href="https://github.com/turlamai-labs/sonar" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">sonar</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_sonar">内存向量检索：对文本分块、嵌入、存储和检索。</p>
+                    </a>                    <a href="https://github.com/turlamai-labs/graft" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">graft</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_graft">遗传编程：在 S 表达式程序树上做符号回归。</p>
+                    </a>                    <a href="https://github.com/turlamai-labs/foreman" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">foreman</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_foreman">产生式规则系统：声明式模式，过程式右侧动作。</p>
+                    </a>                    <a href="https://github.com/turlamai-labs/dds" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">dds</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_dds">纯 Racket 的 DDS/RTPS 协议栈：CDR/XCDR1、RTPS 2.3 线格式、SPDP 参与者发现，与 Cyclone DDS、Fast-DDS、ROS 2 线兼容。</p>
+                    </a>                    <a href="https://github.com/turlamai-labs/mcp-stdio" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">mcp-stdio</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_mcp">用 Racket 写 stdio 上的本地 MCP 工具服务端的小型库。</p>
+                    </a>                    <a href="https://github.com/turlamai-labs/waybill" class="oss-card" target="_blank" rel="noopener">
+                        <div class="oss-head">
+                            <h3 class="oss-name">waybill</h3>
+                            <span class="kit-chip">Racket</span>
+                        </div>
+                        <p class="oss-desc" data-i18n="oss_waybill">Racket 应用共享的更新产物下载与校验。</p>
                     </a>
+                    <p class="kit-lead oss-more" data-i18n="oss_more">协议与工具库：汽车、网络和文件格式的小型纯 Racket 库，文档在各自仓库。</p>
+                    <div class="oss-chips">
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/canbus" target="_blank" rel="noopener">canbus</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/dbc" target="_blank" rel="noopener">dbc</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/lin" target="_blank" rel="noopener">lin</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/obd2" target="_blank" rel="noopener">obd2</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/uds" target="_blank" rel="noopener">uds</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/isotp" target="_blank" rel="noopener">isotp</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/diag" target="_blank" rel="noopener">diag</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/odx" target="_blank" rel="noopener">odx</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/doip" target="_blank" rel="noopener">doip</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/someip" target="_blank" rel="noopener">someip</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/s2s" target="_blank" rel="noopener">s2s</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/crc" target="_blank" rel="noopener">crc</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/srec" target="_blank" rel="noopener">srec</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/ihex" target="_blank" rel="noopener">ihex</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/pcap" target="_blank" rel="noopener">pcap</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/pcd" target="_blank" rel="noopener">pcd</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/quaternion" target="_blank" rel="noopener">quaternion</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/tiff" target="_blank" rel="noopener">tiff</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/flatbuffers" target="_blank" rel="noopener">flatbuffers</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/nanoarrow" target="_blank" rel="noopener">nanoarrow</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/onnxruntime" target="_blank" rel="noopener">onnxruntime</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/jose" target="_blank" rel="noopener">jose</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/oidc-client" target="_blank" rel="noopener">oidc-client</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/web-auth" target="_blank" rel="noopener">web-auth</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/h2" target="_blank" rel="noopener">h2</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/websocket" target="_blank" rel="noopener">websocket</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/server-sent-events" target="_blank" rel="noopener">server-sent-events</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/feed" target="_blank" rel="noopener">feed</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/validate" target="_blank" rel="noopener">validate</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/ooxml" target="_blank" rel="noopener">ooxml</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/ed25519" target="_blank" rel="noopener">ed25519</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/lzf" target="_blank" rel="noopener">lzf</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/keyring-wincred" target="_blank" rel="noopener">keyring-wincred</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/cdp" target="_blank" rel="noopener">cdp</a>
+                        <a class="kit-chip" href="https://github.com/turlamai-labs/obsidian" target="_blank" rel="noopener">obsidian</a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -416,7 +546,13 @@
     "sp_tag": "Resilio Sync 的 Linux 原生桌面",
     "sp_desc": "在 Linux 桌面管理官方 Resilio Sync 守护进程、自动启动和文件同步。",
     "grp_publishing": "写作与出版",
-    "py_tag": "写好文章，把排版与发布交给工具",
+  "grp_agents": "智能体与开发工具",
+  "jg_tag": "驱动厂商工具链的统一操作表",
+  "jg_desc": "在 CCS、IAR 和 Keil 之上提供统一的构建、烧写和内存读取操作，命令行与 MCP 出自同一张操作表，失败时带回厂商自己的输出。开发中。",
+  "tr_tag": "你离开时继续工作的 AI 团队",
+  "tr_desc": "自托管的长期运行智能体团队：成员按计划和后台任务工作、互相交接，只在需要决策时来找你，数据留在自己的机器上。项目骨架阶段。",
+  "bn_tag": "核心写在 Racket 里的编辑器",
+  "bn_desc": "跨平台、可扩展的文本编辑器：编辑核心用 Racket 写，页面只渲染 Racket 返回的内容，扩展也用 Racket 写。目前在测量按键往返延迟。",    "py_tag": "写好文章，把排版与发布交给工具",
     "py_desc": "从 Obsidian 出发，完成 Markdown 排版与小绿书卡片渲染，使用官方 API 投递草稿。托管服务与开通条件以产品主页为准。",
     "pb_tag": "为汽车工程师而写的行业周刊",
     "pb_desc": "从每日资讯筛选转向付费周刊，聚焦值得深入阅读的行业动态。订阅开放状态以产品站为准。",
@@ -429,7 +565,17 @@
     "oss_keel": "Rivet 与 Glaze 共享的传输无关应用契约：一个值模型、一套规范字节编码、一个结构化错误形状，两端永远说同一种字节。",
     "oss_permit": "签名产品权益的开放协议：应用内置公钥，离线验证买断、试用与订阅凭据；需要及时撤销时显式选择在线租约。",
     "oss_commerce": "独立软件的中立商业编排层：支付事件持久入库、重复投递无害，商业结果签成 Permit 权利——产品不碰渠道密钥，换支付渠道不改产品。",
-    "footer_about": "关于与隐私"
+  "oss_folio": "用 Pollen 和 Racket 出版技术书籍的框架：从纯 Markdown 到网站与 PDF，书籍与软件产品走同一条交付流水线。",
+  "oss_lemma": "用惯用 Racket 写的算法与数据结构，按原理、不变量和成本来文档化；独立的 MIT 库，不依赖家族其他库。",
+  "oss_kiln": "Racket 原生 MCU 平台的架构基础：显式语义、经过验证的原生 C 方向，以及以证据推进的嵌入式交付。",
+  "oss_switchboard": "面向所有 LLM 提供商的统一聊天、工具调用与嵌入 API。",
+  "oss_sonar": "内存向量检索：对文本分块、嵌入、存储和检索。",
+  "oss_graft": "遗传编程：在 S 表达式程序树上做符号回归。",
+  "oss_foreman": "产生式规则系统：声明式模式，过程式右侧动作。",
+  "oss_dds": "纯 Racket 的 DDS/RTPS 协议栈：CDR/XCDR1、RTPS 2.3 线格式、SPDP 参与者发现，与 Cyclone DDS、Fast-DDS、ROS 2 线兼容。",
+  "oss_mcp": "用 Racket 写 stdio 上的本地 MCP 工具服务端的小型库。",
+  "oss_waybill": "Racket 应用共享的更新产物下载与校验。",
+  "oss_more": "协议与工具库：汽车、网络和文件格式的小型纯 Racket 库，文档在各自仓库。",    "footer_about": "关于与隐私"
   },
   "en": {
     "nav_works": "Software",
@@ -483,7 +629,13 @@
     "sp_tag": "Native Linux desktop for Resilio Sync",
     "sp_desc": "Manage the official Resilio Sync daemon, startup and file synchronization from your Linux desktop.",
     "grp_publishing": "Writing & publishing",
-    "py_tag": "Write the article. Let tools handle publishing.",
+  "grp_agents": "Agents and developer tools",
+  "jg_tag": "One operation table for the vendor toolchains",
+  "jg_desc": "Unified build, flash and memory-read operations over CCS, IAR and Keil; the CLI and MCP server come from the same operation table, and failures carry the vendor's own output. In development.",
+  "tr_tag": "An AI team that keeps working while you are away",
+  "tr_desc": "A self-hosted team of long-lived agents: members run on schedules and background tasks, hand work to each other and come to you only for decisions, with data on your own machine. Project skeleton.",
+  "bn_tag": "An editor with a Racket core",
+  "bn_desc": "A cross-platform, extensible text editor: the editing core is written in Racket, the page only renders what Racket returns, and extensions are written in Racket. Currently measuring keystroke latency.",    "py_tag": "Write the article. Let tools handle publishing.",
     "py_desc": "Start in Obsidian, format Markdown and render card posts, then deliver drafts through official APIs. See the product site for hosted service and setup requirements.",
     "pb_tag": "An automotive industry journal for engineers",
     "pb_desc": "Moving from a daily digest to a paid weekly journal focused on industry developments worth reading closely. See the product site for subscription availability.",
@@ -496,7 +648,17 @@
     "oss_keel": "The transport-neutral contract shared by Rivet and Glaze: one value model, one canonical byte encoding, one structured error shape — both runtimes speak the same bytes.",
     "oss_permit": "An open protocol for signed product rights: apps verify purchases, trials and subscriptions offline; timely enforcement uses an explicit managed lease.",
     "oss_commerce": "Provider-neutral commerce orchestration for independent software: durable payment events in, signed Permit rights out — duplicate delivery is harmless, and switching payment providers never touches the product.",
-    "footer_about": "About & privacy"
+  "oss_folio": "A Pollen and Racket publishing framework for technical books: pure Markdown to site and PDF, on the same delivery pipeline as software products.",
+  "oss_lemma": "Algorithms and data structures in idiomatic Racket, documented by rationale, invariant and cost; a standalone MIT library that depends on none of the family libraries.",
+  "oss_kiln": "Architecture foundation for a Racket-native MCU platform: explicit semantics, a verified native-C direction and evidence-led embedded delivery.",
+  "oss_switchboard": "One uniform chat, tool and embedding API for every LLM provider.",
+  "oss_sonar": "In-memory vector search: chunk, embed, store and retrieve text.",
+  "oss_graft": "Genetic programming: symbolic regression over S-expression program trees.",
+  "oss_foreman": "A production rule system: declarative patterns, procedural right-hand sides.",
+  "oss_dds": "A pure-Racket DDS/RTPS stack: CDR/XCDR1, the RTPS 2.3 wire format and SPDP discovery, wire-compatible with Cyclone DDS, Fast-DDS and ROS 2.",
+  "oss_mcp": "A small Racket library for local MCP tool servers over stdio.",
+  "oss_waybill": "Shared update artifact download and verification for Racket applications.",
+  "oss_more": "Protocol and tool libraries: small pure-Racket libraries for automotive, networking and file formats, documented in their repositories.",    "footer_about": "About & privacy"
   },
   "__meta__": {
     "zh": {
