@@ -36,7 +36,7 @@
 | --- | --- | --- |
 | 日常工具 | Taskly、Fulcrum、MoveBit、Patchbay、Netsmith、Iris、FileBoundary | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
 | 开发者工具 | Troupe、Burin、Lemma | Troupe：共用一个 Racket Core 的自托管长期运行 AI 智能体团队（桌面、浏览器、CLI、MCP）；项目骨架阶段，尚无发布，不商业化。Burin：基于 Racket 内核的跨平台可扩展编辑器（Glaze 线）；技术验证阶段，尚无发布，不商业化。Lemma：用地道的 Racket 写的算法库；预览阶段，经 Racket 包目录分发，不商业化 |
-| 阅读学习 | Booklight、PodLens、HackDigest | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro |
+| 阅读学习 | Booklight、PodLens、HackDigest、**Amber** | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro。Amber：经典博客与文章的归档阅读站，第一个合集是已冻结的王垠博客存档 |
 | 汽车工程 | Autarx、Crucible、Vernier、Jig、gPTP Studio、Bitsmith、Canal | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
 | 社区与免费工具 | Threadly、SyncPilot | 免费社区工具，真实标注状态，不设付费门禁 |
 | 出版发行 | **Publy**、**Pitboard** | 商业化例外：Publy 以其收费决策门禁与事项为准；Pitboard 为付费汽车行业周刊，以仓库决策 `2026-12-paid-journal-1` 为准 |
@@ -76,4 +76,4 @@ Rivet、Glaze、Keel、Loom、Folio 与协议/工具库仍是基础设施。Lemm
 - Publy 商业实施以[自身收费决策](https://github.com/turlamai-labs/publy/blob/main/PRICING.zh-CN.md)为准。
 
 
-2026-11-26 站长决定：InkVault（原王垠博客归档）退出活跃产品组合；停止定时抓取和产品推广。既有历史资料的留存须尊重原作者版权、更正和下架请求。
+2026-12-25 站长决定：Amber（原 InkVault / yinwang-archive）恢复为活跃产品，定位为经典博客与文章的归档阅读站。王垠合集保持冻结、不再抓取，历史资料的留存须尊重原作者版权、更正和下架请求；新合集须经 owner 确认来源与版权说明后才采集。
