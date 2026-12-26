@@ -25,6 +25,7 @@
 | [Powertrain](https://powertrain.jrtx.site/) | 开源的 SoC 车规基础软件栈（C）：运行管理、SOME/IP、进程间通信、存储、诊断、信息安全与 OTA。 |
 | [Casting](https://casting.jrtx.site/) | 校验一份文本 ECU 配置，为 Chassis 生成可读的 C 配置文件；命令行、Racket 与 MCP 调用同一张操作表。 |
 | [Dispatch](https://dispatch.jrtx.site/) | 在一个车规后端里分批灰度发布签名的软件包，并转发 SOVD 远程诊断。 |
+| [Machining](https://machining.jrtx.site/) | 校验一份应用配置，生成 Powertrain 的 C 配置文件与服务接口代码，并为 Dispatch 签名软件包。 |
 | [Netsmith](https://netsmith.jrtx.site/) | 调试网线另一头的设备：TFTP / FTP 文件服务、TCP / UDP 端点、网卡与端口查询、端口扫描与抓包；目前端口扫描可用。 |
 | [Iris](https://iris.jrtx.site/) | 给人和 agent 用的屏幕截图：列出显示器和窗口，按窗口、显示器、区域或整个桌面截成带精确坐标的 PNG；Windows 可用。 |
 | [HackDigest](https://hackdigest.jrtx.site/) | 通过按需标题翻译、文章摘要和讨论总结阅读 Hacker News。 |
