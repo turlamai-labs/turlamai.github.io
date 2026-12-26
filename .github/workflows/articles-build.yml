@@ -22,7 +22,7 @@ jobs:
       (github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.event == 'push' &&
        github.event.workflow_run.head_repository.id == github.event.repository.id)
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -35,12 +35,6 @@ jobs:
           repository: turlamai-labs/postly
           ref: 31e8b6de7cd4b8d4cfdec9d91200ed3e015dd4e8
           path: deps/postly
-      - uses: Bogdanp/setup-racket@v1.11
-        with:
-          architecture: x64
-          distribution: full
-          variant: CS
-          version: stable
       - name: Install engine
         run: |
           raco pkg install --auto --name obsidian --link "$GITHUB_WORKSPACE/deps/obsidian"
@@ -149,7 +143,7 @@ jobs:
     # Opt in only after switching the existing Pages source to GitHub Actions.
     if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request' && vars.POSTLY_PAGES_DEPLOY == 'true'
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     permissions:
       contents: read
       pages: write

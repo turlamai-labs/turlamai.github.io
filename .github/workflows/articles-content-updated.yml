@@ -9,7 +9,7 @@ on:
 permissions: {}
 jobs:
   signal:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - name: Signal that published content changed
         run: echo "The public Articles source branch changed."
