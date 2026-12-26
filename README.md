@@ -25,6 +25,7 @@ Most applications remain development previews. Each page and paired user guide d
 | [Powertrain](https://powertrain.jrtx.site/) | Open source automotive base software stack for SoCs in C: execution management, SOME/IP, IPC, persistency, diagnostics, cybersecurity and OTA. |
 | [Casting](https://casting.jrtx.site/) | Validate one textual ECU configuration and generate readable C configuration files for Chassis, from the CLI, Racket or MCP. |
 | [Dispatch](https://dispatch.jrtx.site/) | Roll out signed software packages batch by batch and proxy SOVD remote diagnostics from one automotive backend. |
+| [Machining](https://machining.jrtx.site/) | Validate one application configuration and generate the C configuration files and service interface code of Powertrain, and sign packages for Dispatch. |
 | [Netsmith](https://netsmith.jrtx.site/) | Debug the device at the other end of a network cable: TFTP / FTP file servers, TCP / UDP endpoints, interface and port lookups, port scanning and capture; port scanning works today. |
 | [Iris](https://iris.jrtx.site/) | Screen capture for people and agents: list monitors and windows, capture a window, monitor, region or the whole desktop as a PNG with exact geometry; Windows works today. |
 | [HackDigest](https://hackdigest.jrtx.site/) | Read Hacker News with on-demand title translation, article digests and thread summaries. |
