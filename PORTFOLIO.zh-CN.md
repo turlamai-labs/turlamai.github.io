@@ -16,12 +16,10 @@
 
 **决策版本：2026-12-25-troupe-homepages。** 修订产品表：Troupe 以质量优先的开发者工具加入产品组合——自托管的长期运行 AI 智能体团队（Racket Core，Glaze 桌面壳、浏览器、CLI 与 MCP）；项目骨架阶段，尚无发布，不商业化。Troupe、Jig、Burin 补上 `jrtx.site` 主页、门户卡片与 family.json 登记（此前只登记、没有站点）。库不配主页：文档放在仓库里（双语 README 与包文档），门户用 GitHub 链接列出。已有主页的库保留，新建的库不再建主页。
 
-**决策版本：2026-12-25-automotive-stack-products。** 修订产品表与主页规则：Chassis、Powertrain、Casting、Dispatch 以 Apache-2.0 开源产品的身份加入汽车工程组，按所有者决定迁到 `turlamai-labs` 并公开。Chassis 是 MCU 基础软件栈（C99），Powertrain 是对应的 SoC 基础软件栈（C）；Casting 为 Chassis 做配置，Dispatch 是 OTA 与远程诊断后端（两者均为 Racket）。四者都处于阶段 1，只有主机测试，没有商业化计划；它们的价值在于被用于量产并收回反馈。它们是“库不配主页”规则的明确例外：各自都有 `jrtx.site` 主页、门户卡片和 family.json 登记。
-
-**决策版本：2026-12-26-machining-portfolio。** 修订上一条：Machining 以同样的条件加入同一分组——迁到 `turlamai-labs`，以 Apache-2.0 公开，配主页、门户卡片和 family.json 登记。它是 Powertrain 的配置与接口代码生成器（Racket），并为 Dispatch 分发的软件包签名；处于阶段 3，只有主机测试，没有商业化计划。
-
 **决策版本：2026-12-29-anvil-rosetta-ledger-yardstick。** 修订产品表与通用基础库清单：四个公开的 MIT 仓库以质量优先的参考代码加入产品组合，均处于骨架或预览阶段，尚无发布，也没有商业化计划。Anvil 是用 C 写的双 profile 教学操作系统——面向 Cortex-M4 的抢占式 RTOS（以 FreeRTOS 与 AUTOSAR OS 的名字提供）和面向 Cortex-A7 的 Unix 风格内核（用户态、进程、文件与 POSIX 子集）——同一棵源码树、同一套 HAL，由 Racket 工具构建，CI 在 QEMU 下启动两个 profile；它是家族裸机 C 的参考目标。Rosetta 用 Racket 实现 C 与 Scheme，让读者从一个显式的小实现里看清每种语言如何运作（Scheme 解释器已完成，C 前端已能分词）。Ledger 是用 Racket 写的、面向阅读的关系数据库——分槽页、缓冲池、B+ 树、预写日志、事务——接口与 `racket/db` 兼容（分槽页已完成）。Yardstick 是家族据以衡量的规范与仓库模板，只有文档。四者都不配主页：文档就是双语 README 与仓库内文档，门户的基础库区链接到 GitHub。
 **决策版本：2026-12-27-troupe-first-release。** 修订产品表：Troupe 发布首个版本。v0.1.0 为预发布（家族首发一律预发布），带 macOS（Apple Silicon）、Windows x64 与 Linux x64 安装包——dmg、msi、AppImage、deb、rpm、flatpak 与压缩包，附 SHA256SUMS 与签名的更新清单——产品从项目骨架进入开发预览，门户卡片改为下载入口。不构建 Intel 版 macOS 与 Linux arm64；不商业化。
+
+**决策版本：2026-12-29-private-stack。** 车载软件栈及其工具按私有仓库维护，不进入公开产品目录、主页发布和站点批量更新。变更仅涉及仓库访问和分发，保留现有许可和历史。
 
 ## 当前规则
 
@@ -44,7 +42,7 @@
 | 日常工具 | Taskly、Fulcrum、MoveBit、Patchbay、Netsmith、Iris、FileBoundary | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
 | 开发者工具 | Troupe、Burin、Lemma、Anvil、Rosetta、Ledger、Yardstick | Troupe：共用一个 Racket Core 的自托管长期运行 AI 智能体团队（桌面、浏览器、CLI、MCP）；开发预览阶段，v0.1.0 预发布带 macOS（Apple Silicon）、Windows、Linux x64 安装包，不商业化。Burin：基于 Racket 内核的跨平台可扩展编辑器（Glaze 线）；技术验证阶段，尚无发布，不商业化。Lemma：用地道的 Racket 写的算法库；预览阶段，经 Racket 包目录分发，不商业化。Anvil：用 C 写的双 profile 教学操作系统（Cortex-M4 的 RTOS、Cortex-A7 的 Unix 风格内核），CI 在 QEMU 下验证；RTOS 线 M4、Unix 线 M9 已完成，尚未在任何开发板验证，无发布，不商业化。Rosetta：用 Racket 实现 C 与 Scheme；骨架阶段，无发布，不商业化。Ledger：用 Racket 写的关系数据库；骨架阶段，无发布，不商业化。Yardstick：家族的文档与代码规范及仓库模板；只有文档，不商业化 |
 | 阅读学习 | Booklight、PodLens、HackDigest、**Amber** | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro。Amber：经典博客与文章的归档阅读站，第一个合集是已冻结的王垠博客存档 |
-| 汽车工程 | Autarx、Crucible、Vernier、Jig、gPTP Studio、Bitsmith、Canal、Chassis、Powertrain、Casting、Dispatch、Machining | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权。Chassis、Powertrain、Casting、Dispatch、Machining 是 Apache-2.0 开源的车端软件栈（MCU、SoC、配置、更新后端） |
+| 汽车工程 | Autarx、Crucible、Vernier、Jig、gPTP Studio、Bitsmith、Canal | 正确性、真实环境和硬件验证、工程可靠性，不接商业授权。 |
 | 社区与免费工具 | Threadly、SyncPilot | 免费社区工具，真实标注状态，不设付费门禁 |
 | 出版发行 | **Publy**、**Pitboard** | 商业化例外：Publy 以其收费决策门禁与事项为准；Pitboard 为付费汽车行业周刊，以仓库决策 `2026-12-paid-journal-1` 为准 |
 | 书籍 | Racket 编程入门、AI 时代的基本功、从电路到原理图、从受力到结构件、界面设计的基本功、从电流到转矩 | 用 Folio 构建的免费在线书；写作走书籍流水线；聚焦内容、来源和维护，不将内容收费隔离 |
@@ -81,6 +79,5 @@ Rivet、Glaze、Keel、Loom、Folio 与协议/工具库仍是基础设施。Lemm
 - 移除 Publy、MoveBit、Pitboard 之外产品 README 和官网中的旧定价、试用、购买、Pro 宣传。
 - 不删除实际的代码签名、源码许可条件或 Publy 依赖的基础库。
 - Publy 商业实施以[自身收费决策](https://github.com/turlamai-labs/publy/blob/main/PRICING.zh-CN.md)为准。
-
 
 2026-12-25 站长决定：Amber（原 InkVault / yinwang-archive）恢复为活跃产品，定位为经典博客与文章的归档阅读站。王垠合集保持冻结、不再抓取，历史资料的留存须尊重原作者版权、更正和下架请求；新合集须经 owner 确认来源与版权说明后才采集。
