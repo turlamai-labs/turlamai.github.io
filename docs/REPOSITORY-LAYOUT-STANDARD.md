@@ -41,9 +41,11 @@ docs/  examples/  # optional
   and service deployment units (`deploy/`) move to the consuming product or
   infrastructure repository. During migration they must at least be excluded
   via `source-omit-files` and named in the README.
-- Single-collection packages keep root modules plus `scribblings/` and `test/`;
-  they still define `name` and `test-omit-paths`, and ignore `compiled/` and
-  the generated `doc/`.
+- Compact libraries come in two shapes, both accepted: root modules plus
+  `scribblings/` and `test/`, or one `<name>/` collection that keeps its
+  modules, `<name>/scribblings/` and `<name>/test/` together (uds precedent).
+  Both define `name` and `test-omit-paths` for the scribblings, and ignore
+  `compiled/` and the generated `doc/`.
 - Test modules that ship inside the package (`<name>-test/` or `test/`) make
   `rackunit-lib` a **runtime** dep, not a build dep:
   `raco setup --check-pkg-deps` classifies their requires as run-mode (the
@@ -73,8 +75,8 @@ rivet.rktd  rivet-schema.json  rivet-acceptance.rktd  VERSION
 - A Linux-only product may omit `macos-host/` and `windows/` and keeps their
   local generated residue gitignored (syncpilot precedent).
 - Root inventory: `rivet.rktd` and `VERSION` are required. `rivet-schema.json`
-  is tracked unless the repository documents it as a build artifact regenerated
-  by `raco rivet build` (autarx precedent). `rivet-acceptance.rktd` is required
+  is tracked: the release gate checks the committed baseline against the
+  backend. `rivet-acceptance.rktd` is required
   once acceptance scenarios exist — never commit an acceptance file claiming
   scenarios that have not run.
 - `VERSION` is plain `X.Y.Z` text and the single release identity. A repository
