@@ -41,11 +41,9 @@ docs/  examples/  # optional
   and service deployment units (`deploy/`) move to the consuming product or
   infrastructure repository. During migration they must at least be excluded
   via `source-omit-files` and named in the README.
-- Compact libraries come in two shapes, both accepted: root modules plus
-  `scribblings/` and `test/`, or one `<name>/` collection that keeps its
-  modules, `<name>/scribblings/` and `<name>/test/` together (uds precedent).
-  Both define `name` and `test-omit-paths` for the scribblings, and ignore
-  `compiled/` and the generated `doc/`.
+- Single-collection packages keep root modules plus `scribblings/` and `test/`;
+  they still define `name` and `test-omit-paths`, and ignore `compiled/` and
+  the generated `doc/`.
 - Test modules that ship inside the package (`<name>-test/` or `test/`) make
   `rackunit-lib` a **runtime** dep, not a build dep:
   `raco setup --check-pkg-deps` classifies their requires as run-mode (the
