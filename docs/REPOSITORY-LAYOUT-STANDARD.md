@@ -35,8 +35,9 @@ docs/  examples/  # optional
 
 - `(define name)` equal to the repository name is required.
 - `tests/` at the package root and scribblings embedded in the main collection
-  are legacy forms — migrate to `<name>-test/` and `<name>-doc/` (pending:
-  keel, ed25519; rivet's scribblings stay embedded until its next layout slice).
+  are legacy forms — migrate to `<name>-test/` and `<name>-doc/` (rivet's
+  scribblings stay embedded until its next layout slice). `racket scripts/infra/layout-check.rkt`
+  (tlai-check) reports every repository that still carries a legacy form.
 - A library repository does not carry product assets: static sites (`site/`)
   and service deployment units (`deploy/`) move to the consuming product or
   infrastructure repository. During migration they must at least be excluded
