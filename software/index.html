@@ -335,6 +335,38 @@
                             <p class="product-desc" data-i18n="bn_desc">跨平台、可扩展的文本编辑器：编辑核心用 Racket 写，页面只渲染 Racket 返回的内容，扩展也用 Racket 写。目前在测量按键往返延迟。</p>
                             <span class="product-cta" data-i18n="cta_progress">查看开发进展 →</span>
                         </a>
+                        <a href="https://anvil.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Anvil</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="av_tag">为真实硬件而写的 Arm 操作系统家族</p>
+                            <p class="product-desc" data-i18n="av_desc">面向 Cortex-M4 的固定优先级抢占式 RTOS（可按 FreeRTOS 与 AUTOSAR OS 的名字调用）和面向 Cortex-A7 的 Unix 风格内核 Bellows，同一棵源码树、同一套 HAL，用 Racket 工具构建并在 QEMU 下验证。</p>
+                            <span class="product-cta" data-i18n="cta_progress">查看开发进展 →</span>
+                        </a>
+                        <a href="https://rosetta.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Rosetta</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="rs_tag">用 Racket 写的 C 与 Scheme</p>
+                            <p class="product-desc" data-i18n="rs_desc">一个 Scheme 参考解释器和一个 C 子集参考编译器，每个阶段都是可直接阅读的普通函数，不生成任何代码。</p>
+                            <span class="product-cta" data-i18n="cta_progress">查看开发进展 →</span>
+                        </a>
+                        <a href="https://ledger.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Ledger</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="ld_tag">用 Racket 写的关系数据库</p>
+                            <p class="product-desc" data-i18n="ld_desc">分槽页、缓冲池、B+ 树、预写日志与事务，每层代码旁边写着它维护的不变量，接口与 racket/db 兼容。</p>
+                            <span class="product-cta" data-i18n="cta_progress">查看开发进展 →</span>
+                        </a>
+                        <a href="https://yardstick.jrtx.site" class="product-card" target="_blank" rel="noopener">
+                            <div class="product-name-row">
+                                <h3 class="product-name">Yardstick</h3>
+                            </div>
+                            <p class="product-tagline" data-i18n="ys_tag">家族仓库的规范与模板</p>
+                            <p class="product-desc" data-i18n="ys_desc">文档与代码标准、ADR、README、AGENTS 与 CI 模板：每个模板写明它的一节回答什么问题，而不是供模仿的散文。</p>
+                            <span class="product-cta" data-i18n="cta_progress">查看开发进展 →</span>
+                        </a>
                     </div>
                 </div>
         </section>
@@ -404,31 +436,7 @@
                         </div>
                         <p class="oss-desc" data-i18n="oss_kiln">Racket 原生 MCU 平台的架构基础：显式语义、经过验证的原生 C 方向，以及以证据推进的嵌入式交付。</p>
                     </a>
-                    <a href="https://github.com/turlamai-labs/anvil" class="oss-card" target="_blank" rel="noopener">
-                        <div class="oss-head">
-                            <h3 class="oss-name">anvil</h3>
-                            <span class="kit-chip">C + Racket</span>
-                        </div>
-                        <p class="oss-desc" data-i18n="oss_anvil">双 profile 教学操作系统：面向 Cortex-M4 的抢占式 RTOS 与面向 Cortex-A7 的 Unix 风格内核，同一棵源码树、同一套 HAL，用 Racket 工具构建并在 QEMU 下验证。</p>
-                    </a>                    <a href="https://github.com/turlamai-labs/rosetta" class="oss-card" target="_blank" rel="noopener">
-                        <div class="oss-head">
-                            <h3 class="oss-name">rosetta</h3>
-                            <span class="kit-chip">Racket</span>
-                        </div>
-                        <p class="oss-desc" data-i18n="oss_rosetta">用 Racket 实现的 C 与 Scheme：一个 Scheme 参考解释器和一个 C 子集参考编译器，每一个阶段都是可直接阅读的普通函数。</p>
-                    </a>                    <a href="https://github.com/turlamai-labs/ledger" class="oss-card" target="_blank" rel="noopener">
-                        <div class="oss-head">
-                            <h3 class="oss-name">ledger</h3>
-                            <span class="kit-chip">Racket</span>
-                        </div>
-                        <p class="oss-desc" data-i18n="oss_ledger">用 Racket 写的、面向阅读的关系数据库：分槽页、缓冲池、B+ 树、预写日志与事务，接口与 racket/db 兼容。</p>
-                    </a>                    <a href="https://github.com/turlamai-labs/yardstick" class="oss-card" target="_blank" rel="noopener">
-                        <div class="oss-head">
-                            <h3 class="oss-name">yardstick</h3>
-                            <span class="kit-chip">Docs</span>
-                        </div>
-                        <p class="oss-desc" data-i18n="oss_yardstick">turlamai-labs 家族据以衡量的规范与仓库模板：文档与代码标准、ADR、README、AGENTS 与 CI 模板。</p>
-                    </a>                    <a href="https://github.com/turlamai-labs/switchboard" class="oss-card" target="_blank" rel="noopener">
+                    <a href="https://github.com/turlamai-labs/switchboard" class="oss-card" target="_blank" rel="noopener">
                         <div class="oss-head">
                             <h3 class="oss-name">switchboard</h3>
                             <span class="kit-chip">Racket</span>
@@ -605,10 +613,14 @@
   "oss_folio": "用 Pollen 和 Racket 出版技术书籍的框架：从纯 Markdown 到网站与 PDF，书籍与软件产品走同一条交付流水线。",
   "oss_lemma": "用惯用 Racket 写的算法与数据结构，按原理、不变量和成本来文档化；独立的 MIT 库，不依赖家族其他库。",
   "oss_kiln": "Racket 原生 MCU 平台的架构基础：显式语义、经过验证的原生 C 方向，以及以证据推进的嵌入式交付。",
-  "oss_anvil": "双 profile 教学操作系统：面向 Cortex-M4 的抢占式 RTOS 与面向 Cortex-A7 的 Unix 风格内核，同一棵源码树、同一套 HAL，用 Racket 工具构建并在 QEMU 下验证。",
-  "oss_rosetta": "用 Racket 实现的 C 与 Scheme：一个 Scheme 参考解释器和一个 C 子集参考编译器，每一个阶段都是可直接阅读的普通函数。",
-  "oss_ledger": "用 Racket 写的、面向阅读的关系数据库：分槽页、缓冲池、B+ 树、预写日志与事务，接口与 racket/db 兼容。",
-  "oss_yardstick": "turlamai-labs 家族据以衡量的规范与仓库模板：文档与代码标准、ADR、README、AGENTS 与 CI 模板。",
+  "av_tag": "为真实硬件而写的 Arm 操作系统家族",
+  "av_desc": "面向 Cortex-M4 的固定优先级抢占式 RTOS（可按 FreeRTOS 与 AUTOSAR OS 的名字调用）和面向 Cortex-A7 的 Unix 风格内核 Bellows，同一棵源码树、同一套 HAL，用 Racket 工具构建并在 QEMU 下验证。",
+  "rs_tag": "用 Racket 写的 C 与 Scheme",
+  "rs_desc": "一个 Scheme 参考解释器和一个 C 子集参考编译器，每个阶段都是可直接阅读的普通函数，不生成任何代码。",
+  "ld_tag": "用 Racket 写的关系数据库",
+  "ld_desc": "分槽页、缓冲池、B+ 树、预写日志与事务，每层代码旁边写着它维护的不变量，接口与 racket/db 兼容。",
+  "ys_tag": "家族仓库的规范与模板",
+  "ys_desc": "文档与代码标准、ADR、README、AGENTS 与 CI 模板：每个模板写明它的一节回答什么问题，而不是供模仿的散文。",
   "oss_switchboard": "面向所有 LLM 提供商的统一聊天、工具调用与嵌入 API。",
   "oss_sonar": "内存向量检索：对文本分块、嵌入、存储和检索。",
   "oss_graft": "遗传编程：在 S 表达式程序树上做符号回归。",
@@ -695,10 +707,14 @@
   "oss_folio": "A Pollen and Racket publishing framework for technical books: pure Markdown to site and PDF, on the same delivery pipeline as software products.",
   "oss_lemma": "Algorithms and data structures in idiomatic Racket, documented by rationale, invariant and cost; a standalone MIT library that depends on none of the family libraries.",
   "oss_kiln": "Architecture foundation for a Racket-native MCU platform: explicit semantics, a verified native-C direction and evidence-led embedded delivery.",
-  "oss_anvil": "A two-profile teaching operating system: a pre-emptive RTOS for Cortex-M4 and a Unix-style kernel for Cortex-A7, one tree, one HAL, built by a Racket tool and checked under QEMU.",
-  "oss_rosetta": "C and Scheme implemented in Racket: a reference Scheme interpreter and a reference compiler for a C subset, every pass a plain function you can read.",
-  "oss_ledger": "A relational database in Racket written to be read: slotted pages, buffer pool, B+ tree, write-ahead log and transactions, with a racket/db-compatible surface.",
-  "oss_yardstick": "The standards and repository templates the turlamai-labs family is measured against: documentation and code standards, ADRs, README, AGENTS and CI templates.",
+  "av_tag": "A family of Arm operating systems for real hardware",
+  "av_desc": "A fixed-priority pre-emptive RTOS for Cortex-M4, also callable under the FreeRTOS and AUTOSAR OS names, and Bellows, a Unix-style kernel for Cortex-A7: one tree, one HAL, built by a Racket tool and checked under QEMU.",
+  "rs_tag": "C and Scheme in Racket",
+  "rs_desc": "A reference Scheme interpreter and a reference compiler for a C subset; every pass is a plain function you can read, and nothing is generated.",
+  "ld_tag": "A relational database in Racket",
+  "ld_desc": "Slotted pages, buffer pool, B+ tree, write-ahead log and transactions, each layer stating the invariant it maintains, with a racket/db-compatible surface.",
+  "ys_tag": "The standards and templates of the family",
+  "ys_desc": "Documentation and code standards, ADRs, README, AGENTS and CI templates: each template states the question its section answers instead of offering prose to imitate.",
   "oss_switchboard": "One uniform chat, tool and embedding API for every LLM provider.",
   "oss_sonar": "In-memory vector search: chunk, embed, store and retrieve text.",
   "oss_graft": "Genetic programming: symbolic regression over S-expression program trees.",
