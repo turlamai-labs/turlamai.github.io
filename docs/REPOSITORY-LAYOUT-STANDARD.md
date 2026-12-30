@@ -73,8 +73,8 @@ rivet.rktd  rivet-schema.json  rivet-acceptance.rktd  VERSION
 - A Linux-only product may omit `macos-host/` and `windows/` and keeps their
   local generated residue gitignored (syncpilot precedent).
 - Root inventory: `rivet.rktd` and `VERSION` are required. `rivet-schema.json`
-  is tracked unless the repository documents it as a build artifact regenerated
-  by `raco rivet build` (autarx precedent). `rivet-acceptance.rktd` is required
+  is tracked: the release gate checks the committed baseline against the
+  backend. `rivet-acceptance.rktd` is required
   once acceptance scenarios exist — never commit an acceptance file claiming
   scenarios that have not run.
 - `VERSION` is plain `X.Y.Z` text and the single release identity. A repository
