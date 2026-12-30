@@ -2,7 +2,7 @@
 
 **简体中文** · [English](REPOSITORY-LAYOUT-STANDARD.md)
 
-状态：2026-11-12 依据同日全家族布局审计（见 [LAYOUT-AUDIT-2026-11.md](LAYOUT-AUDIT-2026-11.md)）确立。本文件掌管仓库结构、目录语义与命名政策，是目标基线：存量仓库在专属整理切片中迁移，每次只动一个仓库，main 保持绿。交付政策仍在[产品交付标准](PRODUCT-STANDARD.zh-CN.md)；Racket 包质量规则仍在 [RACKET-PACKAGE-STANDARD.zh-CN.md](RACKET-PACKAGE-STANDARD.zh-CN.md)。
+状态：2026-11-12 依据同日全家族布局审计（见 [LAYOUT-AUDIT-2026-11.md](LAYOUT-AUDIT-2026-11.md)）确立。本文件掌管仓库结构、目录语义与命名政策，是目标基线：存量仓库在专属整理切片中迁移，每次只动一个仓库，main 保持绿。交付政策仍在[产品交付标准](PRODUCT-STANDARD.md)（英文）；Racket 包质量规则仍在 [RACKET-PACKAGE-STANDARD.zh-CN.md](RACKET-PACKAGE-STANDARD.zh-CN.md)。
 
 ## 仓库类别
 
@@ -74,6 +74,6 @@ glaze.rktd  glaze-schema.json
 
 ## 迁移纪律
 
-- 每次改动集只动一个仓库；main 保持绿；迁移是[产品交付标准](PRODUCT-STANDARD.zh-CN.md)定义的整理切片，绝不与功能开发捆绑。
+- 每次改动集只动一个仓库；main 保持绿；迁移是[产品交付标准](PRODUCT-STANDARD.md)（英文）定义的整理切片，绝不与功能开发捆绑。
 - 大小写不敏感文件系统（macOS/Windows）上仅改大小写的重命名，经临时名两步走。
 - 重命名在同一改动里更新全部引用：脚本、CI workflow、site-kit `family.json` 路径与文档链接。
